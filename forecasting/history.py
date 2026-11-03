@@ -1,6 +1,6 @@
 """Evidence-bound historical features. No fetching or inferred receipt timestamps."""
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import date, datetime
 from math import log
 from zoneinfo import ZoneInfo
 
@@ -30,6 +30,8 @@ class HistoricalResult:
     observations: tuple[CountingObservation, ...]
 
     def __post_init__(self):
+        require(self.race.election_date >= date(2015, 1, 1),
+                'Historical elections before 2015 are excluded')
         require(bool(self.observations), 'Missing historical results')
         require(len({r.observation_id for r in self.observations}) == len(self.observations),
                 'Duplicate historical observation')
@@ -39,6 +41,9 @@ class HistoricalResult:
                     'Historical input needs independent complete cumulative results')
             require(row.evidence.received_at.astimezone(ZoneInfo(self.race.election_timezone)).date()
                     >= self.race.election_date, 'Outcome received before election')
+        require(all(e.received_at.date() >= date(2015, 1, 1)
+                    and (e.published_at is None or e.published_at.date() >= date(2015, 1, 1))
+                    for e in self.evidence), 'Historical source observations before 2015 are excluded')
         validate_partition(self.race, tuple(r.coverage for r in self.observations), True)
         require(sum(self.votes) > 0, 'Empty historical contest')
 

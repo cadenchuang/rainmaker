@@ -1,0 +1,7 @@
+{
+  "error": "HTTPError: HTTP Error 404: Not Found",
+  "key": "2018-11-06:GOVERNOR:county",
+  "retrieved_at": "2026-11-03T21:14:18.516546+00:00",
+  "schema_version": 1,
+  "url": "https://electionresultsfiles.sos.mn.gov/20181106/Governorcty.txt"
+}

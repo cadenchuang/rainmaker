@@ -1,0 +1,28 @@
+{
+  "final_url": "https://electionresultsfiles.sos.mn.gov/20181106/Governor.txt",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Connection": "close",
+    "Content-Length": "518",
+    "Content-Type": "text/plain",
+    "Date": "Tue, 03 Nov 2026 21:14:18 GMT",
+    "ETag": "\"455684291d56d61:0\"",
+    "Expect-CT": "max-age=60; enforce",
+    "Last-Modified": "Thu, 09 Jul 2020 18:17:10 GMT",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-XSS-Protection": "1; mode=block"
+  },
+  "key": "2018-11-06:GOVERNOR:state",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "43d419ef5dc131fb1e117db7c29998145689b6123afe5a75481791655d4628e8.raw",
+  "retrieved_at": "2026-11-03T21:14:18.431728+00:00",
+  "schema_version": 1,
+  "sha256": "43d419ef5dc131fb1e117db7c29998145689b6123afe5a75481791655d4628e8",
+  "source_version": "Thu, 09 Jul 2020 18:17:10 GMT",
+  "status": 200,
+  "url": "https://electionresultsfiles.sos.mn.gov/20181106/Governor.txt"
+}

@@ -1,0 +1,26 @@
+{
+  "final_url": "https://validate.perfdrive.com/?ssa=e0f7ddc9-5c7d-4252-9e2b-7e2c2f47e379&ssb=42626216366&ssc=https%3A%2F%2Felectionresults.sos.mn.gov%2FSelect%2FMediaFiles%2FIndex%3FersElectionId%3D170&ssi=c4c04de2-cxg2-46e5-8987-807cc393d30a&ssk=botmanager_support@radware.com&ssm=52626207377617610107188999802338&ssn=b7fc9ac86a4d6a65a7724531b9fe3f05104aecb2fcde-5821-4a3d-8b8ab7&sso=e8314eba-c0dbf44b874ce84c151b1fe17570585da9145b6ce06028a6&ssp=68570200501793776232179376251307052&ssq=86322234046065686181540460744335535753122&ssr=NjYuMjU0LjIyOC4yMTA=&sst=Python-urllib/3.14&ssu=&ssv=&ssw=&ssx=eyJyZCI6Im1uLmdvdiIsInV6bXgiOiI3ZmMwMDA0MjEwMTZmYi1iOTIwLTQyMzYtYjBhNS0yMDAzNGY1MjJlMTcxLTE3OTM3NDA0NjAzNzgwLTAwYzAwNzhlNzdjNWZhMTBiYTgxMCIsIl9fdXptZiI6IjdmOTAwMGVjYjJmY2RlLTU4MjEtNGEzZC04ZWJhLWMwZGJmNDRiODc0YzEtMTc5Mzc0MDQ2MDM3ODAtMDA1ZmUzM2VjOTEyZGRlNzkzYzEwIn0=",
+  "headers": {
+    "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "Connection": "close",
+    "Content-Length": "15090",
+    "Content-Type": "text/html; charset=UTF-8",
+    "cache-control": "max-age=2592000",
+    "date": "Tue, 03 Nov 2026 21:14:20 GMT",
+    "expires": "Thu, 03 Dec 2026 21:14:20 GMT",
+    "server": "Apache",
+    "set-cookie": "PHPSESSID=c2np1nn3nk4255th918hohost3; path=/; secure",
+    "vary": "Accept-Encoding",
+    "via": "1.1 google"
+  },
+  "key": "mn-2024-context",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "e99e40e817ea2356fda4e59414e3e74083ba01f786b0f773bbe203d9ff209127.raw",
+  "retrieved_at": "2026-11-03T21:14:20.659697+00:00",
+  "schema_version": 1,
+  "sha256": "e99e40e817ea2356fda4e59414e3e74083ba01f786b0f773bbe203d9ff209127",
+  "source_version": null,
+  "status": 200,
+  "url": "https://electionresults.sos.mn.gov/Select/MediaFiles/Index?ersElectionId=170"
+}

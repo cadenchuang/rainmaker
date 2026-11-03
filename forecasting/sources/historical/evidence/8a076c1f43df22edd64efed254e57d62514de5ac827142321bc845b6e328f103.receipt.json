@@ -1,0 +1,28 @@
+{
+  "final_url": "https://electionresultsfiles.sos.mn.gov/20241105/ussenate.txt",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Connection": "close",
+    "Content-Length": "395",
+    "Content-Type": "text/plain",
+    "Date": "Tue, 03 Nov 2026 21:14:19 GMT",
+    "ETag": "\"d06354d2c52db1:0\"",
+    "Expect-CT": "max-age=60; enforce",
+    "Last-Modified": "Thu, 19 Dec 2024 15:38:29 GMT",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-XSS-Protection": "1; mode=block"
+  },
+  "key": "2024-11-05:US_SENATE:state",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "8d513ac8b45c445d6f78dbc498253695bef1e357be2d3e9cad4d3e32fa10fdc9.raw",
+  "retrieved_at": "2026-11-03T21:14:19.062666+00:00",
+  "schema_version": 1,
+  "sha256": "8d513ac8b45c445d6f78dbc498253695bef1e357be2d3e9cad4d3e32fa10fdc9",
+  "source_version": "Thu, 19 Dec 2024 15:38:29 GMT",
+  "status": 200,
+  "url": "https://electionresultsfiles.sos.mn.gov/20241105/ussenate.txt"
+}

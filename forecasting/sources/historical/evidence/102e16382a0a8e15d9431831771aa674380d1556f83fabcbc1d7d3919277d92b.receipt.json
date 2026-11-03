@@ -1,0 +1,7 @@
+{
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "key": "mit-senate-metadata",
+  "retrieved_at": "2026-11-03T21:14:19.441900+00:00",
+  "schema_version": 1,
+  "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/PEJ5QU"
+}

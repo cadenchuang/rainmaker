@@ -1,0 +1,28 @@
+{
+  "final_url": "https://electionresultsfiles.sos.mn.gov/20241105/ussenatecty.txt",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Connection": "close",
+    "Content-Length": "31470",
+    "Content-Type": "text/plain",
+    "Date": "Tue, 03 Nov 2026 21:14:19 GMT",
+    "ETag": "\"bad888d2c52db1:0\"",
+    "Expect-CT": "max-age=60; enforce",
+    "Last-Modified": "Thu, 19 Dec 2024 15:38:29 GMT",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-XSS-Protection": "1; mode=block"
+  },
+  "key": "2024-11-05:US_SENATE:county",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "2c900d612c5d2116e61986472d263f702c70dc905383648e1e56a8e143314876.raw",
+  "retrieved_at": "2026-11-03T21:14:19.318283+00:00",
+  "schema_version": 1,
+  "sha256": "2c900d612c5d2116e61986472d263f702c70dc905383648e1e56a8e143314876",
+  "source_version": "Thu, 19 Dec 2024 15:38:29 GMT",
+  "status": 200,
+  "url": "https://electionresultsfiles.sos.mn.gov/20241105/ussenatecty.txt"
+}
