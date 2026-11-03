@@ -108,7 +108,34 @@
     "D"
   ],
   "artifact_policy": "Worker canonical bytes retained; exact source commits pinned; manifest/report hashes independently checked by integration tests",
-  "subsequent_worker_commits": "Excluded until initial integration is stable and tested",
+  "subsequent_worker_commits": [
+    {
+      "owner": "B",
+      "included_source_commit": "3ba8d6498241c65dd5835d91960fcc38c4765c97",
+      "integration_commit": "cea7033a64afc4ea4375b4ebd94d0715eddb684a",
+      "gated_by": "Initial integration full suite 407 passed; reviewed before cherry-pick; no collector started",
+      "artifacts": [
+        "forecasting/sources/live_watchlist.json",
+        "forecasting/sources/live_evidence/SHA256SUMS",
+        "forecasting/sources/live_evidence/collection-status.json"
+      ],
+      "code": [
+        "discover.py",
+        "forecasting/sources/live.py",
+        "forecasting/sources/live_markets.py",
+        "forecasting/sources/live_export.py"
+      ],
+      "tests": [
+        "tests/test_live_collector.py"
+      ],
+      "readiness": "Four result-file receipts, two zero-reporting payloads, zero accepted votes; party swearing-in watchlist quarantined from individual-person strategy mapping",
+      "artifact_hashes": {
+        "forecasting/sources/live_watchlist.json": "ea34ef965ba54f2fe37262d75ac31b993caba0ef055b026dcd880f4bb131150f",
+        "forecasting/sources/live_evidence/SHA256SUMS": "90efedb0ca4a97f5af19178d67ed8204d364f1fb524077e6490dc5527c8ceb35",
+        "forecasting/sources/live_evidence/collection-status.json": "d5bb6b399eb83dc64ad332ee11e3bc6348401da18bb6c882aa5ed51b1f2fb1f1"
+      }
+    }
+  ],
   "live_dispatch": "DISABLED",
   "main_merge": "NOT_AUTHORIZED",
   "push": "NOT_AUTHORIZED",

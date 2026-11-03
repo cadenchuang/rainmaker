@@ -35,7 +35,9 @@ def integration_code(store):
              'forecasting/archive_replay.py', 'forecasting/reporting_discrepancy.py',
              'forecasting/archives/evaluate_hawaii.py', 'forecasting/synthetic_slice.py',
              'strategy/forecast_adapter.py', 'strategy/research.py', 'strategy/ledger.py',
-             'strategy/replay.py', 'requirements.txt', 'forecasting/archives/requirements.txt')
+             'strategy/replay.py', 'requirements.txt', 'forecasting/archives/requirements.txt',
+             'forecasting/sources/live.py', 'forecasting/sources/live_markets.py',
+             'forecasting/sources/live_export.py', 'discover.py')
     return {name: ref_dict(store.put((root/name).read_bytes())) for name in paths}
 
 
@@ -70,6 +72,48 @@ def audit_inputs(output):
             timing.available_at()
             eligible += 1
     return staging, audit, evaluation, eligible
+
+
+def audit_prospective():
+    """Read B's completed capture exports offline; never instantiate a collector."""
+    from .sources.minnesota import rows
+    directory = Path(__file__).parent/'sources/live_evidence'
+    for line in (directory/'SHA256SUMS').read_text().splitlines():
+        digest, name = line.split(maxsplit=1)
+        require(sha256((directory/name).read_bytes()).hexdigest() == digest,
+                'Prospective capture hash mismatch')
+    watch = json.loads((directory.parent/'live_watchlist.json').read_bytes())
+    for market in watch['markets']:
+        name = market['event_ticker'].split('-')[0].lower()+'.raw'
+        raw = (directory/name).read_bytes()
+        require(sha256(raw).hexdigest() == market['raw_sha256'], 'Market snapshot hash mismatch')
+        original = next(m for m in json.loads(raw)['markets'] if m['ticker'] == market['ticker'])
+        require(all(original[k] == market[k] for k in ('rules_primary', 'rules_secondary')),
+                'Market payout text changed')
+    receipts = {}
+    for manifest in sorted((directory/'prospective').glob('receipts-*.json')):
+        for entry in json.loads(manifest.read_bytes()):
+            require(sha256((manifest.parent/entry['file']).read_bytes()).hexdigest() == entry['sha256'],
+                    'Prospective receipt hash mismatch')
+            prior = receipts.get(entry['receipt_id'])
+            require(prior is None or prior == entry, 'Conflicting prospective receipt')
+            receipts[entry['receipt_id']] = entry
+    captures = [r for r in receipts.values() if r['metadata']['status'] == 200 and
+                r['url'].endswith(('/ussenatecty.txt', '/Governor.txt'))]
+    placeholders = all(all(r[11] == '0' for r in rows(
+        (directory/'prospective'/entry['file']).read_bytes())) for entry in captures)
+    health = json.loads((directory/'collection-status.json').read_bytes())
+    # No party inauguration/sworn-in proposition is promoted to person-winner mapping.
+    unsupported = sum(m['settlement_basis'] != 'INDIVIDUAL_WINNER' or
+                      not m.get('direct_candidate_person_settlement', False) for m in watch['markets'])
+    return dict(successful_result_retrievals=len(captures),
+        distinct_result_payloads=len({r['sha256'] for r in captures}),
+        all_result_payloads_zero_reporting=placeholders,
+        accepted_vote_observations=health['accepted_observations'],
+        recorded_collector_running=health['running'], collector_started_by_coordinator=False,
+        watchlist_markets=len(watch['markets']), unsupported_person_winner_payouts=unsupported,
+        strategy_eligible_markets=0, status='BLOCKED',
+        reason='Placeholder results; no reviewed identities/context or individual-person payout mapping')
 
 
 def synthetic_chain(output, office):
@@ -140,10 +184,14 @@ def run(output, *, synthetic=False):
     output = Path(output)
     store = ArtifactStore(output/'artifacts')
     staging, archive, evaluation, eligible = audit_inputs(output/'historical-staging')
+    prospective = audit_prospective()
     root = Path(__file__).resolve().parents[1]
     inputs = {str(path.relative_to(root)): ref_dict(store.put(path.read_bytes())) for path in (
         root/'INTEGRATION_MANIFEST.json', HERE/'manifest.json', HERE/'coverage.json',
-        root/'forecasting/archives/hawaii/manifest.json')}
+        root/'forecasting/archives/hawaii/manifest.json',
+        root/'forecasting/sources/live_watchlist.json',
+        root/'forecasting/sources/live_evidence/SHA256SUMS',
+        root/'forecasting/sources/live_evidence/collection-status.json')}
     report = dict(schema='rainmaker-phase2-readiness-v1', status='BLOCKED',
         input_refs=inputs,
         implementation_ref=ref_dict(store.put(Path(__file__).read_bytes())),
@@ -153,6 +201,7 @@ def run(output, *, synthetic=False):
         authentic_election_county_pairs=staging['authentic_election_county_pairs'],
         contract_ready_training_elections=staging['contract_ready_elections'],
         authentic_scored_elections=0,
+        prospective_capture=prospective,
         archive=dict(reports=archive['reports'], update_observations=archive['updates'],
             final_comparator_observations=archive['final_comparators'],
             sequence_digest=archive['sha256'], audit_races=len({r['office'] for r in archive['records']}),
@@ -168,6 +217,7 @@ def run(output, *, synthetic=False):
             'C: authenticated outcomes/fitting histories and independent calibration vintages unavailable',
             'C: probability bounds, county error model and parameter uncertainty not validated',
             'D: authenticated winner-market mapping, executable depth, historical fees/fills/exit history unavailable',
+            'B/D: retained watchlist settles party swearing-in/inauguration, not individual-person election winner',
             'D: full historical strategy selection/holdout and joint-outcome inventory replay unimplemented'],
         synthetic_chains=[synthetic_chain(output/office.lower(), office)
                           for office in ('US_SENATE', 'GOVERNOR')] if synthetic else [],

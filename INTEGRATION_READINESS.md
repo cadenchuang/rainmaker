@@ -4,6 +4,8 @@ Branch: `feature/research-integration`. Common worker baseline:
 `4d344c35c53ef3f0fe74a6aedf3c756f25169f18`. Exact worker inputs and artifact paths
 are pinned in `INTEGRATION_MANIFEST.json`; worker branches were never edited.
 This branch is for fresh independent review, not approval to trade, merge or push.
+Latest machine-readable result: `forecasting/reports/phase2-integration-capture-readiness.json`.
+The earlier `phase2-integration-readiness.json` remains an immutable first-snapshot report.
 
 ## Included completed work
 
@@ -11,13 +13,17 @@ This branch is for fresh independent review, not approval to trade, merge or pus
   retained Minnesota historical bytes, strict staging, 2015 floor.
 - B `ceaffaea759439bbb7bda7c9f9b1507a6a7a5093` -> `bb83aba`:
   retained Hawaii PDFs, parsing, receipt-aware replay and discrepancy analysis.
+- B follow-up `3ba8d6498241c65dd5835d91960fcc38c4765c97` -> `cea7033`:
+  bounded public capture, immutable prospective exports and quarantined watchlist.
+  Reviewed and integrated only after the first integration passed 407 tests.
 - C `1dc2d4c30203f40500d734dd61f3fcb57400a07e` -> `5c2675b`:
   chronological research orchestration and separate counting scorecards.
 - D `a55235eb9d618d6d1517c79c7f1ce9b96e074f6f` -> `608d041`:
   deterministic strategy research, isolated reservations and cash accounting.
 
-B's untracked `forecasting/sources/live_evidence/` was excluded. Later worker
-work is not silently incorporated. The initial four commits applied without
+B's initially untracked `forecasting/sources/live_evidence/` was excluded from the
+first snapshot, then included through its completed follow-up commit above. Later
+worker work is not silently incorporated. The initial four commits applied without
 conflicts; neither shared canonical contracts nor approval/execution files changed.
 
 ## Narrow integration changes
@@ -92,6 +98,15 @@ approval for every future real buy and sell remains required. Strategy modules
 and their reachable local imports contain no broker, order endpoint, approval
 mutation or live dispatcher; no credentials were accessed and no orders placed.
 
+B's completed follow-up adds prospective capture software, not model-ready votes
+or a trading feed. Offline inspection verifies four successful result-file
+retrievals and two distinct zero-reporting payloads, with zero accepted votes.
+Twelve retained market snapshots have party swearing-in/inauguration propositions;
+they are not certified individual-person winner payouts and remain strategy-blocked.
+Six watched races do not authorize more than four traded races. Prospective data
+are not historical backtests. No collector was started or live GET performed by
+the integration coordinator. The retained status says the worker's collector stopped.
+
 ## Reproduction and review gate
 
 Use the existing Python environment plus the pinned archive dependency; coordinator
@@ -120,7 +135,7 @@ No merge into main, push, autonomous mode or real execution is authorized here.
 
 ## Reproduced verification
 
-- Final full suite after all code changes: **407 passed** in 110.33 seconds with
+- First integration full suite: **407 passed** in 110.33 seconds with
   localhost permission, including the final-test synthetic-taint regression and
   five new cross-component cases. `git diff --check` passed.
 - Initial combined suite: **406 passed** in 111.26 seconds; focused worker and
@@ -144,4 +159,17 @@ No merge into main, push, autonomous mode or real execution is authorized here.
 - After initial stability, A/B still pointed to the pinned commits. A had new
   uncommitted certified-history/evaluator/requirements work; B had uncommitted
   live collection/export/market/watchlist work. C/D were clean. All additional
-  worker edits were excluded and untouched. No subsequent worker commits included.
+  worker edits were excluded and untouched. B subsequently committed `3ba8d64`;
+  only those committed bytes were later reviewed and included as recorded above.
+
+For B's follow-up, `tests/test_live_collector.py` passed **15 tests** (0.39s), and
+the combined collector/cross-component suite passed **20 tests** (29.71s). The
+final full suite passed **422 tests** (115.39s) with localhost fixture permission.
+`git diff --check` passed. The
+updated offline run at `/tmp/rainmaker-phase2-with-capture` repeated byte-for-byte.
+Its readiness body hash is
+`696171c153c2f2b882cab0e4b49ff9bc826490f79fbc0483793512598210db36`;
+**162** retained report/dependency CAS objects were independently resolved and
+hash-checked. Capture audit source hashes also passed. The Hawaii sequence digest
+and historical eligibility counts are unchanged. Party-sworn-in mappings are
+explicitly rejected by the cross-component mapping regression.

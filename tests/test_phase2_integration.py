@@ -92,7 +92,7 @@ def test_history_fit_replay_record_evaluation_strategy_real_modules(tmp_path, of
 
     mapping = json.loads(store.get(reference(summary['mapping_ref'])))
     for field, bad in [('candidate_id', 'unknown'), ('race_definition_hash', '0'*64),
-                       ('office', 'PRESIDENT'), ('rules_sha256', '0'*64)]:
+                       ('office', 'PRESIDENT'), ('rules_sha256', '0'*64), ('event', 'PARTY_SWORN_IN')]:
         changed = store.save(dict(mapping, **{field: bad}))
         with pytest.raises(ValueError):
             nominal_input(record, store, mapping_ref=changed, rules_ref=reference(summary['rules_ref']))
@@ -132,6 +132,13 @@ def test_offline_readiness_is_reproducible_and_no_dispatch_imports(tmp_path):
     assert report['limits']['max_races'] == 4
     assert report['limits']['campaign_gross_usd'] == '200'
     assert report['limits']['race_gross_usd'] == '50'
+    prospective = report['prospective_capture']
+    assert prospective['successful_result_retrievals'] == 4
+    assert prospective['distinct_result_payloads'] == 2
+    assert prospective['all_result_payloads_zero_reporting']
+    assert prospective['accepted_vote_observations'] == prospective['strategy_eligible_markets'] == 0
+    assert prospective['watchlist_markets'] == prospective['unsupported_person_winner_payouts'] == 12
+    assert not prospective['recorded_collector_running'] and not prospective['collector_started_by_coordinator']
     # Strategy's reachable import graph stays offline and has no broker/approval API.
     pending = list(Path('strategy').glob('*.py'))
     visited = set()
