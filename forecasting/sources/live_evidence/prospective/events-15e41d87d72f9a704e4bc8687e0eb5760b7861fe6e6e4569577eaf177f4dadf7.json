@@ -1,0 +1,130 @@
+[
+  {
+    "at": "2026-11-03T21:51:15.955606+00:00",
+    "details": "{\"cycles\": 1, \"interval\": 900.0, \"pid\": 38404}",
+    "ordinal": 1,
+    "receipt_id": null,
+    "state": "STARTED",
+    "url": "collector"
+  },
+  {
+    "at": "2026-11-03T21:51:16.100087+00:00",
+    "details": "{\"error\": null, \"status\": 302}",
+    "ordinal": 2,
+    "receipt_id": "aac2724c-52ec-45c7-8969-18b55fa73958",
+    "state": "UNAVAILABLE",
+    "url": "https://electionresults.sos.mn.gov/robots.txt"
+  },
+  {
+    "at": "2026-11-03T21:51:16.266410+00:00",
+    "details": "{\"error\": null, \"status\": 302}",
+    "ordinal": 3,
+    "receipt_id": "e8e9ad70-396c-4b79-8f96-b760c756bf68",
+    "state": "UNAVAILABLE",
+    "url": "https://electionresults.sos.mn.gov/NotFound"
+  },
+  {
+    "at": "2026-11-03T21:51:16.367082+00:00",
+    "details": "{\"error\": null, \"status\": 404}",
+    "ordinal": 4,
+    "receipt_id": "54fdbfcc-8871-4d53-b3bc-857adb293f92",
+    "state": "UNAVAILABLE",
+    "url": "https://electionresultsfiles.sos.mn.gov/robots.txt"
+  },
+  {
+    "at": "2026-11-03T21:51:16.367399+00:00",
+    "details": "{\"allowed\": {\"https://electionresults.sos.mn.gov/Select/MediaFiles/Index?ersElectionId=201\": false, \"https://electionresultsfiles.sos.mn.gov/20261103/Governor.txt\": true, \"https://electionresultsfiles.sos.mn.gov/20261103/ussenatecty.txt\": true}}",
+    "ordinal": 5,
+    "receipt_id": null,
+    "state": "POLICY_UNAVAILABLE",
+    "url": "collector"
+  },
+  {
+    "at": "2026-11-03T21:51:44.461850+00:00",
+    "details": "{\"cycles\": 1, \"interval\": 900.0, \"pid\": 38466}",
+    "ordinal": 6,
+    "receipt_id": null,
+    "state": "STARTED",
+    "url": "collector"
+  },
+  {
+    "at": "2026-11-03T21:51:44.666839+00:00",
+    "details": "{\"error\": null, \"status\": 302}",
+    "ordinal": 7,
+    "receipt_id": "3d9331f6-bcd2-4a88-9ae4-9ca13fabfe14",
+    "state": "UNAVAILABLE",
+    "url": "https://electionresults.sos.mn.gov/robots.txt"
+  },
+  {
+    "at": "2026-11-03T21:51:44.916520+00:00",
+    "details": "{\"error\": null, \"status\": 302}",
+    "ordinal": 8,
+    "receipt_id": "19465394-bf8e-48a5-9818-ac2ab02b9624",
+    "state": "UNAVAILABLE",
+    "url": "https://electionresults.sos.mn.gov/NotFound"
+  },
+  {
+    "at": "2026-11-03T21:51:44.917137+00:00",
+    "details": "{\"reason\": \"External robots redirect; no challenge followed\"}",
+    "ordinal": 9,
+    "receipt_id": null,
+    "state": "ACCESS_BLOCKED",
+    "url": "https://electionresults.sos.mn.gov/Select/MediaFiles/Index?ersElectionId=201"
+  },
+  {
+    "at": "2026-11-03T21:51:45.018639+00:00",
+    "details": "{\"error\": null, \"status\": 404}",
+    "ordinal": 10,
+    "receipt_id": "848bd4e9-68df-4432-80c4-baf27283eaa2",
+    "state": "UNAVAILABLE",
+    "url": "https://electionresultsfiles.sos.mn.gov/robots.txt"
+  },
+  {
+    "at": "2026-11-03T21:51:45.019049+00:00",
+    "details": "{\"allowed\": {\"https://electionresults.sos.mn.gov/Select/MediaFiles/Index?ersElectionId=201\": false, \"https://electionresultsfiles.sos.mn.gov/20261103/Governor.txt\": true, \"https://electionresultsfiles.sos.mn.gov/20261103/ussenatecty.txt\": true}}",
+    "ordinal": 11,
+    "receipt_id": null,
+    "state": "POLICY_UNAVAILABLE",
+    "url": "collector"
+  },
+  {
+    "at": "2026-11-03T21:51:45.138525+00:00",
+    "details": "{\"status\": 200}",
+    "ordinal": 12,
+    "receipt_id": "876cf4cf-ee0f-4b27-a532-fa71ba39be48",
+    "state": "FETCHED",
+    "url": "https://electionresultsfiles.sos.mn.gov/20261103/ussenatecty.txt"
+  },
+  {
+    "at": "2026-11-03T21:51:45.144680+00:00",
+    "details": "{\"accepted\": 0, \"ballot_method\": \"ALL\", \"candidate_lines\": [[\"0304\", \"Michele Tafoya\", \"R\"], [\"0403\", \"Peggy Flanagan\", \"DFL\"], [\"1001\", \"Marisa Simonetti\", \"IND\"], [\"1102\", \"Rebecca Whiting\", \"LIB\"], [\"9901\", \"WRITE-IN\", \"WI\"]], \"duplicate\": false, \"office\": \"US_SENATE\", \"payload_state\": \"ZERO_REPORTING_PLACEHOLDERS\", \"rows\": 435, \"scope\": \"COUNTY\", \"source_counties\": [\"01\", \"02\", \"03\", \"04\", \"05\", \"06\", \"07\", \"08\", \"09\", \"10\", \"11\", \"12\", \"13\", \"14\", \"15\", \"16\", \"17\", \"18\", \"19\", \"20\", \"21\", \"22\", \"23\", \"24\", \"25\", \"26\", \"27\", \"28\", \"29\", \"30\", \"31\", \"32\", \"33\", \"34\", \"35\", \"36\", \"37\", \"38\", \"39\", \"40\", \"41\", \"42\", \"43\", \"44\", \"45\", \"46\", \"47\", \"48\", \"49\", \"50\", \"51\", \"52\", \"53\", \"54\", \"55\", \"56\", \"57\", \"58\", \"59\", \"60\", \"61\", \"62\", \"63\", \"64\", \"65\", \"66\", \"67\", \"68\", \"69\", \"70\", \"71\", \"72\", \"73\", \"74\", \"75\", \"76\", \"77\", \"78\", \"79\", \"80\", \"81\", \"82\", \"83\", \"84\", \"85\", \"86\", \"87\"]}",
+    "ordinal": 13,
+    "receipt_id": "876cf4cf-ee0f-4b27-a532-fa71ba39be48",
+    "state": "UNVERIFIED_CONTEXT",
+    "url": "https://electionresultsfiles.sos.mn.gov/20261103/ussenatecty.txt"
+  },
+  {
+    "at": "2026-11-03T21:51:45.326100+00:00",
+    "details": "{\"status\": 200}",
+    "ordinal": 14,
+    "receipt_id": "1df34016-b11a-4aea-a2a5-f8508c798f83",
+    "state": "FETCHED",
+    "url": "https://electionresultsfiles.sos.mn.gov/20261103/Governor.txt"
+  },
+  {
+    "at": "2026-11-03T21:51:45.327467+00:00",
+    "details": "{\"accepted\": 0, \"ballot_method\": \"ALL\", \"candidate_lines\": [[\"0303\", \"Lisa Demuth and Ryan Wilson\", \"R\"], [\"0402\", \"Amy Klobuchar and Ben Schierer\", \"DFL\"], [\"0901\", \"Steven Young and Jane Kirby\", \"GP\"], [\"9901\", \"WRITE-IN\", \"WI\"]], \"duplicate\": false, \"office\": \"GOVERNOR\", \"payload_state\": \"ZERO_REPORTING_PLACEHOLDERS\", \"rows\": 4, \"scope\": \"STATE\", \"source_counties\": []}",
+    "ordinal": 15,
+    "receipt_id": "1df34016-b11a-4aea-a2a5-f8508c798f83",
+    "state": "UNVERIFIED_CONTEXT",
+    "url": "https://electionresultsfiles.sos.mn.gov/20261103/Governor.txt"
+  },
+  {
+    "at": "2026-11-03T21:51:45.327641+00:00",
+    "details": "{\"requested\": false}",
+    "ordinal": 16,
+    "receipt_id": null,
+    "state": "STOPPED",
+    "url": "collector"
+  }
+]

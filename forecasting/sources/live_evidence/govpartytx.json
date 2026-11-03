@@ -1,0 +1,17 @@
+{
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets?limit=100&status=open&series_ticker=GOVPARTYTX",
+  "received_at": "2026-11-03T21:49:42.928226+00:00",
+  "headers": {
+    "Date": "Tue, 03 Nov 2026 21:49:42 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "cache-control": "public, max-age=15",
+    "content-security-policy": "default-src 'none';",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "Accept-Encoding, Accept-Language",
+    "x-content-type-options": "nosniff",
+    "x-kalshi-cache-hits": "2"
+  },
+  "sha256": "dfb238a7fa460d63be6032c7a106606680bff5ec55dc01cd7040205c00939dbd"
+}

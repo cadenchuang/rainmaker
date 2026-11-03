@@ -1,0 +1,7 @@
+<html>
+<head><title>302 Found</title><script>var __uzdbm_1 = "30c5e8f6-bfb1-4709-ae90-24a58e0ee22e";var __uzdbm_2 = "MWM5ZTRiMDgtY3hnMi00ZjdlLWJhNWUtNDVlOGQ4MDgzNzhkJDY2LjI1NC4yMjguMjEw";var __uzdbm_3 = "7f900030c5e8f6-bfb1-4709-ae90-24a58e0ee22e1-17937427049260-005116d050cdddb105a10";var __uzdbm_4 = "false";var __uzdbm_5 = "uzmx";var __uzdbm_6 = "7fc000bdf5bee9-2342-465f-bad4-727d0c1578a41-17937427049260-00ccdf731815a5dd42110";var __uzdbm_7 = "mn.gov";</script> <script>   (function (w, d, e, u, c, g, a, b) {     w["SSJSConnectorObj"] = w["SSJSConnectorObj"] || {       ss_cid: c,       domain_info: "auto",     };     w[g] = function (i, j) {       w["SSJSConnectorObj"][i] = j;     };     a = d.createElement(e);     a.async = true;     if (       navigator.userAgent.indexOf('MSIE') !== -1 ||       navigator.appVersion.indexOf('Trident/') > -1     ) {       u = u.replace("/advanced/", "/advanced/ie/");     }     a.src = u;     b = d.getElementsByTagName(e)[0];     b.parentNode.insertBefore(a, b);   })(     window, document, "script", "https://electionresults.sos.mn.gov/18f5227b-e27b-445a-a53f-f845fbe69b40/stormcaster.js", "cxg4", "ssConf"   );   ssConf("c1", "https://electionresults.sos.mn.gov");   ssConf("c3", "c99a4269-161c-4242-a3f0-28d44fa6ce24");   ssConf("au", "electionresults.sos.mn.gov");   ssConf("cu", "validate.perfdrive.com, ssc"); </script></head>
+<body>
+<center><h1>302 Found</h1></center>
+<hr><center>rdwr</center>
+</body>
+</html>

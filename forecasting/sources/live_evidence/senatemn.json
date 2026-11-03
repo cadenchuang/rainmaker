@@ -1,0 +1,17 @@
+{
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets?limit=100&status=open&series_ticker=SENATEMN",
+  "received_at": "2026-11-03T21:49:42.380727+00:00",
+  "headers": {
+    "Date": "Tue, 03 Nov 2026 21:49:42 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "cache-control": "public, max-age=15",
+    "content-security-policy": "default-src 'none';",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "Accept-Encoding, Accept-Language",
+    "x-content-type-options": "nosniff",
+    "x-kalshi-cache-hits": "0"
+  },
+  "sha256": "af1f24f323ae3cec7dbe98b16d8e8d38d44ba1939160302a40dede2b28207762"
+}

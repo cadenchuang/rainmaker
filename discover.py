@@ -7,13 +7,36 @@ from rich.table import Table
 BASE = "https://external-api.kalshi.com/trade-api/v2"
 
 
-def fetch_markets(series: str | None, limit: int = 20) -> list[dict]:
-    params = {"limit": limit, "status": "open"}
-    if series:
-        params["series_ticker"] = series
-    response = requests.get(f"{BASE}/markets", params=params, timeout=15)
+def fetch_market_snapshot(series: str, limit: int = 100) -> dict:
+    """Public GET only; disable netrc/environment credentials and retain original bytes."""
+    from datetime import datetime, timezone
+    from hashlib import sha256
+    if not series.isalnum() or not 1 <= limit <= 1000:
+        raise ValueError("Invalid public discovery query")
+    with requests.Session() as session:
+        session.trust_env = False
+        response = session.get(f"{BASE}/markets", params={"limit": limit, "status": "open",
+            "series_ticker": series}, timeout=15, allow_redirects=False)
+        raw = response.content
+        received = datetime.now(timezone.utc)
     response.raise_for_status()
-    return response.json().get("markets", [])
+    if response.status_code != 200:
+        raise ValueError("Unexpected discovery response")
+    data = response.json()
+    if data.get("cursor"):
+        raise ValueError("Incomplete discovery page; narrow series or increase limit")
+    return dict(url=response.url, received_at=received.isoformat(), headers=dict(response.headers),
+                sha256=sha256(raw).hexdigest(), raw=raw, markets=data.get("markets", []))
+
+
+def fetch_markets(series: str | None, limit: int = 20) -> list[dict]:
+    if series:
+        return fetch_market_snapshot(series, limit)["markets"]
+    with requests.Session() as session:
+        session.trust_env = False
+        response = session.get(f"{BASE}/markets", params={"limit": limit, "status": "open"}, timeout=15)
+        response.raise_for_status()
+        return response.json().get("markets", [])
 
 
 def main() -> None:

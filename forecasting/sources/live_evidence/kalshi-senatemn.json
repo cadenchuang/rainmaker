@@ -1,0 +1,18 @@
+{
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets?series_ticker=KXSENATEMN&limit=100",
+  "status": 200,
+  "received_at": "2026-11-03T21:48:44.720332+00:00",
+  "headers": {
+    "Date": "Tue, 03 Nov 2026 21:48:44 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "27",
+    "Connection": "keep-alive",
+    "cache-control": "public, max-age=15",
+    "content-security-policy": "default-src 'none';",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "Accept-Encoding, Accept-Language",
+    "x-content-type-options": "nosniff",
+    "x-kalshi-cache-hits": "0"
+  },
+  "sha256": "50699ea1db13415ea46ec367dcfa58decd9660083271c5dc061561f38337fbac"
+}
