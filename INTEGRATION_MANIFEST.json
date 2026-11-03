@@ -1,0 +1,54 @@
+{
+  "schema": "rainmaker-phase2-integration-v1",
+  "baseline": "4d344c35c53ef3f0fe74a6aedf3c756f25169f18",
+  "coordination_commit": "15fb7df",
+  "branch": "feature/research-integration",
+  "workers": [
+    {
+      "owner": "A",
+      "branch": "feature/real-election-data",
+      "included_source_commit": "36e068fe1fccec02f099cc792a067643fadb5cb1",
+      "observed_worktree_status": "clean",
+      "artifacts": ["forecasting/sources/historical/manifest.json", "forecasting/sources/historical/coverage.json", "forecasting/sources/historical/evidence/"],
+      "code": ["forecasting/sources/historical/pipeline.py", "forecasting/history.py"],
+      "tests": ["tests/test_historical_sources.py", "tests/test_forecast_prior.py", "tests/test_evaluation_integrity_integration.py"],
+      "readiness": "Authentic staged totals; contract-ready training unavailable"
+    },
+    {
+      "owner": "B",
+      "branch": "feature/counting-replay",
+      "included_source_commit": "ceaffaea759439bbb7bda7c9f9b1507a6a7a5093",
+      "observed_worktree_status": "untracked forecasting/sources/live_evidence/ excluded",
+      "artifacts": ["forecasting/archives/hawaii/manifest.json", "forecasting/archives/hawaii/replay-summary.json", "forecasting/archives/hawaii/evaluation.json", "forecasting/archives/SHA256SUMS"],
+      "code": ["forecasting/archive_replay.py", "forecasting/reporting_discrepancy.py", "forecasting/archives/evaluate_hawaii.py"],
+      "tests": ["tests/test_archive_replay.py"],
+      "readiness": "Authentic sequence audit; strict historical availability unavailable"
+    },
+    {
+      "owner": "C",
+      "branch": "feature/forecast-calibration",
+      "included_source_commit": "1dc2d4c30203f40500d734dd61f3fcb57400a07e",
+      "observed_worktree_status": "clean",
+      "artifacts": ["forecasting/reports/readiness-v1.json"],
+      "code": ["forecasting/research.py"],
+      "tests": ["tests/test_forecast_research.py"],
+      "readiness": "Chronological research orchestration; authentic calibration unavailable"
+    },
+    {
+      "owner": "D",
+      "branch": "feature/trading-research",
+      "included_source_commit": "a55235eb9d618d6d1517c79c7f1ce9b96e074f6f",
+      "observed_worktree_status": "clean",
+      "artifacts": ["docs/Trading_Research_State.md"],
+      "code": ["strategy/research.py", "strategy/ledger.py", "strategy/replay.py"],
+      "tests": ["tests/test_strategy_research.py"],
+      "readiness": "Isolated research evaluator; authenticated forecast bounds and market history unavailable"
+    }
+  ],
+  "integration_order": ["A", "B", "C", "D"],
+  "artifact_policy": "Worker canonical bytes retained; exact source commits pinned; manifest/report hashes independently checked by integration tests",
+  "subsequent_worker_commits": "Excluded until initial integration is stable and tested",
+  "live_dispatch": "DISABLED",
+  "main_merge": "NOT_AUTHORIZED",
+  "push": "NOT_AUTHORIZED"
+}
