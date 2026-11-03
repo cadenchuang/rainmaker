@@ -1,0 +1,147 @@
+# Phase-two integration readiness
+
+Branch: `feature/research-integration`. Common worker baseline:
+`4d344c35c53ef3f0fe74a6aedf3c756f25169f18`. Exact worker inputs and artifact paths
+are pinned in `INTEGRATION_MANIFEST.json`; worker branches were never edited.
+This branch is for fresh independent review, not approval to trade, merge or push.
+
+## Included completed work
+
+- A `36e068fe1fccec02f099cc792a067643fadb5cb1` -> `60a5829`:
+  retained Minnesota historical bytes, strict staging, 2015 floor.
+- B `ceaffaea759439bbb7bda7c9f9b1507a6a7a5093` -> `bb83aba`:
+  retained Hawaii PDFs, parsing, receipt-aware replay and discrepancy analysis.
+- C `1dc2d4c30203f40500d734dd61f3fcb57400a07e` -> `5c2675b`:
+  chronological research orchestration and separate counting scorecards.
+- D `a55235eb9d618d6d1517c79c7f1ce9b96e074f6f` -> `608d041`:
+  deterministic strategy research, isolated reservations and cash accounting.
+
+B's untracked `forecasting/sources/live_evidence/` was excluded. Later worker
+work is not silently incorporated. The initial four commits applied without
+conflicts; neither shared canonical contracts nor approval/execution files changed.
+
+## Narrow integration changes
+
+`forecasting.phase2` verifies the retained worker manifests, rebuilds authentic
+staging/audit artifacts, and publishes an offline, hash-addressed readiness report.
+With `--synthetic`, it exercises real producer/consumer code using explicitly
+invented 2015+ evidence through ridge/local fitting, B's receipt-filtered reducer,
+counting ForecastRecord/replay, C's evaluator and D's research-only decision.
+Each office retains its source SQLite store, CAS inputs, record and outcome bytes.
+
+`strategy.forecast_adapter.nominal_input` verifies nested forecast bytes and exact
+candidate/race/rules mapping. It retains the exact simulated winner frequency;
+it supplies no probability bounds, calibration assertion, or market authentication.
+It always produces unsupported statistical inputs that block entry. Its mapping
+schema is `research-payout-mapping-v1`; timestamps use integer Unix nanoseconds.
+No supported positive statistical-certification adapter is implemented.
+
+C now checks the exact requested pre-election horizon, rather than trusting that
+a predictor returns it. C's stale pre-2015 fixture test is reconciled with A's
+post-2015 fixture, retaining independent floor-rejection tests. D's governor
+allowlist office name is aligned with canonical `GOVERNOR`.
+Any synthetic final-test forecast now marks the whole study synthetic, including
+otherwise REAL-labeled final rows; a regression verifies that authentic counts
+remain zero. Integration reports retain code bytes and the pinned PDF dependency
+version, and root requirements include that worker-pinned archive dependency.
+
+The aspirational bundle names in `COORDINATION.md` were not imposed by rewriting
+worker artifacts. The integration manifest maps their actual formats; the offline
+runner consumes those directly. Original bytes and original manifests stay intact.
+
+## Implemented versus empirically supported
+
+A's authentic staged data cover five regular Minnesota elections: Senate 2018,
+2020, 2024 and governor 2018, 2022. All 87 county rows per election reconcile with
+state totals: **435 election-county pairs**. These are authentic complete-precinct
+returns, not authenticated final contract outcomes. Contract-ready, certified and
+historical-fitting-eligible cases remain **0**. Official rules/person crosswalks,
+certification and historical availability remain missing. One independent archive
+check corroborates Klobuchar's 2024 vote count, not the whole roster or dataset.
+The 120 retained BLS monthly values are current vintage, historically ineligible;
+eligible archived polls and fundamental vintages both remain zero.
+
+B has **20 authentic PDFs** for Hawaii 2022: 15 update reports and five separate
+final comparators. They yield **30 update observations and 10 final observations**
+across two offices, statewide and four reporting jurisdictions, in one cycle.
+Independent recomputation confirms that every jurisdiction final candidate total
+sums to its statewide comparator. Generation-time sequence audit is reproducible;
+strict point-in-time counting forecast backtest readiness remains **UNAVAILABLE**.
+Original receipts/publication times are null. Download time is not backdated and
+HTTP Last-Modified is not used as historical availability. Kalawao geography,
+race rules and person identities still require review. Zero adjudicated reporting
+error samples exist: additions versus corrections cannot generally be identified.
+
+C's pre-election/counting study software is implemented. Authentic forecasts
+scored: **0**. No polling-only or combined probabilistic estimator, calibration
+ranking, validated bound, county-error distribution or coefficient uncertainty
+claim is supported. Splits, fitting membership, exact cutoffs and source checks
+remain fail-closed. Repeated snapshots do not create independent elections.
+
+D implements exact research edge/fee/depth arithmetic, sizing candidates, gross
+reservations and exit recommendations (invalidation, economic value, risk reduction,
+hold-to-settlement, plus a stop-loss benchmark). There is no authentic market-history
+bundle, historical fee schedule or realized fill history. No strategy settings were
+selected and no trading profitability was measured. Full book execution/latency
+modeling, automated strategy selection/holdout, joint-outcome inventory and marked
+portfolio drawdown remain unimplemented. Cash accounting does not fill these gaps.
+
+The $200 campaign gross ceiling, $50 per race and four-race maximum remain hard
+research constraints, with no sale/settlement replenishment. Exact-order manual
+approval for every future real buy and sell remains required. Strategy modules
+and their reachable local imports contain no broker, order endpoint, approval
+mutation or live dispatcher; no credentials were accessed and no orders placed.
+
+## Reproduction and review gate
+
+Use the existing Python environment plus the pinned archive dependency; coordinator
+installed it only under `/tmp/rainmaker-phase2-deps`. Commands from repository root:
+
+```sh
+export PYTHONPATH=/tmp/rainmaker-phase2-deps
+/Users/cadenchuang/Desktop/rainmaker/.venv/bin/python -m pytest -q
+/Users/cadenchuang/Desktop/rainmaker/.venv/bin/python -m forecasting.phase2 --output /tmp/rainmaker-phase2-review --synthetic
+/Users/cadenchuang/Desktop/rainmaker/.venv/bin/python -m forecasting.synthetic_slice --output /tmp/rainmaker-phase2-slice-review
+/Users/cadenchuang/Desktop/rainmaker/.venv/bin/python -m forecasting.archive_replay
+/Users/cadenchuang/Desktop/rainmaker/.venv/bin/python -m forecasting.archives.evaluate_hawaii
+git diff --check
+```
+
+The full suite needs localhost socket access for existing fixture servers.
+Use a new output directory after code/environment changes. An identical repeat
+must preserve report bytes; the runner refuses conflicting readiness output.
+Readiness JSON hashes its body before adding its own `report_ref`; child refs
+resolve in the root CAS or the corresponding office's `artifacts/` directory.
+
+Fresh independent review must inspect provenance/cutoff eligibility, fitting
+membership, forecast/market mapping, null-bound blocking, spending/slot arithmetic
+and manual-approval isolation. Passing software tests is not statistical validation.
+No merge into main, push, autonomous mode or real execution is authorized here.
+
+## Reproduced verification
+
+- Final full suite after all code changes: **407 passed** in 110.33 seconds with
+  localhost permission, including the final-test synthetic-taint regression and
+  five new cross-component cases. `git diff --check` passed.
+- Initial combined suite: **406 passed** in 111.26 seconds; focused worker and
+  cross-component suites: **45 passed** in 32.85 seconds. Before dependency setup,
+  four archive tests failed for missing pypdf; one C test exposed the stale
+  pre-2015-fixture assumption. Both causes were resolved without relaxing gates.
+- Standalone `forecasting.synthetic_slice` completed for both offices with exact
+  replay and final convergence; all fixture years are 2015 onward.
+- `forecasting.phase2 --synthetic` ran twice against
+  `/tmp/rainmaker-phase2-integration-final`; printed JSON was byte-identical and
+  retained CAS reports matched. Readiness body reference:
+  `edcdb66875fa6bc9b9e24eba3f0ade788439c562d39802a1724e538b262b9531`.
+  A review copy is `forecasting/reports/phase2-integration-readiness.json`.
+  Independent recursive verification resolved and hash-checked **155** retained
+  report/dependency CAS objects across the root and both office stores.
+- Standalone Hawaii audit/evaluation reproduced the original retained artifacts.
+  Sequence digest:
+  `e3bde57bb192522ca88985367ca7a426aa68e894cd77e7ca2e2cd01bcb275786`.
+- Python 3.14.0, pypdf 6.21.4; no shared environment changes. Protected contract,
+  approval, dashboard and simulation files remain byte-identical to baseline.
+- After initial stability, A/B still pointed to the pinned commits. A had new
+  uncommitted certified-history/evaluator/requirements work; B had uncommitted
+  live collection/export/market/watchlist work. C/D were clean. All additional
+  worker edits were excluded and untouched. No subsequent worker commits included.

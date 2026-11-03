@@ -1,0 +1,489 @@
+{
+  "archive": {
+    "audit_races": 2,
+    "audit_ref": {
+      "sha256": "9277e47740439942032b083d7fdef64fd6385b82d614682694ddcf01f5f1d180",
+      "uri": "sha256:9277e47740439942032b083d7fdef64fd6385b82d614682694ddcf01f5f1d180"
+    },
+    "evaluation_ref": {
+      "sha256": "87c52316343df490e900b1edde643ee8542693911fa36de8f5e5c27f786bde43",
+      "uri": "sha256:87c52316343df490e900b1edde643ee8542693911fa36de8f5e5c27f786bde43"
+    },
+    "final_comparator_observations": 10,
+    "point_in_time_eligible_update_reports": 0,
+    "reports": 20,
+    "sequence_digest": "e3bde57bb192522ca88985367ca7a426aa68e894cd77e7ca2e2cd01bcb275786",
+    "update_observations": 30
+  },
+  "authentic_election_county_pairs": 435,
+  "authentic_scored_elections": 0,
+  "authentic_staged_elections": 5,
+  "blockers": [
+    "A: official rules/person crosswalk/certification and historical availability not established",
+    "A: historically available polls and fundamental vintages unavailable",
+    "B: original historical receipts/publication availability unknown; print time is not availability",
+    "B: Hawaii reporting-jurisdiction/FIPS partition and roster/rules require independent review",
+    "C: authenticated outcomes/fitting histories and independent calibration vintages unavailable",
+    "C: probability bounds, county error model and parameter uncertainty not validated",
+    "D: authenticated winner-market mapping, executable depth, historical fees/fills/exit history unavailable",
+    "D: full historical strategy selection/holdout and joint-outcome inventory replay unimplemented"
+  ],
+  "contract_ready_training_elections": 0,
+  "counting_model_backtest": "UNAVAILABLE",
+  "environment": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "pypdf": "6.21.4",
+    "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]"
+  },
+  "implementation_ref": {
+    "sha256": "3dce5741dd845f53bd969bcc47a8824e05219c72eb1c56f052819cdc24cd950c",
+    "uri": "sha256:3dce5741dd845f53bd969bcc47a8824e05219c72eb1c56f052819cdc24cd950c"
+  },
+  "input_refs": {
+    "INTEGRATION_MANIFEST.json": {
+      "sha256": "e48a1b0f9ce6cc48611cb4b6775f1374c6b03dcc83ff6589cfbcd96eddf5f5d4",
+      "uri": "sha256:e48a1b0f9ce6cc48611cb4b6775f1374c6b03dcc83ff6589cfbcd96eddf5f5d4"
+    },
+    "forecasting/archives/hawaii/manifest.json": {
+      "sha256": "b763cfcd97b9a6fc9c983a22771634aa543505812d04cdb0f1a03b612c4eabc4",
+      "uri": "sha256:b763cfcd97b9a6fc9c983a22771634aa543505812d04cdb0f1a03b612c4eabc4"
+    },
+    "forecasting/sources/historical/coverage.json": {
+      "sha256": "789a6f35efab66357dd1816a3733e037e621c7c87c53d074c269506d19ec17cd",
+      "uri": "sha256:789a6f35efab66357dd1816a3733e037e621c7c87c53d074c269506d19ec17cd"
+    },
+    "forecasting/sources/historical/manifest.json": {
+      "sha256": "f40ba452bcdeeb7239b52db8eca7404b2c66600813b7e7a8035305b26b63df85",
+      "uri": "sha256:f40ba452bcdeeb7239b52db8eca7404b2c66600813b7e7a8035305b26b63df85"
+    }
+  },
+  "integration_code_refs": {
+    "forecasting/archive_replay.py": {
+      "sha256": "1d954962b2923d670c0d7b767bacb6d23681d1faba014d5e4355f2c0b638b9df",
+      "uri": "sha256:1d954962b2923d670c0d7b767bacb6d23681d1faba014d5e4355f2c0b638b9df"
+    },
+    "forecasting/archives/evaluate_hawaii.py": {
+      "sha256": "657150d7bfa5486b850a4fe5feec3a84df050c485794ac964126cc233fd9f881",
+      "uri": "sha256:657150d7bfa5486b850a4fe5feec3a84df050c485794ac964126cc233fd9f881"
+    },
+    "forecasting/archives/requirements.txt": {
+      "sha256": "633a4eb0ed8597aa7e4ee80c93418463673079c45b3a41f1b16fef330a9dc64e",
+      "uri": "sha256:633a4eb0ed8597aa7e4ee80c93418463673079c45b3a41f1b16fef330a9dc64e"
+    },
+    "forecasting/evaluation.py": {
+      "sha256": "936a1177d400f6976b5f78ac1faf7d95dbe47259777845bf481073d3ec5e6406",
+      "uri": "sha256:936a1177d400f6976b5f78ac1faf7d95dbe47259777845bf481073d3ec5e6406"
+    },
+    "forecasting/evaluation_integrity.py": {
+      "sha256": "2d2d435c0463dc5d7d66c9871b4bd00853f8cc48b86fc961c946bca89beb7bc1",
+      "uri": "sha256:2d2d435c0463dc5d7d66c9871b4bd00853f8cc48b86fc961c946bca89beb7bc1"
+    },
+    "forecasting/integration.py": {
+      "sha256": "ddc902bc8254cbdda08f10c8999c8d0dcda2067036806d166de21df89cc450db",
+      "uri": "sha256:ddc902bc8254cbdda08f10c8999c8d0dcda2067036806d166de21df89cc450db"
+    },
+    "forecasting/phase2.py": {
+      "sha256": "3dce5741dd845f53bd969bcc47a8824e05219c72eb1c56f052819cdc24cd950c",
+      "uri": "sha256:3dce5741dd845f53bd969bcc47a8824e05219c72eb1c56f052819cdc24cd950c"
+    },
+    "forecasting/reporting_discrepancy.py": {
+      "sha256": "ebee36bf1433303fe9e125777449463806a4b42e89ba50296b9f1ce5c66766c0",
+      "uri": "sha256:ebee36bf1433303fe9e125777449463806a4b42e89ba50296b9f1ce5c66766c0"
+    },
+    "forecasting/research.py": {
+      "sha256": "21bfad4bdad97e3792aacb0377de1d9cae84e76abb5c9f029f16d78c9547ed38",
+      "uri": "sha256:21bfad4bdad97e3792aacb0377de1d9cae84e76abb5c9f029f16d78c9547ed38"
+    },
+    "forecasting/synthetic_slice.py": {
+      "sha256": "0a38248d2152d8bb71439580027a0aba0adfd7ad66bf1343058ad987a1375d96",
+      "uri": "sha256:0a38248d2152d8bb71439580027a0aba0adfd7ad66bf1343058ad987a1375d96"
+    },
+    "requirements.txt": {
+      "sha256": "f9ee344257e30b57b29cb695b1ddd7f2bbe5e8ccc0ffe89c784a42d9f40862a6",
+      "uri": "sha256:f9ee344257e30b57b29cb695b1ddd7f2bbe5e8ccc0ffe89c784a42d9f40862a6"
+    },
+    "strategy/forecast_adapter.py": {
+      "sha256": "fe17515f4da1981dd800d0c22f53105b1f6aa8dfab0b03e29751e7638ff6492e",
+      "uri": "sha256:fe17515f4da1981dd800d0c22f53105b1f6aa8dfab0b03e29751e7638ff6492e"
+    },
+    "strategy/ledger.py": {
+      "sha256": "ebe8a4f5604389e683e3e1c832480a28a946f73e7180eaf1c4abd7848286a481",
+      "uri": "sha256:ebe8a4f5604389e683e3e1c832480a28a946f73e7180eaf1c4abd7848286a481"
+    },
+    "strategy/replay.py": {
+      "sha256": "d3db2cd86f98d43472b7318a7c3cb89078f16312f353ba502fa1635f7cc68a30",
+      "uri": "sha256:d3db2cd86f98d43472b7318a7c3cb89078f16312f353ba502fa1635f7cc68a30"
+    },
+    "strategy/research.py": {
+      "sha256": "9d4439dccf947f20eb17f2ff26bd24aa478c70038998d2f2be41f9d258186843",
+      "uri": "sha256:9d4439dccf947f20eb17f2ff26bd24aa478c70038998d2f2be41f9d258186843"
+    }
+  },
+  "limits": {
+    "campaign_gross_usd": "200",
+    "every_real_buy_sell_requires_exact_order_human_approval": true,
+    "max_races": 4,
+    "race_gross_usd": "50"
+  },
+  "live_dispatch": "DISABLED",
+  "pre_election": "UNAVAILABLE",
+  "report_ref": {
+    "sha256": "edcdb66875fa6bc9b9e24eba3f0ade788439c562d39802a1724e538b262b9531",
+    "uri": "sha256:edcdb66875fa6bc9b9e24eba3f0ade788439c562d39802a1724e538b262b9531"
+  },
+  "schema": "rainmaker-phase2-readiness-v1",
+  "status": "BLOCKED",
+  "strategy_performance": "UNAVAILABLE",
+  "synthetic_chains": [
+    {
+      "authentic_scored_elections": 0,
+      "counting_report_ref": {
+        "sha256": "3e0a9f34b5207c143094359800d8b7497ea7155fc6917ef56e64332e770d475e",
+        "uri": "sha256:3e0a9f34b5207c143094359800d8b7497ea7155fc6917ef56e64332e770d475e"
+      },
+      "forecast_ref": {
+        "sha256": "a1b0fa8cb04aed4eb2ceddfd206c824580cf822bb3fe3ffea82280b68b9a7277",
+        "uri": "sha256:a1b0fa8cb04aed4eb2ceddfd206c824580cf822bb3fe3ffea82280b68b9a7277"
+      },
+      "historical_evidence_refs": [
+        {
+          "sha256": "2c1fb1140f1fc602b0b8211a64914dc48743e422442d6e9b195b5dc6bd754907",
+          "uri": "sha256:2c1fb1140f1fc602b0b8211a64914dc48743e422442d6e9b195b5dc6bd754907"
+        },
+        {
+          "sha256": "72ad60ca8f98a28d7d1746df201c55bb87e07733a058d2dd5471ebea037e6146",
+          "uri": "sha256:72ad60ca8f98a28d7d1746df201c55bb87e07733a058d2dd5471ebea037e6146"
+        },
+        {
+          "sha256": "a1dfd75d1b494ec43ab3151f09645f8e2aa2929e67bdfc478bea417537265312",
+          "uri": "sha256:a1dfd75d1b494ec43ab3151f09645f8e2aa2929e67bdfc478bea417537265312"
+        },
+        {
+          "sha256": "c237076680f393fd3650093ebda65606827c1ac60ec44bc720c4820db038a6fb",
+          "uri": "sha256:c237076680f393fd3650093ebda65606827c1ac60ec44bc720c4820db038a6fb"
+        },
+        {
+          "sha256": "cb5f9fa7420f7c5587425ada7941096df85a836af109bdd8293d8629c5cbd749",
+          "uri": "sha256:cb5f9fa7420f7c5587425ada7941096df85a836af109bdd8293d8629c5cbd749"
+        },
+        {
+          "sha256": "9d85723ca1f5a92de4fadb90fb12cbf1b4b9723e20aea2015e8f3686979eadef",
+          "uri": "sha256:9d85723ca1f5a92de4fadb90fb12cbf1b4b9723e20aea2015e8f3686979eadef"
+        }
+      ],
+      "historical_years": [
+        2015,
+        2016,
+        2018,
+        2020,
+        2022,
+        2024
+      ],
+      "integration_code_refs": {
+        "forecasting/archive_replay.py": {
+          "sha256": "1d954962b2923d670c0d7b767bacb6d23681d1faba014d5e4355f2c0b638b9df",
+          "uri": "sha256:1d954962b2923d670c0d7b767bacb6d23681d1faba014d5e4355f2c0b638b9df"
+        },
+        "forecasting/archives/evaluate_hawaii.py": {
+          "sha256": "657150d7bfa5486b850a4fe5feec3a84df050c485794ac964126cc233fd9f881",
+          "uri": "sha256:657150d7bfa5486b850a4fe5feec3a84df050c485794ac964126cc233fd9f881"
+        },
+        "forecasting/archives/requirements.txt": {
+          "sha256": "633a4eb0ed8597aa7e4ee80c93418463673079c45b3a41f1b16fef330a9dc64e",
+          "uri": "sha256:633a4eb0ed8597aa7e4ee80c93418463673079c45b3a41f1b16fef330a9dc64e"
+        },
+        "forecasting/evaluation.py": {
+          "sha256": "936a1177d400f6976b5f78ac1faf7d95dbe47259777845bf481073d3ec5e6406",
+          "uri": "sha256:936a1177d400f6976b5f78ac1faf7d95dbe47259777845bf481073d3ec5e6406"
+        },
+        "forecasting/evaluation_integrity.py": {
+          "sha256": "2d2d435c0463dc5d7d66c9871b4bd00853f8cc48b86fc961c946bca89beb7bc1",
+          "uri": "sha256:2d2d435c0463dc5d7d66c9871b4bd00853f8cc48b86fc961c946bca89beb7bc1"
+        },
+        "forecasting/integration.py": {
+          "sha256": "ddc902bc8254cbdda08f10c8999c8d0dcda2067036806d166de21df89cc450db",
+          "uri": "sha256:ddc902bc8254cbdda08f10c8999c8d0dcda2067036806d166de21df89cc450db"
+        },
+        "forecasting/phase2.py": {
+          "sha256": "3dce5741dd845f53bd969bcc47a8824e05219c72eb1c56f052819cdc24cd950c",
+          "uri": "sha256:3dce5741dd845f53bd969bcc47a8824e05219c72eb1c56f052819cdc24cd950c"
+        },
+        "forecasting/reporting_discrepancy.py": {
+          "sha256": "ebee36bf1433303fe9e125777449463806a4b42e89ba50296b9f1ce5c66766c0",
+          "uri": "sha256:ebee36bf1433303fe9e125777449463806a4b42e89ba50296b9f1ce5c66766c0"
+        },
+        "forecasting/research.py": {
+          "sha256": "21bfad4bdad97e3792aacb0377de1d9cae84e76abb5c9f029f16d78c9547ed38",
+          "uri": "sha256:21bfad4bdad97e3792aacb0377de1d9cae84e76abb5c9f029f16d78c9547ed38"
+        },
+        "forecasting/synthetic_slice.py": {
+          "sha256": "0a38248d2152d8bb71439580027a0aba0adfd7ad66bf1343058ad987a1375d96",
+          "uri": "sha256:0a38248d2152d8bb71439580027a0aba0adfd7ad66bf1343058ad987a1375d96"
+        },
+        "requirements.txt": {
+          "sha256": "f9ee344257e30b57b29cb695b1ddd7f2bbe5e8ccc0ffe89c784a42d9f40862a6",
+          "uri": "sha256:f9ee344257e30b57b29cb695b1ddd7f2bbe5e8ccc0ffe89c784a42d9f40862a6"
+        },
+        "strategy/forecast_adapter.py": {
+          "sha256": "fe17515f4da1981dd800d0c22f53105b1f6aa8dfab0b03e29751e7638ff6492e",
+          "uri": "sha256:fe17515f4da1981dd800d0c22f53105b1f6aa8dfab0b03e29751e7638ff6492e"
+        },
+        "strategy/ledger.py": {
+          "sha256": "ebe8a4f5604389e683e3e1c832480a28a946f73e7180eaf1c4abd7848286a481",
+          "uri": "sha256:ebe8a4f5604389e683e3e1c832480a28a946f73e7180eaf1c4abd7848286a481"
+        },
+        "strategy/replay.py": {
+          "sha256": "d3db2cd86f98d43472b7318a7c3cb89078f16312f353ba502fa1635f7cc68a30",
+          "uri": "sha256:d3db2cd86f98d43472b7318a7c3cb89078f16312f353ba502fa1635f7cc68a30"
+        },
+        "strategy/research.py": {
+          "sha256": "9d4439dccf947f20eb17f2ff26bd24aa478c70038998d2f2be41f9d258186843",
+          "uri": "sha256:9d4439dccf947f20eb17f2ff26bd24aa478c70038998d2f2be41f9d258186843"
+        }
+      },
+      "limitation": "Synthetic component verification; no historical skill or profitability claim",
+      "mapping_ref": {
+        "sha256": "3f12d62b64524eecda7c7232d61576882a7e91f7c5b89d47093d85042a2dac35",
+        "uri": "sha256:3f12d62b64524eecda7c7232d61576882a7e91f7c5b89d47093d85042a2dac35"
+      },
+      "nominal_probability": "15/16",
+      "office": "US_SENATE",
+      "origin": "SYNTHETIC",
+      "outcome_ref": {
+        "sha256": "e90e393a571510e33dfb63351e141816cbd580dc5f1dfafc86b27408812aef4e",
+        "uri": "sha256:e90e393a571510e33dfb63351e141816cbd580dc5f1dfafc86b27408812aef4e"
+      },
+      "pre_election_score": {
+        "baseline_brier": 0.25,
+        "baseline_log_loss": 0.6931471805599453,
+        "baseline_margin_absolute_error": 0.14619883040935672,
+        "brier": 0.0,
+        "covered": 0,
+        "forecast_sha256": "b617253b5f44e435c1703c220647207e78180337de7476fe5b1abfc45f91ce71",
+        "interval_width": 0.0025815370272138094,
+        "limitation": "Single frozen prediction; no accuracy, calibration or historical evaluation claim.",
+        "log_loss": 9.992007221626415e-16,
+        "margin_absolute_error": 0.004220593947241863,
+        "observed": 1,
+        "origin": "SYNTHETIC",
+        "outcome_sha256": "e90e393a571510e33dfb63351e141816cbd580dc5f1dfafc86b27408812aef4e",
+        "phase": "PRE_ELECTION",
+        "probability": 1.0,
+        "race_id": "US:IN:2026-11-03:US_SENATE:CLASS3:REGULAR",
+        "training_ids": [
+          "US:IN:2015-11-03:US_SENATE:CLASS3:REGULAR",
+          "US:IN:2016-11-03:US_SENATE:CLASS3:REGULAR",
+          "US:IN:2018-11-03:US_SENATE:CLASS3:REGULAR",
+          "US:IN:2020-11-03:US_SENATE:CLASS3:REGULAR",
+          "US:IN:2022-11-03:US_SENATE:CLASS3:REGULAR",
+          "US:IN:2024-11-03:US_SENATE:CLASS3:REGULAR"
+        ]
+      },
+      "prior_ref": {
+        "sha256": "2b36feb4381655a23e767e15929bf925885f5677675e1cfcaece3399a66781df",
+        "uri": "sha256:2b36feb4381655a23e767e15929bf925885f5677675e1cfcaece3399a66781df"
+      },
+      "replay_identical": true,
+      "report_ref": {
+        "sha256": "f08e642a517f7e09037a166a7186f582725a646b9178bf24829a5f9aebd874fa",
+        "uri": "sha256:f08e642a517f7e09037a166a7186f582725a646b9178bf24829a5f9aebd874fa"
+      },
+      "rules_ref": {
+        "sha256": "f72d016a102f8cf82d4d850c205090a104fa24d6523db28dfe8b2a53a7ad3604",
+        "uri": "sha256:f72d016a102f8cf82d4d850c205090a104fa24d6523db28dfe8b2a53a7ad3604"
+      },
+      "schema": "phase2-synthetic-chain-v1",
+      "state_ref": {
+        "sha256": "79596d4f672a95829a1563d74159d91777e9c3b6d739ecdd927eafab1d92ab7b",
+        "uri": "sha256:79596d4f672a95829a1563d74159d91777e9c3b6d739ecdd927eafab1d92ab7b"
+      },
+      "strategy": {
+        "action": "BLOCKED",
+        "human_approval_required": true,
+        "quality_flags": [
+          "UNVALIDATED_PROBABILITY_UNCERTAINTY",
+          "UNAUTHENTICATED_MARKET_MAPPING",
+          "SYNTHETIC_INPUT"
+        ],
+        "reasons": [
+          "Missing forecast, executable depth or applicable fees"
+        ]
+      }
+    },
+    {
+      "authentic_scored_elections": 0,
+      "counting_report_ref": {
+        "sha256": "e1794d99566c51872cfcf177367553f369f8178013a47f8d8c4679ec16f6657d",
+        "uri": "sha256:e1794d99566c51872cfcf177367553f369f8178013a47f8d8c4679ec16f6657d"
+      },
+      "forecast_ref": {
+        "sha256": "b7b3fd2d17b645d037d69b90cfb265452b6812f564a71a87876eb47ea395a08d",
+        "uri": "sha256:b7b3fd2d17b645d037d69b90cfb265452b6812f564a71a87876eb47ea395a08d"
+      },
+      "historical_evidence_refs": [
+        {
+          "sha256": "4ede1b172e8d4d2cd742d9628d0c9d08aad9900255eee9e718d2ffbe9804b866",
+          "uri": "sha256:4ede1b172e8d4d2cd742d9628d0c9d08aad9900255eee9e718d2ffbe9804b866"
+        },
+        {
+          "sha256": "1de5939af3a604f9cdea2c5bd94a0cab8ed79b9319f893ba374da0a714e2eaa8",
+          "uri": "sha256:1de5939af3a604f9cdea2c5bd94a0cab8ed79b9319f893ba374da0a714e2eaa8"
+        },
+        {
+          "sha256": "35f702eeeb8de08a2958031b4387e379a5f2d91f2030b33c47d7f9f343b83c61",
+          "uri": "sha256:35f702eeeb8de08a2958031b4387e379a5f2d91f2030b33c47d7f9f343b83c61"
+        },
+        {
+          "sha256": "eabc2aa2987c9f6e855be3789c039ad46fd9e603534e77ebae8066d8bfab2184",
+          "uri": "sha256:eabc2aa2987c9f6e855be3789c039ad46fd9e603534e77ebae8066d8bfab2184"
+        },
+        {
+          "sha256": "35d02dbaca45a417da958845ac3c746fa9367b4d11db635fa8493e4bd5acf30e",
+          "uri": "sha256:35d02dbaca45a417da958845ac3c746fa9367b4d11db635fa8493e4bd5acf30e"
+        },
+        {
+          "sha256": "2455f5b4f3d402262449f3c1e1f9016cacd574d787ecd1910703146770f8b048",
+          "uri": "sha256:2455f5b4f3d402262449f3c1e1f9016cacd574d787ecd1910703146770f8b048"
+        }
+      ],
+      "historical_years": [
+        2015,
+        2016,
+        2018,
+        2020,
+        2022,
+        2024
+      ],
+      "integration_code_refs": {
+        "forecasting/archive_replay.py": {
+          "sha256": "1d954962b2923d670c0d7b767bacb6d23681d1faba014d5e4355f2c0b638b9df",
+          "uri": "sha256:1d954962b2923d670c0d7b767bacb6d23681d1faba014d5e4355f2c0b638b9df"
+        },
+        "forecasting/archives/evaluate_hawaii.py": {
+          "sha256": "657150d7bfa5486b850a4fe5feec3a84df050c485794ac964126cc233fd9f881",
+          "uri": "sha256:657150d7bfa5486b850a4fe5feec3a84df050c485794ac964126cc233fd9f881"
+        },
+        "forecasting/archives/requirements.txt": {
+          "sha256": "633a4eb0ed8597aa7e4ee80c93418463673079c45b3a41f1b16fef330a9dc64e",
+          "uri": "sha256:633a4eb0ed8597aa7e4ee80c93418463673079c45b3a41f1b16fef330a9dc64e"
+        },
+        "forecasting/evaluation.py": {
+          "sha256": "936a1177d400f6976b5f78ac1faf7d95dbe47259777845bf481073d3ec5e6406",
+          "uri": "sha256:936a1177d400f6976b5f78ac1faf7d95dbe47259777845bf481073d3ec5e6406"
+        },
+        "forecasting/evaluation_integrity.py": {
+          "sha256": "2d2d435c0463dc5d7d66c9871b4bd00853f8cc48b86fc961c946bca89beb7bc1",
+          "uri": "sha256:2d2d435c0463dc5d7d66c9871b4bd00853f8cc48b86fc961c946bca89beb7bc1"
+        },
+        "forecasting/integration.py": {
+          "sha256": "ddc902bc8254cbdda08f10c8999c8d0dcda2067036806d166de21df89cc450db",
+          "uri": "sha256:ddc902bc8254cbdda08f10c8999c8d0dcda2067036806d166de21df89cc450db"
+        },
+        "forecasting/phase2.py": {
+          "sha256": "3dce5741dd845f53bd969bcc47a8824e05219c72eb1c56f052819cdc24cd950c",
+          "uri": "sha256:3dce5741dd845f53bd969bcc47a8824e05219c72eb1c56f052819cdc24cd950c"
+        },
+        "forecasting/reporting_discrepancy.py": {
+          "sha256": "ebee36bf1433303fe9e125777449463806a4b42e89ba50296b9f1ce5c66766c0",
+          "uri": "sha256:ebee36bf1433303fe9e125777449463806a4b42e89ba50296b9f1ce5c66766c0"
+        },
+        "forecasting/research.py": {
+          "sha256": "21bfad4bdad97e3792aacb0377de1d9cae84e76abb5c9f029f16d78c9547ed38",
+          "uri": "sha256:21bfad4bdad97e3792aacb0377de1d9cae84e76abb5c9f029f16d78c9547ed38"
+        },
+        "forecasting/synthetic_slice.py": {
+          "sha256": "0a38248d2152d8bb71439580027a0aba0adfd7ad66bf1343058ad987a1375d96",
+          "uri": "sha256:0a38248d2152d8bb71439580027a0aba0adfd7ad66bf1343058ad987a1375d96"
+        },
+        "requirements.txt": {
+          "sha256": "f9ee344257e30b57b29cb695b1ddd7f2bbe5e8ccc0ffe89c784a42d9f40862a6",
+          "uri": "sha256:f9ee344257e30b57b29cb695b1ddd7f2bbe5e8ccc0ffe89c784a42d9f40862a6"
+        },
+        "strategy/forecast_adapter.py": {
+          "sha256": "fe17515f4da1981dd800d0c22f53105b1f6aa8dfab0b03e29751e7638ff6492e",
+          "uri": "sha256:fe17515f4da1981dd800d0c22f53105b1f6aa8dfab0b03e29751e7638ff6492e"
+        },
+        "strategy/ledger.py": {
+          "sha256": "ebe8a4f5604389e683e3e1c832480a28a946f73e7180eaf1c4abd7848286a481",
+          "uri": "sha256:ebe8a4f5604389e683e3e1c832480a28a946f73e7180eaf1c4abd7848286a481"
+        },
+        "strategy/replay.py": {
+          "sha256": "d3db2cd86f98d43472b7318a7c3cb89078f16312f353ba502fa1635f7cc68a30",
+          "uri": "sha256:d3db2cd86f98d43472b7318a7c3cb89078f16312f353ba502fa1635f7cc68a30"
+        },
+        "strategy/research.py": {
+          "sha256": "9d4439dccf947f20eb17f2ff26bd24aa478c70038998d2f2be41f9d258186843",
+          "uri": "sha256:9d4439dccf947f20eb17f2ff26bd24aa478c70038998d2f2be41f9d258186843"
+        }
+      },
+      "limitation": "Synthetic component verification; no historical skill or profitability claim",
+      "mapping_ref": {
+        "sha256": "cd883358a88b1b7824cc335e589f16b71eb06dac349d97ff5e62307371723ebb",
+        "uri": "sha256:cd883358a88b1b7824cc335e589f16b71eb06dac349d97ff5e62307371723ebb"
+      },
+      "nominal_probability": "15/16",
+      "office": "GOVERNOR",
+      "origin": "SYNTHETIC",
+      "outcome_ref": {
+        "sha256": "c980d11d2d7ebcf3dd0868156872cc1e4ecc39ea95480c5ed6c67778b024410b",
+        "uri": "sha256:c980d11d2d7ebcf3dd0868156872cc1e4ecc39ea95480c5ed6c67778b024410b"
+      },
+      "pre_election_score": {
+        "baseline_brier": 0.25,
+        "baseline_log_loss": 0.6931471805599453,
+        "baseline_margin_absolute_error": 0.14619883040935672,
+        "brier": 0.0,
+        "covered": 0,
+        "forecast_sha256": "b32fffd68e5935317fad9a3f7201a57325d42904ba76b3c50c27576dd243a928",
+        "interval_width": 0.0025815370272138094,
+        "limitation": "Single frozen prediction; no accuracy, calibration or historical evaluation claim.",
+        "log_loss": 9.992007221626415e-16,
+        "margin_absolute_error": 0.004220593947241863,
+        "observed": 1,
+        "origin": "SYNTHETIC",
+        "outcome_sha256": "c980d11d2d7ebcf3dd0868156872cc1e4ecc39ea95480c5ed6c67778b024410b",
+        "phase": "PRE_ELECTION",
+        "probability": 1.0,
+        "race_id": "US:OH:2026-11-03:GOVERNOR:GOVERNOR:REGULAR",
+        "training_ids": [
+          "US:OH:2015-11-03:GOVERNOR:GOVERNOR:REGULAR",
+          "US:OH:2016-11-03:GOVERNOR:GOVERNOR:REGULAR",
+          "US:OH:2018-11-03:GOVERNOR:GOVERNOR:REGULAR",
+          "US:OH:2020-11-03:GOVERNOR:GOVERNOR:REGULAR",
+          "US:OH:2022-11-03:GOVERNOR:GOVERNOR:REGULAR",
+          "US:OH:2024-11-03:GOVERNOR:GOVERNOR:REGULAR"
+        ]
+      },
+      "prior_ref": {
+        "sha256": "053671906c98f3643f2bd156c9d21a42dda72aa489c0c65e4e08a1ceb3fc738c",
+        "uri": "sha256:053671906c98f3643f2bd156c9d21a42dda72aa489c0c65e4e08a1ceb3fc738c"
+      },
+      "replay_identical": true,
+      "report_ref": {
+        "sha256": "003b5828ed53ca9e62561769947c177b3ea675f8ecfc126a381fea78b2c60715",
+        "uri": "sha256:003b5828ed53ca9e62561769947c177b3ea675f8ecfc126a381fea78b2c60715"
+      },
+      "rules_ref": {
+        "sha256": "f72d016a102f8cf82d4d850c205090a104fa24d6523db28dfe8b2a53a7ad3604",
+        "uri": "sha256:f72d016a102f8cf82d4d850c205090a104fa24d6523db28dfe8b2a53a7ad3604"
+      },
+      "schema": "phase2-synthetic-chain-v1",
+      "state_ref": {
+        "sha256": "f21c556b4d4951627004a3c4dcb39313052d2cdfb17a524a904d51c1f031aee3",
+        "uri": "sha256:f21c556b4d4951627004a3c4dcb39313052d2cdfb17a524a904d51c1f031aee3"
+      },
+      "strategy": {
+        "action": "BLOCKED",
+        "human_approval_required": true,
+        "quality_flags": [
+          "UNVALIDATED_PROBABILITY_UNCERTAINTY",
+          "UNAUTHENTICATED_MARKET_MAPPING",
+          "SYNTHETIC_INPUT"
+        ],
+        "reasons": [
+          "Missing forecast, executable depth or applicable fees"
+        ]
+      }
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # Rainmaker research coordination
 
+Phase-two integration update: the completed worker commits are now pinned and
+integrated in `INTEGRATION_MANIFEST.json`. See `INTEGRATION_READINESS.md` for
+verified coverage, interface repairs, reproduction and the independent-review gate.
+The original coordination snapshot below is historical; authentic training,
+calibration and strict counting backtesting remain unavailable as documented.
+
 Status: coordination only, 2026-11-03. Integration branch:
 `feature/research-integration`; baseline `4d344c3`. Do not merge into main.
 At inspection A/B/C/D all point to baseline, with no phase-specific commits.
