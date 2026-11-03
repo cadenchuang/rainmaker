@@ -9,46 +9,113 @@
       "branch": "feature/real-election-data",
       "included_source_commit": "36e068fe1fccec02f099cc792a067643fadb5cb1",
       "observed_worktree_status": "clean",
-      "artifacts": ["forecasting/sources/historical/manifest.json", "forecasting/sources/historical/coverage.json", "forecasting/sources/historical/evidence/"],
-      "code": ["forecasting/sources/historical/pipeline.py", "forecasting/history.py"],
-      "tests": ["tests/test_historical_sources.py", "tests/test_forecast_prior.py", "tests/test_evaluation_integrity_integration.py"],
-      "readiness": "Authentic staged totals; contract-ready training unavailable"
+      "artifacts": [
+        "forecasting/sources/historical/manifest.json",
+        "forecasting/sources/historical/coverage.json",
+        "forecasting/sources/historical/evidence/"
+      ],
+      "code": [
+        "forecasting/sources/historical/pipeline.py",
+        "forecasting/history.py"
+      ],
+      "tests": [
+        "tests/test_historical_sources.py",
+        "tests/test_forecast_prior.py",
+        "tests/test_evaluation_integrity_integration.py"
+      ],
+      "readiness": "Authentic staged totals; contract-ready training unavailable",
+      "integration_commit": "60a5829366b57bcc67136226638d13145d4a4496",
+      "artifact_hashes": {
+        "forecasting/sources/historical/manifest.json": "f40ba452bcdeeb7239b52db8eca7404b2c66600813b7e7a8035305b26b63df85",
+        "forecasting/sources/historical/coverage.json": "789a6f35efab66357dd1816a3733e037e621c7c87c53d074c269506d19ec17cd"
+      }
     },
     {
       "owner": "B",
       "branch": "feature/counting-replay",
       "included_source_commit": "ceaffaea759439bbb7bda7c9f9b1507a6a7a5093",
       "observed_worktree_status": "untracked forecasting/sources/live_evidence/ excluded",
-      "artifacts": ["forecasting/archives/hawaii/manifest.json", "forecasting/archives/hawaii/replay-summary.json", "forecasting/archives/hawaii/evaluation.json", "forecasting/archives/SHA256SUMS"],
-      "code": ["forecasting/archive_replay.py", "forecasting/reporting_discrepancy.py", "forecasting/archives/evaluate_hawaii.py"],
-      "tests": ["tests/test_archive_replay.py"],
-      "readiness": "Authentic sequence audit; strict historical availability unavailable"
+      "artifacts": [
+        "forecasting/archives/hawaii/manifest.json",
+        "forecasting/archives/hawaii/replay-summary.json",
+        "forecasting/archives/hawaii/evaluation.json",
+        "forecasting/archives/SHA256SUMS"
+      ],
+      "code": [
+        "forecasting/archive_replay.py",
+        "forecasting/reporting_discrepancy.py",
+        "forecasting/archives/evaluate_hawaii.py"
+      ],
+      "tests": [
+        "tests/test_archive_replay.py"
+      ],
+      "readiness": "Authentic sequence audit; strict historical availability unavailable",
+      "integration_commit": "bb83aba32be053ac160b8fab2924a1d6c50a1cf0",
+      "artifact_hashes": {
+        "forecasting/archives/hawaii/manifest.json": "b763cfcd97b9a6fc9c983a22771634aa543505812d04cdb0f1a03b612c4eabc4",
+        "forecasting/archives/hawaii/replay-summary.json": "924b4264db7907bf71cf4930d65eddaba0e1a9b4b57af039131c8cd645d0ee11",
+        "forecasting/archives/hawaii/evaluation.json": "4d9f06ad5e822a843d3cffaf82928ad10f8dc2af7f4758bba41ba430e0479c7b",
+        "forecasting/archives/SHA256SUMS": "a21c1772b9e2044743b906882f13b32dff83a9e7c7c3298c51196f0d839ea922"
+      }
     },
     {
       "owner": "C",
       "branch": "feature/forecast-calibration",
       "included_source_commit": "1dc2d4c30203f40500d734dd61f3fcb57400a07e",
       "observed_worktree_status": "clean",
-      "artifacts": ["forecasting/reports/readiness-v1.json"],
-      "code": ["forecasting/research.py"],
-      "tests": ["tests/test_forecast_research.py"],
-      "readiness": "Chronological research orchestration; authentic calibration unavailable"
+      "artifacts": [
+        "forecasting/reports/readiness-v1.json"
+      ],
+      "code": [
+        "forecasting/research.py"
+      ],
+      "tests": [
+        "tests/test_forecast_research.py"
+      ],
+      "readiness": "Chronological research orchestration; authentic calibration unavailable",
+      "integration_commit": "5c2675b3e5153a019a9f755b4379c4e1612f9b5b",
+      "artifact_hashes": {
+        "forecasting/reports/readiness-v1.json": "f899655b6e845def56dc6afbd354dfe8bebc127b2f1912c4d35aa1ebf0a3103d"
+      }
     },
     {
       "owner": "D",
       "branch": "feature/trading-research",
       "included_source_commit": "a55235eb9d618d6d1517c79c7f1ce9b96e074f6f",
       "observed_worktree_status": "clean",
-      "artifacts": ["docs/Trading_Research_State.md"],
-      "code": ["strategy/research.py", "strategy/ledger.py", "strategy/replay.py"],
-      "tests": ["tests/test_strategy_research.py"],
-      "readiness": "Isolated research evaluator; authenticated forecast bounds and market history unavailable"
+      "artifacts": [
+        "docs/Trading_Research_State.md"
+      ],
+      "code": [
+        "strategy/research.py",
+        "strategy/ledger.py",
+        "strategy/replay.py"
+      ],
+      "tests": [
+        "tests/test_strategy_research.py"
+      ],
+      "readiness": "Isolated research evaluator; authenticated forecast bounds and market history unavailable",
+      "integration_commit": "608d041647bb276c8af57bdcc270fc76c9a50f0d",
+      "artifact_hashes": {
+        "docs/Trading_Research_State.md": "ff0c9f9ec1d7092362fab9accd6a4aaa61a1e3ccacb758b08d4a67e75ada6bf9"
+      }
     }
   ],
-  "integration_order": ["A", "B", "C", "D"],
+  "integration_order": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
   "artifact_policy": "Worker canonical bytes retained; exact source commits pinned; manifest/report hashes independently checked by integration tests",
   "subsequent_worker_commits": "Excluded until initial integration is stable and tested",
   "live_dispatch": "DISABLED",
   "main_merge": "NOT_AUTHORIZED",
-  "push": "NOT_AUTHORIZED"
+  "push": "NOT_AUTHORIZED",
+  "first_stability_check": {
+    "full_pytest": "406 passed",
+    "focused_pytest": "45 passed",
+    "offline_research_repeat": "byte-identical",
+    "subsequent_worker_commits_included": []
+  }
 }

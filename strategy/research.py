@@ -290,7 +290,7 @@ def evaluate(forecast, book, fees, portfolio, policy, now, *, max_quantity=100):
         return replace(result, reasons=('Missing forecast, executable depth or applicable fees',))
     faults = list(forecast.faults())
     if not any((forecast.race, forecast.rules, office) in policy.allowlist
-               for office in ('US_SENATE', 'US_GOVERNOR')):
+               for office in ('US_SENATE', 'GOVERNOR')):
         faults.append('Race/rules not allowlisted')
     if (book.race, book.rules) != (forecast.race, forecast.rules) or fees.rules != book.rules:
         faults.append('Race/rules mismatch')

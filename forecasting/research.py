@@ -128,6 +128,8 @@ def run_pre_election(outcomes, candidates, design, store, *, official_adapter=No
                     availability=availability) if o.cycle in design.fit and o.race.office == target.race.office)
                 try:
                     record = predict(training, target.race, cutoff, configuration)
+                    require(record.counting_state is None and record.evidence_cutoff == cutoff,
+                            'Pre-election research requires the exact requested horizon')
                     actual = fitted_membership(record, store, official_adapter=official_adapter)
                     allowed = {o.race.race_id for o in training}
                     require(all(h.race.race_id in allowed and h.race.election_date >= START
@@ -173,6 +175,11 @@ def run_pre_election(outcomes, candidates, design, store, *, official_adapter=No
     report['selection_lock'] = store.save(lock).sha256
     report['selected'] = selected
     rows = phase(selected, design.test)  # first access to final prediction/score path
+    if any(r['origin'] == 'SYNTHETIC' for r in rows):
+        report['study_origin'] = 'SYNTHETIC'
+    if report['study_origin'] == 'SYNTHETIC':
+        for row in rows:
+            row['origin'] = 'SYNTHETIC'
     for row in rows:
         p = .5 + weight*(row['probability']-.5)
         row['raw_probability'] = row['probability']
