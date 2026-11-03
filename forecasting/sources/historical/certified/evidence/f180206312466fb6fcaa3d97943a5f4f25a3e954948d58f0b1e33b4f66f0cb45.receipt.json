@@ -1,0 +1,30 @@
+{
+  "final_url": "https://www.sdvote.com/content/dam/rov/shared/candidate-filing/CandidateFilingGuideUpdateJan24.pdf",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Akamai-Request-BC": "[a=23.192.221.202,b=1253151479,c=g,n=US_IL_MOUNTPROSPECT,o=20940],[c=c,n=US_IL_MOUNTPROSPECT,o=20940],[a=203,c=o]",
+    "Connection": "close",
+    "Content-Length": "6780214",
+    "Content-Security-Policy": "frame-ancestors 'self' https://*.sdcounty.ca.gov:*;",
+    "Content-Type": "application/pdf",
+    "Date": "Tue, 03 Nov 2026 21:51:43 GMT",
+    "Last-Modified": "Wed, 24 Jan 2024 23:05:40 GMT",
+    "Server": "Apache",
+    "Strict-Transport-Security": "max-age=86400",
+    "X-Content-Type-Options": "nosniff",
+    "X-Dispatcher": "true",
+    "X-Dispatcher-Server": "dispatcher1",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Vhost": "publish"
+  },
+  "key": "ca-2024-rules-guide",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "4a7e9c5f7a2a26397bc15ca286559cee8807af86ad69cd1b027bef5826aad27b.raw",
+  "retrieved_at": "2026-11-03T21:51:43.937749+00:00",
+  "schema_version": 1,
+  "sha256": "4a7e9c5f7a2a26397bc15ca286559cee8807af86ad69cd1b027bef5826aad27b",
+  "source_version": "Wed, 24 Jan 2024 23:05:40 GMT",
+  "status": 200,
+  "url": "https://www.sdvote.com/content/dam/rov/shared/candidate-filing/CandidateFilingGuideUpdateJan24.pdf"
+}

@@ -1,0 +1,29 @@
+{
+  "final_url": "https://officialdocuments.sos.mn.gov/Document/Details/140194",
+  "headers": {
+    "Cache-Control": "no-cache, no-store",
+    "Connection": "close",
+    "Content-Length": "34598",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Tue, 03 Nov 2026 21:49:16 GMT",
+    "Expect-CT": "max-age=60; enforce",
+    "Expires": "-1",
+    "Pragma": "no-cache",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Set-Cookie": "OSS_SESSION_ENCRYPTED=!Vx/QsdtcXAzvBufSybTPcvpRx1bp/QkNPkFsPsFvDPzURlRyoQEHoyMhDALAXqfHRq9nIjTUhiPYKvqtC63jEcxMi919ww7hO4Zm4x/jLy9QLdyNW9wkF7G4VqUQnIqmM5V4F9R3/2vdrKfSj3AUcJdWAFXHPOs=; path=/; Httponly; Secure; SameSite=LAX",
+    "Strict-Transport-Security": "max-age=31536000; preload",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-XSS-Protection": "1; mode=block"
+  },
+  "key": "mn-2022-details",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "9702ef42941b46dcfc279b0704fe9e8870fe11ee64dee828f94a5321222e7c79.raw",
+  "retrieved_at": "2026-11-03T21:49:16.976326+00:00",
+  "schema_version": 1,
+  "sha256": "9702ef42941b46dcfc279b0704fe9e8870fe11ee64dee828f94a5321222e7c79",
+  "source_version": null,
+  "status": 200,
+  "url": "https://officialdocuments.sos.mn.gov/Document/Details/140194"
+}

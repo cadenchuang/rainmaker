@@ -1,0 +1,31 @@
+{
+  "final_url": "https://elections.cdn.sos.ca.gov/sov/2024-general/sov/complete-sov.pdf",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Connection": "close",
+    "Content-Length": "3357772",
+    "Content-Type": "application/pdf",
+    "Date": "Tue, 03 Nov 2026 21:50:22 GMT",
+    "ETag": "\"b028a80cfd663b66a64758c70a956154\"",
+    "Last-Modified": "Mon, 16 Jun 2025 21:41:53 GMT",
+    "Server": "AmazonS3",
+    "Via": "1.1 194207f2f427c2730464680ebbc6db3e.cloudfront.net (CloudFront)",
+    "X-Amz-Cf-Id": "vLPVKX7HMuyUuZlo31qbobapAQMU5Mk_ZP6D_Thxe_SMqlB_5pBJ8g==",
+    "X-Amz-Cf-Pop": "ORD58-P16",
+    "X-Cache": "Miss from cloudfront",
+    "x-amz-meta-cb-modifiedtime": "Fri, 13 Dec 2024 19:13:23 GMT",
+    "x-amz-server-side-encryption": "AES256",
+    "x-amz-storage-class": "INTELLIGENT_TIERING",
+    "x-amz-version-id": "C7NZeG8uYn3wZhq2HEBdUwUeDY_9vyys"
+  },
+  "key": "ca-2024-canvass",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "ca837adf4817c37b64c4f5972b5fa605b7eeb19b52f7fca425a7cc915c7a0c71.raw",
+  "retrieved_at": "2026-11-03T21:50:23.129464+00:00",
+  "schema_version": 1,
+  "sha256": "ca837adf4817c37b64c4f5972b5fa605b7eeb19b52f7fca425a7cc915c7a0c71",
+  "source_version": "Mon, 16 Jun 2025 21:41:53 GMT",
+  "status": 200,
+  "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/sov/complete-sov.pdf"
+}

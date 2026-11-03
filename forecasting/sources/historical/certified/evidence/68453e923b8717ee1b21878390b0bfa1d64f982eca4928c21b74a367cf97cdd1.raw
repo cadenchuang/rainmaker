@@ -1,0 +1,415 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!-- [if lt IE 7]> <html lang="en" class="ie6 oldie"> <![endif] --><!-- [if IE 7]>    <html lang="en" class="ie7 oldie"> <![endif] --><!-- [if IE 8]>    <html lang="en" class="ie8 oldie"> <![endif] --><!-- [if gt IE 8]> <! --><html lang="en" class="">
+<!-- <![endif] -->
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="object" content="Class_I.xml">
+<meta name="version" content="27.5">
+<meta name="path" content="/Company Home/Sites/senategov/documentLibrary/Senate.gov/senators">
+<meta name="date" content="Monday, November 2, 2026">
+<meta name="time" content="2:23:05 PM EST">
+<meta name="keywords" content="Class I">
+<meta name="bucket" content="senators">
+<meta name="description" content="Class I">
+<title>U.S. Senate: Class I - Senators Whose Term of Service Expire in 2031</title>
+<link type="image/x-icon" rel="shortcut icon" href="/resources/images/us_sen.ico">
+<link rel="stylesheet" href="/resources/styles/bootstrap.min.css">
+<link type="text/css" rel="stylesheet" href="/resources/styles/boilerplate.css">
+<link type="text/css" rel="stylesheet" href="/resources/styles/main-desk.css">
+<link type="text/css" rel="stylesheet" href="/resources/styles/nav_menu.css">
+<link type="text/css" rel="stylesheet" href="/resources/styles/skdslider.css">
+<link rel="stylesheet" href="/resources/fonts/css/font-awesome.min.css">
+<link type="text/css" rel="stylesheet" href="/resources/styles/print.css">
+<link type="text/css" rel="stylesheet" href="/resources/styles/content.css">
+<link rel="stylesheet" href="/resources/assets/css/styles.css">
+<script src="/resources/scripts/jquery-1.11.3.min.js"></script><script src="/resources/scripts/main.js"></script><script type="text/javascript">
+function MM_jumpMenu(targ,selObj,restore){ //v3.0
+  eval(targ+".location='"+selObj.options[selObj.selectedIndex].value+"'");
+  if (restore) selObj.selectedIndex=0;
+}
+</script>
+</head>
+<body onload="myFunction()">
+<section class="width-full bg-white height-4">
+<div></div>
+</section>
+<section class="custom-sticky-0">
+<div id="find-sen" class="padding-x-3 mobile:padding-x-3 desktop:padding-x-3 topbar-with-components">
+<div class="default-container padding-y-105">
+<div class="grid-row grid-gap-1 desktop:grid-gap-3 flex-row flex-align-center">
+<div><img class="us-flag width-6" src="/resources/assets/usFlag.png" alt="U.S. Flag"></div>
+<div>
+<form name="findSenators" method="post">
+ <label for="findsenator" class="usa-sr-only">Select your state</label>
+        <select class="usa-select cursor-pointer radius-pill" name="options" id="findsenator" onChange="MM_jumpMenu('parent',this,0)">
+                <option value="/states/">Find Your Senators</option>
+                <option value="/states/AL/intro.htm">Alabama</option>
+                <option value="/states/AK/intro.htm">Alaska</option>
+                <option value="/states/AZ/intro.htm">Arizona</option>
+                <option value="/states/AR/intro.htm">Arkansas</option>
+                <option value="/states/CA/intro.htm">California</option>
+                <option value="/states/CO/intro.htm">Colorado</option>
+                <option value="/states/CT/intro.htm">Connecticut</option>
+                <option value="/states/DE/intro.htm">Delaware</option>
+                <option value="/states/FL/intro.htm">Florida</option>
+                <option value="/states/GA/intro.htm">Georgia</option>
+                <option value="/states/HI/intro.htm">Hawaii</option>
+                <option value="/states/ID/intro.htm">Idaho</option>
+                <option value="/states/IL/intro.htm">Illinois</option>
+                <option value="/states/IN/intro.htm">Indiana</option>
+                 <option value="/states/IA/intro.htm">Iowa</option>
+                <option value="/states/KS/intro.htm">Kansas</option>
+                <option value="/states/KY/intro.htm">Kentucky</option>
+                <option value="/states/LA/intro.htm">Louisiana</option>
+                <option value="/states/ME/intro.htm">Maine</option>
+                <option value="/states/MD/intro.htm">Maryland</option>
+                <option value="/states/MA/intro.htm">Massachusetts</option>
+                <option value="/states/MI/intro.htm">Michigan</option>
+                <option value="/states/MN/intro.htm">Minnesota</option>
+                <option value="/states/MS/intro.htm">Mississippi</option>
+                <option value="/states/MO/intro.htm">Missouri</option>
+                <option value="/states/MT/intro.htm">Montana</option>
+                <option value="/states/NE/intro.htm">Nebraska</option>
+                <option value="/states/NV/intro.htm">Nevada</option>
+                <option value="/states/NH/intro.htm">New Hampshire</option>
+                <option value="/states/NJ/intro.htm">New Jersey</option>
+                <option value="/states/NM/intro.htm">New Mexico</option>
+                <option value="/states/NY/intro.htm">New York</option>
+                <option value="/states/NC/intro.htm">North Carolina</option>
+                <option value="/states/ND/intro.htm">North Dakota</option>
+                <option value="/states/OH/intro.htm">Ohio</option>
+                <option value="/states/OK/intro.htm">Oklahoma</option>
+                <option value="/states/OR/intro.htm">Oregon</option>
+                <option value="/states/PA/intro.htm">Pennsylvania</option>
+                <option value="/states/RI/intro.htm">Rhode Island</option>
+                <option value="/states/SC/intro.htm">South Carolina</option>
+                <option value="/states/SD/intro.htm">South Dakota</option>
+                <option value="/states/TN/intro.htm">Tennessee</option>
+                <option value="/states/TX/intro.htm">Texas</option>
+                <option value="/states/UT/intro.htm">Utah</option>
+                <option value="/states/VT/intro.htm">Vermont</option>
+                <option value="/states/VA/intro.htm">Virginia</option>
+                <option value="/states/WA/intro.htm">Washington</option>
+                <option value="/states/WV/intro.htm">West Virginia</option>
+                <option value="/states/WI/intro.htm">Wisconsin</option>
+                <option value="/states/WY/intro.htm">Wyoming</option>
+        </select>
+         </form>
+</div>
+
+<div class="display-none mobile:display-none desktop:display-block">
+<section class="activity-buttons">
+<button type="button" class="usa-button radius-pill"><a target="_blank" id="floorlink" aria-label="link to floor webcast or floor activity files"><span class="recent-floor-activity-label"></span></a></button>
+</section>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div id="TopBanner" class="padding-top-1 tablet:padding-top-6 section-senate-banner bg-no-repeat bg-cover width-full ">
+<div class="padding-x-3">
+<div class="default-container">
+<a href="/"><img src="/resources/assets/senate_logo.png" class="cursor-pointer" alt="Senate logo linking to www.senate.gov"></a>
+</div>
+</div>
+</div>
+</section>
+<section class="display-block tablet:display-block desktop:display-none custom-sticky-1">
+<div style="background-color: #477fa7;">
+<mobile-menu-component></mobile-menu-component>
+</div>
+</section>
+<app-main-menu active-menu="senator-toggle"></app-main-menu>
+<div class="default-container">
+<section style="background-color: #c6cace;" class="display-block desktop:display-none">
+<div id="FloorActivity" class="padding-2 display-flex flex-justify-center">
+<section class="activity-buttons">
+<button type="button" class="usa-button radius-pill-mobile"><a target="_blank" id="floorlink_mobile"><span class="contentdata_mobile"></span></a></button>
+</section>
+</div>
+</section>
+</div>
+<main tabindex="-1" id="main-content" class="gridContainer clearfix default-container">
+<div id="secondary_col2" class="fluid">
+<section class="fluid " id="senators_header">
+<div style="padding-bottom:20px; float:left;">
+<!DOCTYPE div PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<div>
+<a href="/">Home</a>
+<span style="font-size: 20px;"> » </span>
+<a href="/senators/index.htm">Senators</a>
+<span style="font-size: 20px;"> » </span>
+<a href="/senators/qualifications_termsofservice.htm">Qualifications &amp; Terms of Service</a>
+</div>
+
+</div>
+<div id="h1_action_icons" class="fluid"><a href="javascript:if(window.print)window.print()"><i class="fa fa-print"></i></a>
+    <!--<a href="index.html"><i class="fa fa-share"></i></a>-->
+</div>
+<div style="clear:both"></div>
+<h1>Class I - Senators Whose Term of Service Expire in 2031</h1>
+</section>
+<!--
+      BEGIN MAIN
+    -->
+<a href="#main-content" class="usa-skipnav">Skip to main content</a><a name="#top"></a>
+<p>
+<P>Class I terms run from the beginning of the 119th Congress on January 3, 2025, to the end of the 121st Congress on January 3, 2031. Senators in Class I were elected to office in the November 2024 general election, unless they took their seat through appointment or special election.  
+        </P>
+</p>
+<div width="100%">
+<div style="float:left; max-width:720px; min-width: 200px; width:50%;">
+<span class="contenttitle">Democrats</span>
+<table>
+<tr>
+<td><a href="https://alsobrooks.senate.gov/">Alsobrooks, Angela D.</a> (D-MD)</td>
+</tr>
+<tr>
+<td><a href="https://www.baldwin.senate.gov/">Baldwin, Tammy</a> (D-WI)</td>
+</tr>
+<tr>
+<td><a href="https://www.bluntrochester.senate.gov/">Blunt Rochester, Lisa</a> (D-DE)</td>
+</tr>
+<tr>
+<td><a href="https://www.cantwell.senate.gov">Cantwell, Maria</a> (D-WA)</td>
+</tr>
+<tr>
+<td><a href="https://www.gallego.senate.gov/">Gallego, Ruben</a> (D-AZ)</td>
+</tr>
+<tr>
+<td><a href="https://www.gillibrand.senate.gov">Gillibrand, Kirsten E.</a> (D-NY)</td>
+</tr>
+<tr>
+<td><a href="https://www.heinrich.senate.gov/">Heinrich, Martin</a> (D-NM)</td>
+</tr>
+<tr>
+<td><a href="https://www.hirono.senate.gov/">Hirono, Mazie K.</a> (D-HI)</td>
+</tr>
+<tr>
+<td><a href="https://www.kaine.senate.gov/">Kaine, Tim</a> (D-VA)</td>
+</tr>
+<tr>
+<td><a href="https://www.kim.senate.gov/">Kim, Andy</a> (D-NJ)</td>
+</tr>
+<tr>
+<td><a href="https://www.klobuchar.senate.gov/">Klobuchar, Amy</a> (D-MN)</td>
+</tr>
+<tr>
+<td><a href="https://www.murphy.senate.gov/">Murphy, Christopher</a> (D-CT)</td>
+</tr>
+<tr>
+<td><a href="https://www.rosen.senate.gov">Rosen, Jacky</a> (D-NV)</td>
+</tr>
+<tr>
+<td><a href="https://www.schiff.senate.gov">Schiff, Adam B.</a> (D-CA)</td>
+</tr>
+<tr>
+<td><a href="https://www.slotkin.senate.gov/">Slotkin, Elissa</a> (D-MI)</td>
+</tr>
+<tr>
+<td><a href="https://www.warren.senate.gov">Warren, Elizabeth</a> (D-MA)</td>
+</tr>
+<tr>
+<td><a href="https://www.whitehouse.senate.gov/">Whitehouse, Sheldon</a> (D-RI)</td>
+</tr>
+</table>
+</div>
+<div style="float:left; max-width:720px; min-width: 200px; width:50%;">
+<span class="contenttitle">Republicans</span>
+<table>
+<tr>
+<td><a href="https://www.banks.senate.gov/">Banks, Jim</a> (R-IN)</td>
+</tr>
+<tr>
+<td><a href="https://www.barrasso.senate.gov">Barrasso, John</a> (R-WY)</td>
+</tr>
+<tr>
+<td><a href="https://www.blackburn.senate.gov">Blackburn, Marsha</a> (R-TN)</td>
+</tr>
+<tr>
+<td><a href="https://www.cramer.senate.gov">Cramer, Kevin</a> (R-ND)</td>
+</tr>
+<tr>
+<td><a href="https://www.cruz.senate.gov">Cruz, Ted</a> (R-TX)</td>
+</tr>
+<tr>
+<td><a href="https://www.curtis.senate.gov/">Curtis, John R.</a> (R-UT)</td>
+</tr>
+<tr>
+<td><a href="https://www.fischer.senate.gov">Fischer, Deb</a> (R-NE)</td>
+</tr>
+<tr>
+<td><a href="https://www.hawley.senate.gov">Hawley, Josh</a> (R-MO)</td>
+</tr>
+<tr>
+<td><a href="https://www.justice.senate.gov/">Justice, James C.</a> (R-WV)</td>
+</tr>
+<tr>
+<td><a href="https://mccormick.senate.gov/">McCormick, David</a> (R-PA)</td>
+</tr>
+<tr>
+<td><a href="https://www.moreno.senate.gov">Moreno, Bernie</a> (R-OH)</td>
+</tr>
+<tr>
+<td><a href="https://www.rickscott.senate.gov/">Scott, Rick</a> (R-FL)</td>
+</tr>
+<tr>
+<td><a href="https://www.sheehy.senate.gov/">Sheehy, Tim</a> (R-MT)</td>
+</tr>
+<tr>
+<td><a href="https://www.wicker.senate.gov">Wicker, Roger F.</a> (R-MS)</td>
+</tr>
+<tr>
+<td class="contenttitle">
+<br>Independents</td>
+</tr>
+<tr>
+<td><a href="https://www.king.senate.gov/">King, Angus S., Jr.</a> (I-ME)</td>
+</tr>
+<tr>
+<td><a href="https://www.sanders.senate.gov/">Sanders, Bernard</a> (I-VT)</td>
+</tr>
+</table>
+</div>
+</div>
+<div style="clear:both"></div>
+<hr>
+<p>
+<P>
+<A href="/about/origins-foundations/senate-and-constitution/constitution.htm#a1_sec3">Article I, section 3</A> of the U.S. Constitution mandates the Senate's class structure.
+            </P>
+<P>
+<A href="/about/origins-foundations/senate-and-constitution/constitution.htm#amdt_17_(1913)">Amendment XVII</A> (1913) provides for direct election of Senators.
+            </P>
+</p>
+<!--
+      END MAIN
+    -->
+</div>
+<div id="secondary_col1" class="fluid">
+<!DOCTYPE noindex PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<noindex>
+<div class="fluid" id="senators">
+<ul>
+<li class="accordion-leftnav-nochild">
+<a href="/senators/senators-contact.htm">Contact Your Senators</a>
+</li>
+<li class="accordion-leftnav-nochild">
+<a href="/senators/leadership.htm">Leadership &amp; Officers</a>
+</li>
+<li class="accordion-leftnav-nochild">
+<a href="/senators/former_senators.htm">Former Senators</a>
+</li>
+<li class="accordion-leftnav-nochild">
+<a class="active" href="/senators/qualifications_termsofservice.htm">Qualifications &amp; Terms of Service</a>
+</li>
+<li class="accordion-leftnav-nochild">
+<a href="/senators/facts_milestones.htm">Facts &amp; Milestones</a>
+</li>
+<li class="accordion-leftnav-nochild">
+<a href="/states/statesmap.htm">States in the Senate</a>
+</li>
+</ul>
+</div>
+</noindex>
+
+<!--
+            BEGIN TEASERS
+          -->
+<!--****** ClassII.xml Version: 8.0 was generated at: Tuesday, January 3, 2023: 1:18 PM EST in folder: /Company Home/Sites/senategov/documentLibrary/Senate.gov/reference/common/teaser **--><aside class="fluid sidebar_link_container">
+<div class="fluid content_column_container">
+<h3>Class II </h3>
+<span style="padding-top:5px" class="teasertext">
+<p>Senators in <a href="/senators/Class_II.htm">Class II</a> were elected to office in the November 2020 general election, unless they took their seat through appointment or special election. Their terms run from the beginning of the 117th Congress on January 3, 2021 to the end of the 119th Congress on January 3, 2027.</p>
+</span>
+</div>
+</aside>
+
+<br>
+<!--****** ClassIII.xml Version: 16.2 was generated at: Tuesday, January 3, 2023: 1:18 PM EST in folder: /Company Home/Sites/senategov/documentLibrary/Senate.gov/reference/common/teaser **--><aside class="fluid sidebar_link_container">
+<div class="fluid content_column_container">
+<h3>Class III </h3>
+<span style="padding-top:5px" class="teasertext">
+<p>Senators in <a href="/senators/Class_III.htm">Class III</a> were elected to office in the November 2022 general election, unless they took their seat through appointment or special election. Their terms run from the beginning of the 118th Congress on January 3, 2023 to the end of the 120th Congress on January 3, 2029.</p>
+</span>
+</div>
+</aside>
+
+<br>
+<!--****** Biographical_Directory.xml Version: 2.2 was generated at: Wednesday, June 19, 2019: 1:56 PM EDT in folder: /Company Home/Sites/senategov/documentLibrary/Senate.gov/artandhistory/history/common/teaser **--><aside class="fluid sidebar_link_container">
+<div class="fluid content_column_container">
+<h3>Biographical Directory </h3>
+<div style="padding-top:5px" class="teasertext">
+<p>The <a href="http://bioguide.congress.gov/biosearch/biosearch.asp">Directory</a> provides information about former and current senators.</p>
+</div>
+<div></div>
+<div class="teasertext"></div>
+</div>
+</aside>
+
+<br>
+<!--
+            END TEASERS
+          -->
+</div>
+</main>
+ <!-- return to top: start -->
+    <div class="default-container width-full bg-white" style="width:89.127%;>
+        <div class=" return-to-top-with-logo-wrapper ">
+            <div class="display-flex flex-justify-center flex-align-center">
+                <div class="display-flex flex-column">
+                    <img src="/resources/assets/senate_logo_footer.png" alt="Senate logo">
+                    <br>
+                    <div id="topRemove"><a href="#top">Return to top</a></div>
+                    <br>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- return to top: end -->
+
+<mega-footer-component></mega-footer-component>
+<mini-footer-component>
+<section>
+    <ul style="background-color: #dfe1e2;"
+        class="grid-row widescreen:display-flex widescreen:flex-row  flex-justify-center text-black usa-footer__primary-link margin-top-0" id="RemoveFooter">
+        <li class="grid-col-12 text-center tablet:grid-col-auto desktop:grid-col-auto">
+            <a class="text-no-underline text-ink hover:text-underline" href="/general/contacting.htm">Contact</a>
+            <span class="margin-x-1">|</span>
+            <a class="text-no-underline text-ink hover:text-underline" href="/general/content_responsibility.htm">Content
+                Responsibility</a>
+            <span class="margin-x-1">|</span>
+        </li>
+
+        <li class="grid-col-12 text-center tablet:grid-col-auto desktop:grid-col-auto">
+            <a class="text-no-underline text-ink hover:text-underline" href="/usage/internetpolicy.htm">Usage
+                Policy</a>
+            <span class="margin-x-1">|</span>
+            <a class="text-no-underline text-ink hover:text-underline" href="/general/privacy.htm">Privacy
+                Policy</a>
+            <span class="margin-x-1">|</span>
+        </li>
+
+        <li class="grid-col-12 text-center tablet:grid-col-auto desktop:grid-col-auto">
+             <a class="text-no-underline text-ink hover:text-underline" href="/visiting/employment.htm">Employment &amp; Internships</a>
+            <span class="margin-x-1">|</span>
+            <a class="text-no-underline text-ink hover:text-underline" href="/visiting/procurement.htm">Procurement</a>
+            <span class=" margin-x-1">|</span>
+        </li>
+
+        <li class="grid-col-12 text-center tablet:grid-col-auto desktop:grid-col-auto">
+           <a class="text-no-underline text-ink hover:text-underline" href="https://www.visitthecapitol.gov/">Visit the
+                Capitol</a>
+            <!--<span class="margin-x-1">|</span>
+            <a class="text-no-underline text-ink hover:text-underline" href="/index.htm">www.senate.gov</a>
+            <span class="margin-x-1"></span>-->
+        </li>
+    </ul>
+</section>
+</mini-footer-component>
+<script src="/resources/scripts/floor_status_new.js"></script><script type="module" src="/resources/assets/js/layout/app-main-menu/app-main-menu.js"></script><script type="module" src="/resources/assets/js/components/menu/primarymenu-component.js"></script><script src="/resources/assets/js/components/global-mega-menu.js"></script><script type="module" src="/nav/master_list.js"></script><script type="module" src="/resources/assets/js/components/breadcrumbs-header.js"></script><script type="module" src="/resources/assets/js/components/breadcrumbs-footer.js"></script><script type="module" src="/resources/assets/js/components/mega-footer/mega-footer.js"></script><script type="module" src="/resources/assets/js/components/mini-footer/mini-footer.js"></script><script type="module" src="/resources/assets/js/components/mobile-menu/mobile-menu.js"></script><script src="/resources/assets/js/uswds.min.js"></script>
+</body>
+</html>

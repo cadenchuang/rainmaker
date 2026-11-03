@@ -37,8 +37,13 @@ rules/roster, normalized source observations, and an explicit final-contest cove
 assessment. Unknown, partial, missing, overlapping, mixed-origin and test-release
 inputs cannot become verified complete real labels. Hashes and enum labels alone
 are not authentication. An adapter is evaluator trust configuration, never supplied
-by the fitted model. The repository has no production official complete-result
-adapter; its positive protocol test uses invented bytes and a mock adapter only.
+by the fitted model. The evaluator can now explicitly install the reviewed
+`forecasting.sources.historical.certified.adapter.CertifiedArchive` policy for
+the two pinned certified historical elections described in
+[sources/historical/certified/README.md](sources/historical/certified/README.md).
+Additional selection validation requires every supporting official raw payload;
+historical label availability includes the latest selected supporting receipt.
+This adds authentic labels, not evaluated forecasts or historical fitting vintages.
 
 ## Verified fitting membership
 

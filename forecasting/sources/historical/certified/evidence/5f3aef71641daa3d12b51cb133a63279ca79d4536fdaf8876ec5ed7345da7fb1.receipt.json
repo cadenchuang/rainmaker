@@ -1,0 +1,24 @@
+{
+  "final_url": "https://vigarchive.sos.ca.gov/2024/general/voter-info/info-about-candidate-statements.htm",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Date": "Tue, 03 Nov 2026 21:50:54 GMT",
+    "Server": "Apache/2.2.15 (Red Hat)",
+    "Set-Cookie": "visid_incap_1843931=cYURV6nOQnGG2z/wHpMiBT5X6moAAAAAQUIPAAAAAAD04JMoIH0d87NsIk7jixmK; expires=Wed, 03 Nov 2027 07:34:28 GMT; HttpOnly; path=/; Domain=.sos.ca.gov",
+    "Transfer-Encoding": "chunked",
+    "X-CDN": "Imperva",
+    "X-Iinfo": "15-86730270-86730272 NNNY CT(52 107 0) RT(1793742654789 20) q(0 0 0 0) r(1 1) U12"
+  },
+  "key": "ca-2024-guide",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "393fdf7ec1f372f378a65131cff503c83bf1bf075919e2cc9c7fe99a30bb4826.raw",
+  "retrieved_at": "2026-11-03T21:50:54.989843+00:00",
+  "schema_version": 1,
+  "sha256": "393fdf7ec1f372f378a65131cff503c83bf1bf075919e2cc9c7fe99a30bb4826",
+  "source_version": null,
+  "status": 200,
+  "url": "https://vigarchive.sos.ca.gov/2024/general/voter-info/info-about-candidate-statements.htm"
+}

@@ -1,0 +1,27 @@
+{
+  "final_url": "https://validate.perfdrive.com/?ssa=4f57f174-9f3d-40b3-8c73-cd3cc337a163&ssb=63322251951&ssc=https%3A%2F%2Fwww.sos.mn.gov%2Felections-voting%2Felection-results%2F2024%2F2024-general-election-results%2F2024-state-canvassing-board-general%2F&ssi=3a5cfd9b-cxge-4d0f-852e-86751092dec8&ssk=botmanager_support@radware.com&ssm=04066004656020624106512476939392&ssn=ae27240581467c2ed0e43005ae8c92806fe85f4a124b-fa06-4108-9b714c&sso=2f17f380-cee4c23d9b952575a288ca10266fce5cda44b9f2de49c72f&ssp=37777546741793702650179375986241119&ssq=23023974255639878291842556141721308068395&ssr=NjYuMjU0LjIyOC4yMTA=&sst=Python-urllib/3.14&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1ZjRhMTI0Yi1mYTA2LTQxMDgtOTM4MC1jZWU0YzIzZDliOTUxLTE3OTM3NDI1NTY2MTMwLTAwNTRkYWRhMTdjMDNmODljMjExMCIsInV6bXgiOiI3ZmMwMDA1MjkwMTdjYy04Mzk4LTQ5NTktOWEzZS1iNDMyODM4YmUxNGUxLTE3OTM3NDI1NTY2MTMwLTAwYzdiYmYwZDY2YzdjNjliYTIxMCIsInJkIjoibW4uZ292In0=",
+  "headers": {
+    "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "Connection": "close",
+    "Content-Length": "15142",
+    "Content-Type": "text/html; charset=UTF-8",
+    "cache-control": "no-store, no-cache, must-revalidate",
+    "date": "Tue, 03 Nov 2026 21:49:16 GMT",
+    "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+    "pragma": "no-cache",
+    "server": "Apache",
+    "set-cookie": "PHPSESSID=a52gblmt1mljs8lq9qov4ijjr3; path=/; secure",
+    "vary": "Accept-Encoding",
+    "via": "1.1 google"
+  },
+  "key": "mn-2024-authority",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "195ea2ed9df1b5fd0183a76c364861ef7d1482d60e80f07408855314aab6270d.raw",
+  "retrieved_at": "2026-11-03T21:49:16.745779+00:00",
+  "schema_version": 1,
+  "sha256": "195ea2ed9df1b5fd0183a76c364861ef7d1482d60e80f07408855314aab6270d",
+  "source_version": null,
+  "status": 200,
+  "url": "https://www.sos.mn.gov/elections-voting/election-results/2024/2024-general-election-results/2024-state-canvassing-board-general/"
+}

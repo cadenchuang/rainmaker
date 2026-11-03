@@ -142,3 +142,8 @@ coverage/missingness and historical-availability limitations. It currently check
 five Minnesota regular elections and 435 election–county pairs, with no certified
 or contract-ready historical outcomes. This does not change the live 2026 test
 release quarantine described above.
+
+The follow-up [certified archive](historical/certified/README.md) supplies two
+independently verified certified label artifacts (145 county observations).
+California passes the current roster prerequisites; Minnesota retains unresolved
+write-ins. Historical pre-election fit/replay eligibility remains zero.

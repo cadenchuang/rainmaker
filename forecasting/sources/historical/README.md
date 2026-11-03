@@ -1,5 +1,9 @@
 # Historical source pipeline v1
 
+The counts below describe the original staging snapshot. The follow-up
+[certified archive](certified/README.md) now publishes two independently verified
+certified label artifacts, with separate model and historical-replay eligibility.
+
 This is an acquisition and normalization **staging archive**, not an evaluated
 forecast dataset. Existing contracts, source storage and model interfaces are
 preserved. `promote` produces the existing `CountingObservation` objects only with

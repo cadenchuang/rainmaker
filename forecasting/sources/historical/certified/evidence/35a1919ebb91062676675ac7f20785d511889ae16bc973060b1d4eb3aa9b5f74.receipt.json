@@ -1,0 +1,27 @@
+{
+  "final_url": "https://validate.perfdrive.com/?ssa=a9d8ffd7-f352-42b6-b0e6-99b25a6845f4&ssb=67361289094&ssc=https%3A%2F%2Fwww.sos.mn.gov%2Felections-voting%2Felection-results%2F2020%2F2020-general-election-results%2F2020-state-canvassing-board-general%2F&ssi=640ec486-cxge-49c9-9d3f-0d0fd9cc1bc5&ssk=botmanager_support@radware.com&ssm=28813200703924859108049762064320&ssn=177b42eaf5feef5292d60408bc918e2b1df5f8bd9d6d-c9f0-4153-aeb2dd&sso=e615705e-03c5fb9c3f4e672bfbf82e3975dedf7e686ac112db32ba41&ssp=96827848751793718009179372832347023&ssq=10162894260201974907342602351672200360242&ssr=NjYuMjU0LjIyOC4yMTA=&sst=Python-urllib/3.14&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmOGJkOWQ2ZC1jOWYwLTQxNTMtYTA1ZS0wM2M1ZmI5YzNmNGUxLTE3OTM3NDI2MDI1MTcwLTAwNTI0ZDdhODEwZjEwZWU4ZDMxMCIsInJkIjoibW4uZ292IiwidXpteCI6IjdmYzAwMDBjY2QzNWIyLTgyMmMtNGVkYi1iNmVmLTg3MGIyZmY0YmEwNTEtMTc5Mzc0MjYwMjUxNzAtMDBjZjIxNTkwZDE2ODRmNTU3ZTEwIn0=",
+  "headers": {
+    "Alt-Svc": "h3=\":443\"; ma=2592000",
+    "Connection": "close",
+    "Content-Length": "15142",
+    "Content-Type": "text/html; charset=UTF-8",
+    "cache-control": "no-store, no-cache, must-revalidate",
+    "date": "Tue, 03 Nov 2026 21:50:02 GMT",
+    "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+    "pragma": "no-cache",
+    "server": "Apache",
+    "set-cookie": "PHPSESSID=ett26k0i07kkd1g8bsfqvorkgv; path=/; secure",
+    "vary": "Accept-Encoding",
+    "via": "1.1 google"
+  },
+  "key": "mn-2020-authority",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "ee728b656fb248eabbd646c6f85bf5ea4123c9d33fe521d7dc88df22a20cb1e2.raw",
+  "retrieved_at": "2026-11-03T21:50:02.701757+00:00",
+  "schema_version": 1,
+  "sha256": "ee728b656fb248eabbd646c6f85bf5ea4123c9d33fe521d7dc88df22a20cb1e2",
+  "source_version": null,
+  "status": 200,
+  "url": "https://www.sos.mn.gov/elections-voting/election-results/2020/2020-general-election-results/2020-state-canvassing-board-general/"
+}

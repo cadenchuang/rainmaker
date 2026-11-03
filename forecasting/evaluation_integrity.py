@@ -1,8 +1,8 @@
 """Fail-closed evaluation boundaries for source labels and supported fitted inputs.
 
 CAS hashes establish integrity, not official provenance. An official adapter is
-trusted evaluator configuration, never supplied by a model/report. No production
-official complete-result adapter is currently available in this repository.
+trusted evaluator configuration, never supplied by a model/report. The reviewed historical
+canvass adapter is installed explicitly by evaluator configuration.
 """
 from dataclasses import dataclass, replace
 from datetime import datetime
@@ -194,6 +194,8 @@ def _historical_document(history, selection, store, official_adapter=None):
     require(all(r.quantities.valid_contest_votes is not None and sum(r.votes) == r.quantities.valid_contest_votes
                 for r in counts.rows), 'Complete historical contest-vote accounting required')
     origin = verify_sources(history.race, history.observations, store, official_adapter)
+    if origin == 'REAL' and callable(getattr(official_adapter, 'validate_selection', None)):
+        official_adapter.validate_selection(history.race, selection, store)
     return dict(schema='complete-history-outcome-v1', history=historical_payload(history),
         selection=json.loads(canonical_json(selection)), partition=json.loads(canonical_json(partition)),
         candidate_ids=[c.candidate_id for c in history.race.candidates], votes=list(history.votes), origin=origin,
@@ -213,8 +215,9 @@ def outcome_available_at(outcome, verified_binding):
     """Availability includes all adjudication/comparison evidence, not just A."""
     if verified_binding['schema'] == 'materialized-outcome-v2':
         return datetime.fromisoformat(verified_binding['available_at'])
-    history = historical_from_payload(verified_binding['history'])
-    return max(e.received_at for e in history.evidence)
+    historical_from_payload(verified_binding['history'])  # Revalidate the date floor.
+    selection = from_json(json.dumps(verified_binding['selection']))
+    return max(e.received_at for e in selection.catalog if e.evidence_id in selection.selected_ids)
 
 
 def verify_outcome(outcome, store, *, official_adapter=None):
