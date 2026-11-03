@@ -8,10 +8,11 @@ import pytest
 
 from forecasting.archive_replay import ArchiveTiming, instant as archive_instant
 from forecasting.contracts import ArtifactRef, ForecastRecord, from_json
-from forecasting.evaluation_integrity import fitted_membership
+from forecasting.evaluation_integrity import fitted_membership, materialize_historical_outcome, verify_outcome, outcome_available_at
 from forecasting.phase2 import audit_inputs, synthetic_chain, run
 from forecasting.prior import ArtifactStore
 from forecasting.research import run_pre_election, Design
+from forecasting.evaluation import EvaluationUnavailable
 from forecasting.sources.historical.pipeline import available_feature
 from strategy.forecast_adapter import nominal_input
 from strategy.research import Action, Book, FeeTable, Policy, Portfolio, evaluate
@@ -122,11 +123,54 @@ def test_pre_election_orchestrator_rejects_wrong_requested_horizon(tmp_path, mon
             Design((2015, 2016), (2018,), (2020,), (2022,)), store)
 
 
+def test_real_certified_labels_to_chronological_research_remain_unavailable(tmp_path):
+    from forecasting.sources.historical.certified.adapter import CertifiedArchive
+    from forecasting.history import party_axis
+    archive = CertifiedArchive()
+    store = ArtifactStore(tmp_path/'artifacts')
+    outcomes = []
+    for key in archive.review['elections']:
+        history = archive.history(key)
+        selection = archive.selection(key)
+        for e in selection.catalog:
+            store.put(archive.raw(e.source_id.removeprefix('official:')))
+        outcome = materialize_historical_outcome(history, selection, store, official_adapter=archive)
+        binding = verify_outcome(outcome, store, official_adapter=CertifiedArchive())
+        assert binding['origin'] == 'REAL'
+        assert outcome_available_at(outcome, binding) == max(e.received_at for e in selection.catalog)
+        assert outcome_available_at(outcome, binding).year == 2026
+        assert all(e.published_at is None for e in selection.catalog)
+        if key == 'MN-2018-SENATE':
+            with pytest.raises(ValueError, match='candidate continuity'):
+                party_axis(history.race)
+        else:
+            assert party_axis(history.race) == ('DEM', 'REP')
+        outcomes.append(outcome)
+    calls = []
+    def unavailable(training, race, cutoff, configuration):
+        assert training == ()  # Actual 2026 receipts cannot enter 2018/2024 cutoffs.
+        calls.append((race.race_id, cutoff))
+        raise EvaluationUnavailable('No point-in-time fitting examples/vintage; original receipts are 2026')
+    report = run_pre_election(tuple(outcomes), {'ridge': ({'penalty': 2}, unavailable)},
+        Design((2015, 2016), (2018,), (2020,), (2024,)), store, official_adapter=archive)
+    assert len(calls) == len(report['exclusions']) == 3
+    assert all('2018-11-06' in race for race, cutoff in calls)  # Final CA holdout untouched.
+    assert report['status'] == 'UNAVAILABLE' and report['selected'] is None
+    assert report['authentic_scored_elections'] == 0
+    policy = Policy('blocked', (), '.03', '50', 100, 10, 'national', '200')
+    decision = evaluate(None, None, None, Portfolio(), policy, 0)
+    assert decision.action == Action.BLOCKED and decision.human_approval_required
+
+
 def test_offline_readiness_is_reproducible_and_no_dispatch_imports(tmp_path):
     report = run(tmp_path)
     assert run(tmp_path) == report
     assert report['status'] == 'BLOCKED'
     assert report['contract_ready_training_elections'] == report['authentic_scored_elections'] == 0
+    assert report['certified_label_eligible_elections'] == 2
+    assert report['certified_election_county_pairs'] == 145
+    assert report['fitter_axis_compatible_label_elections'] == 1
+    assert report['fitted_real_training_examples'] == 0
     assert report['archive']['point_in_time_eligible_update_reports'] == 0
     assert report['strategy_performance'] == 'UNAVAILABLE' and report['live_dispatch'] == 'DISABLED'
     assert report['limits']['max_races'] == 4

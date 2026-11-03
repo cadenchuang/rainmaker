@@ -134,6 +134,29 @@
         "forecasting/sources/live_evidence/SHA256SUMS": "90efedb0ca4a97f5af19178d67ed8204d364f1fb524077e6490dc5527c8ceb35",
         "forecasting/sources/live_evidence/collection-status.json": "d5bb6b399eb83dc64ad332ee11e3bc6348401da18bb6c882aa5ed51b1f2fb1f1"
       }
+    },
+    {
+      "owner": "A",
+      "included_source_commit": "1ec1891591146f9b2c23ea2d2a92aa8b6d83622a",
+      "integration_commit": "ad6904fb5eaf8cc3b86ec528e3cd42b7c34d70cb",
+      "gated_by": "Initial and capture integrations stable at 407 and 422 tests; only requirements duplicate pin conflict resolved",
+      "artifacts": [
+        "forecasting/sources/historical/certified/review.json",
+        "forecasting/sources/historical/certified/eligibility.json",
+        "forecasting/sources/historical/certified/normalized/"
+      ],
+      "code": [
+        "forecasting/sources/historical/certified/adapter.py",
+        "forecasting/evaluation_integrity.py"
+      ],
+      "tests": [
+        "tests/test_certified_history.py"
+      ],
+      "readiness": "Two certified REAL labels, 145 county pairs, one fitter-compatible roster; zero fitted examples/historical cutoff eligibility",
+      "artifact_hashes": {
+        "forecasting/sources/historical/certified/review.json": "4a196df3b294235f19d612e72dce2743a2a7a7ef8031fc1fda3d93242c27decc",
+        "forecasting/sources/historical/certified/eligibility.json": "5e8b88d7179e09c4405af81e3e83273ce2774f753cd28eba268bc36a11e8b68d"
+      }
     }
   ],
   "live_dispatch": "DISABLED",

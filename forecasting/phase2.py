@@ -37,7 +37,8 @@ def integration_code(store):
              'strategy/forecast_adapter.py', 'strategy/research.py', 'strategy/ledger.py',
              'strategy/replay.py', 'requirements.txt', 'forecasting/archives/requirements.txt',
              'forecasting/sources/live.py', 'forecasting/sources/live_markets.py',
-             'forecasting/sources/live_export.py', 'discover.py')
+             'forecasting/sources/live_export.py', 'discover.py',
+             'forecasting/sources/historical/certified/adapter.py')
     return {name: ref_dict(store.put((root/name).read_bytes())) for name in paths}
 
 
@@ -116,6 +117,20 @@ def audit_prospective():
         reason='Placeholder results; no reviewed identities/context or individual-person payout mapping')
 
 
+def audit_certified(output):
+    """Explicit evaluator trust configuration; reproduce both pinned REAL labels."""
+    from .sources.historical.certified.adapter import build as build_certified, HERE as certified_root
+    result = build_certified(Path(output))
+    require(result == json.loads((certified_root/'eligibility.json').read_bytes()),
+            'Certified label reproduction drift')
+    for election in result['elections']:
+        for field in ('definition', 'history', 'materialization'):
+            name = election[field]+'.json'
+            require((Path(output)/'normalized'/name).read_bytes() ==
+                    (certified_root/'normalized'/name).read_bytes(), 'Certified normalized artifact drift')
+    return result
+
+
 def synthetic_chain(output, office):
     """All election data/mapping are fictional; real modules and integrity checks."""
     from strategy.forecast_adapter import nominal_input, unix_ns
@@ -185,13 +200,16 @@ def run(output, *, synthetic=False):
     store = ArtifactStore(output/'artifacts')
     staging, archive, evaluation, eligible = audit_inputs(output/'historical-staging')
     prospective = audit_prospective()
+    certified = audit_certified(output/'certified-labels')
     root = Path(__file__).resolve().parents[1]
     inputs = {str(path.relative_to(root)): ref_dict(store.put(path.read_bytes())) for path in (
         root/'INTEGRATION_MANIFEST.json', HERE/'manifest.json', HERE/'coverage.json',
         root/'forecasting/archives/hawaii/manifest.json',
         root/'forecasting/sources/live_watchlist.json',
         root/'forecasting/sources/live_evidence/SHA256SUMS',
-        root/'forecasting/sources/live_evidence/collection-status.json')}
+        root/'forecasting/sources/live_evidence/collection-status.json',
+        root/'forecasting/sources/historical/certified/review.json',
+        root/'forecasting/sources/historical/certified/eligibility.json')}
     report = dict(schema='rainmaker-phase2-readiness-v1', status='BLOCKED',
         input_refs=inputs,
         implementation_ref=ref_dict(store.put(Path(__file__).read_bytes())),
@@ -200,6 +218,11 @@ def run(output, *, synthetic=False):
         authentic_staged_elections=staging['authentic_checked_elections'],
         authentic_election_county_pairs=staging['authentic_election_county_pairs'],
         contract_ready_training_elections=staging['contract_ready_elections'],
+        certified_label_eligible_elections=certified['certified_label_eligible_elections'],
+        certified_election_county_pairs=certified['certified_election_county_pairs'],
+        fitter_axis_compatible_label_elections=certified['current_fitter_axis_compatible_elections'],
+        fitted_real_training_examples=certified['historical_fit_examples'],
+        certified_labels_ref=ref_dict(store.save(certified)),
         authentic_scored_elections=0,
         prospective_capture=prospective,
         archive=dict(reports=archive['reports'], update_observations=archive['updates'],
@@ -210,11 +233,12 @@ def run(output, *, synthetic=False):
         pre_election='UNAVAILABLE', counting_model_backtest='UNAVAILABLE',
         strategy_performance='UNAVAILABLE', live_dispatch='DISABLED',
         blockers=[
-            'A: official rules/person crosswalk/certification and historical availability not established',
+            'A: only MN-2018/CA-2024 Senate labels promoted; other staged contests lack completed certification/identity review',
+            'A: MN aggregate write-ins/unresolved eligibility block fitting/scoring; CA alone lacks sufficient comparable histories',
             'A: historically available polls and fundamental vintages unavailable',
             'B: original historical receipts/publication availability unknown; print time is not availability',
             'B: Hawaii reporting-jurisdiction/FIPS partition and roster/rules require independent review',
-            'C: authenticated outcomes/fitting histories and independent calibration vintages unavailable',
+            'C: sufficient point-in-time fitting histories and independent calibration vintages unavailable; label receipts are 2026',
             'C: probability bounds, county error model and parameter uncertainty not validated',
             'D: authenticated winner-market mapping, executable depth, historical fees/fills/exit history unavailable',
             'B/D: retained watchlist settles party swearing-in/inauguration, not individual-person election winner',
