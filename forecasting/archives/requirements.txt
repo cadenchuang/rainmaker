@@ -1,0 +1,2 @@
+# Optional dependency for extracting retained official PDF archives.
+pypdf==6.21.4

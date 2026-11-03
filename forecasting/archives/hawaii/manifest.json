@@ -1,0 +1,222 @@
+[
+  {
+    "file": "2022-run-1.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-1-histatewide.pdf",
+    "downloaded_at": "2026-11-03T21:14:54.883750+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "5a057954ad56ff726b58263f4ac9a5501b5db808d0d2ff134bf7fb56c63c86a0",
+    "last_modified": "Wed, 11 Jan 2023 23:50:30 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-run-2.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-2-histatewide.pdf",
+    "downloaded_at": "2026-11-03T21:14:55.052336+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "c8df5d2bdc6fd4053e510cd35f2c0c6c96b514006f8bc2e7315b0741847cffdc",
+    "last_modified": "Wed, 11 Jan 2023 23:50:19 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-run-4.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-4-histatewide.pdf",
+    "downloaded_at": "2026-11-03T21:14:55.209076+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "423291da7cc02d4798317f1afead59f7a1e25a5a36ee5dcd00680364503893cd",
+    "last_modified": "Wed, 11 Jan 2023 23:50:24 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-coh-1.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-1-coh.pdf",
+    "downloaded_at": "2026-11-03T21:15:24.395475+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "f7e6b4552b7ba85671f29576ec109730b1ad115702c11102aa5b3f4e999a4cf1",
+    "last_modified": "Wed, 11 Jan 2023 23:50:27 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-coh-2.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-2-coh.pdf",
+    "downloaded_at": "2026-11-03T21:15:24.553499+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "f75c02cab6ed9f007e665e50e266e7153dc8a0769ffdaf77764915ae64341de5",
+    "last_modified": "Wed, 11 Jan 2023 23:50:32 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-coh-3.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-3-coh.pdf",
+    "downloaded_at": "2026-11-03T21:15:24.767630+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "0957fd84e672412417df59aa3276b9aa81c8524129d651ff8505a0d2529bf4f9",
+    "last_modified": "Wed, 11 Jan 2023 23:50:21 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-coh-final.pdf",
+    "url": "https://files.hawaii.gov/elections/files/results/2022/general/coh.pdf",
+    "downloaded_at": "2026-11-03T21:15:24.927134+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "e4ba40aa3c077b0cd5133a0fa060082f00a2f88d73dff47867702e7b41af0e3a",
+    "last_modified": "Fri, 12 Jul 2024 00:13:34 GMT",
+    "role": "FINAL_COMPARATOR",
+    "index_url": "https://elections.hawaii.gov/election-results/"
+  },
+  {
+    "file": "2022-com-1.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-1-com.pdf",
+    "downloaded_at": "2026-11-03T21:15:25.087826+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "582337db87e13b6815a1c78c980bc3ac0cfa5ce95ea5aea7f728435ac9060fb7",
+    "last_modified": "Wed, 11 Jan 2023 23:50:29 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-com-2.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-2-com.pdf",
+    "downloaded_at": "2026-11-03T21:15:25.291522+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "9f121b2a8c5fd7e95ffef41420ab718df5e6a695e79e6b0a597d5a5e44ba97e0",
+    "last_modified": "Wed, 11 Jan 2023 23:50:17 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-com-3.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-3-com.pdf",
+    "downloaded_at": "2026-11-03T21:15:25.532852+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "5e29cee02ee6223fe017323225fb659dc030be31056a3b2a21928cdc766ad93f",
+    "last_modified": "Wed, 11 Jan 2023 23:50:22 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-com-final.pdf",
+    "url": "https://files.hawaii.gov/elections/files/results/2022/general/com.pdf",
+    "downloaded_at": "2026-11-03T21:15:25.697122+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "f0351278cc6772bdc9a71534614e82fa44e887299125ba2b64a2fa7d2ca051bd",
+    "last_modified": "Fri, 12 Jul 2024 00:13:34 GMT",
+    "role": "FINAL_COMPARATOR",
+    "index_url": "https://elections.hawaii.gov/election-results/"
+  },
+  {
+    "file": "2022-cok-1.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-1-cok.pdf",
+    "downloaded_at": "2026-11-03T21:15:26.221099+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "51890526bd8f2f53346299082f29f917b58a0eb533556613f19da29741fc9ccd",
+    "last_modified": "Wed, 11 Jan 2023 23:50:28 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-cok-2.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-2-cok.pdf",
+    "downloaded_at": "2026-11-03T21:15:26.449565+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "985588c29be63014e173350f54252eebc1734c3055138d45b8a11dc400b4d240",
+    "last_modified": "Wed, 11 Jan 2023 23:50:33 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-cok-3.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-3-cok.pdf",
+    "downloaded_at": "2026-11-03T21:15:26.679187+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "d1270ad3873e6c51ba24dd54fd08f20c6e4b924246ad45a5d75a4df46a3f87e6",
+    "last_modified": "Wed, 11 Jan 2023 23:50:22 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-cok-final.pdf",
+    "url": "https://files.hawaii.gov/elections/files/results/2022/general/cok.pdf",
+    "downloaded_at": "2026-11-03T21:15:26.864271+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "54c018aeb19db803ae256803249e65f09eb1164172d12ed8356353bf8a2da7cb",
+    "last_modified": "Fri, 12 Jul 2024 00:13:34 GMT",
+    "role": "FINAL_COMPARATOR",
+    "index_url": "https://elections.hawaii.gov/election-results/"
+  },
+  {
+    "file": "2022-cch-1.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-1-cch.pdf",
+    "downloaded_at": "2026-11-03T21:15:27.012753+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "a6a5685b7466de5362afbcdd319f8ac20afe174de18042d80788856bd37f6b16",
+    "last_modified": "Wed, 11 Jan 2023 23:50:27 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-cch-2.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-2-cch.pdf",
+    "downloaded_at": "2026-11-03T21:15:27.161578+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "cf970309cf5d5211344b0f27494866ae89f97d6cc613b5b3a22d18e243493eb1",
+    "last_modified": "Wed, 11 Jan 2023 23:50:31 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  },
+  {
+    "file": "2022-cch-final.pdf",
+    "url": "https://files.hawaii.gov/elections/files/results/2022/general/cch.pdf",
+    "downloaded_at": "2026-11-03T21:15:28.078190+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "d0b0dda933571e60ea8c257e81ca6d2c585ab63c63c7419780e3bca0c6880a0d",
+    "last_modified": "Fri, 12 Jul 2024 00:13:34 GMT",
+    "role": "FINAL_COMPARATOR",
+    "index_url": "https://elections.hawaii.gov/election-results/"
+  },
+  {
+    "file": "2022-histatewide-final.pdf",
+    "url": "https://files.hawaii.gov/elections/files/results/2022/general/histatewide.pdf",
+    "downloaded_at": "2026-11-03T21:15:28.204437+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "2d9c039392169b3932c1ce9e11cdeb6c88e8361d97e560e1aaeb055d40f70669",
+    "last_modified": "Fri, 12 Jul 2024 00:13:34 GMT",
+    "role": "FINAL_COMPARATOR",
+    "index_url": "https://elections.hawaii.gov/election-results/"
+  },
+  {
+    "file": "2022-cch-4.pdf",
+    "url": "https://elections.hawaii.gov/wp-content/uploads/2022-general-report-4-cch.pdf",
+    "downloaded_at": "2026-11-03T21:16:25.740469+00:00",
+    "received_at": null,
+    "published_at": null,
+    "sha256": "4f5d6cee20141fcbb1e5a530be9f04880fd515b700b6ec3dec7e1fdb97912f6c",
+    "last_modified": "Wed, 11 Jan 2023 23:50:23 GMT",
+    "role": "ARCHIVED_UPDATE",
+    "index_url": "https://elections.hawaii.gov/2022-general-election/"
+  }
+]
