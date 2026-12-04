@@ -1,0 +1,14 @@
+{
+  "authentic_scored_elections": 0,
+  "best_supported_method": null,
+  "live_counting": "No authentic time-sequenced county archive configured",
+  "pre_election": "No authenticated point-in-time dataset configured",
+  "requirements": [
+    "Explicit Design with separate whole-cycle phases",
+    "Official outcome adapter and retained artifact store",
+    "Pre-registered candidate configurations and point-in-time predictors",
+    "Agent A/B evidence-bound inputs; fixtures do not validate accuracy"
+  ],
+  "schema": "rainmaker-research-readiness-v1",
+  "status": "UNAVAILABLE"
+}

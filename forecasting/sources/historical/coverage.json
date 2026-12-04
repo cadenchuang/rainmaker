@@ -1,0 +1,7266 @@
+{
+  "acquisition_failures": [
+    {
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "key": "2022-11-08:GOVERNOR:county",
+      "retrieved_at": "2026-11-03T21:14:18.976694+00:00",
+      "schema_version": 1,
+      "url": "https://electionresultsfiles.sos.mn.gov/20221108/Governorcty.txt"
+    },
+    {
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "key": "independent-2024",
+      "retrieved_at": "2026-11-03T21:14:48.826578+00:00",
+      "schema_version": 1,
+      "url": "https://mn.electionarchives.lib.umn.edu/election/2320241099923600/"
+    },
+    {
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "key": "mit-senate-metadata",
+      "retrieved_at": "2026-11-03T21:14:19.441900+00:00",
+      "schema_version": 1,
+      "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/PEJ5QU"
+    },
+    {
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "key": "gov22",
+      "retrieved_at": "2026-11-03T21:14:48.985149+00:00",
+      "schema_version": 1,
+      "url": "https://electionresultsfiles.sos.mn.gov/20221108/governorcty.txt"
+    },
+    {
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "key": "gov18",
+      "retrieved_at": "2026-11-03T21:14:49.144415+00:00",
+      "schema_version": 1,
+      "url": "https://electionresultsfiles.sos.mn.gov/20181106/governorcty.txt"
+    },
+    {
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "key": "2018-11-06:GOVERNOR:county",
+      "retrieved_at": "2026-11-03T21:14:18.516546+00:00",
+      "schema_version": 1,
+      "url": "https://electionresultsfiles.sos.mn.gov/20181106/Governorcty.txt"
+    },
+    {
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "key": "2016-11-08:US_SENATE:state",
+      "retrieved_at": "2026-11-03T21:14:17.880909+00:00",
+      "schema_version": 1,
+      "url": "https://electionresultsfiles.sos.mn.gov/20161108/ussenate.txt"
+    },
+    {
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "key": "2016-11-08:US_SENATE:county",
+      "retrieved_at": "2026-11-03T21:14:17.969274+00:00",
+      "schema_version": 1,
+      "url": "https://electionresultsfiles.sos.mn.gov/20161108/ussenatecty.txt"
+    },
+    {
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "key": "538-raw-polls",
+      "retrieved_at": "2026-11-03T21:18:51.753066+00:00",
+      "schema_version": 1,
+      "url": "https://raw.githubusercontent.com/fivethirtyeight/data/master/pollster-ratings/raw-polls.csv"
+    }
+  ],
+  "authentic_checked_elections": 5,
+  "authentic_election_county_pairs": 435,
+  "certified_elections": 0,
+  "contract_ready_elections": 0,
+  "coverage_limit": "Minnesota selected regular elections only; all other states, specials and 2015/2017/2019/2021/2023/2026 unacquired; no national coverage claim",
+  "elections": [
+    {
+      "ballot_lines": [
+        {
+          "name": "Jim Newberger",
+          "party": "R",
+          "source_code": "0301",
+          "votes": 940437
+        },
+        {
+          "name": "Amy Klobuchar",
+          "party": "DFL",
+          "source_code": "0401",
+          "votes": 1566174
+        },
+        {
+          "name": "Dennis Schuller",
+          "party": "LMN",
+          "source_code": "0601",
+          "votes": 66236
+        },
+        {
+          "name": "Paula M Overby",
+          "party": "MGP",
+          "source_code": "1001",
+          "votes": 23101
+        },
+        {
+          "name": "WRITE-IN**",
+          "party": "WI",
+          "source_code": "9901",
+          "votes": 931
+        }
+      ],
+      "blockers": [
+        "Official rules, person IDs, certification and historical availability review required"
+      ],
+      "candidate_person_mapping": null,
+      "certification": "NOT_ESTABLISHED",
+      "counties": [
+        {
+          "unit_id": "US:MN:27001",
+          "valid_contest_votes": 8187,
+          "votes": [
+            3808,
+            4118,
+            195,
+            66,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27003",
+          "valid_contest_votes": 159628,
+          "votes": [
+            65707,
+            87756,
+            4778,
+            1307,
+            80
+          ]
+        },
+        {
+          "unit_id": "US:MN:27005",
+          "valid_contest_votes": 14770,
+          "votes": [
+            7520,
+            6699,
+            429,
+            118,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27007",
+          "valid_contest_votes": 18009,
+          "votes": [
+            7562,
+            9711,
+            577,
+            155,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27009",
+          "valid_contest_votes": 16088,
+          "votes": [
+            8290,
+            7131,
+            501,
+            164,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27011",
+          "valid_contest_votes": 2594,
+          "votes": [
+            1127,
+            1368,
+            77,
+            21,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27013",
+          "valid_contest_votes": 28138,
+          "votes": [
+            9984,
+            16776,
+            1059,
+            306,
+            13
+          ]
+        },
+        {
+          "unit_id": "US:MN:27015",
+          "valid_contest_votes": 11831,
+          "votes": [
+            5816,
+            5614,
+            293,
+            102,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27017",
+          "valid_contest_votes": 16405,
+          "votes": [
+            5682,
+            10200,
+            397,
+            122,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27019",
+          "valid_contest_votes": 51054,
+          "votes": [
+            22540,
+            27168,
+            990,
+            346,
+            10
+          ]
+        },
+        {
+          "unit_id": "US:MN:27021",
+          "valid_contest_votes": 14024,
+          "votes": [
+            7332,
+            6243,
+            343,
+            105,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27023",
+          "valid_contest_votes": 5532,
+          "votes": [
+            2422,
+            2925,
+            156,
+            28,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27025",
+          "valid_contest_votes": 25839,
+          "votes": [
+            12663,
+            12138,
+            834,
+            193,
+            11
+          ]
+        },
+        {
+          "unit_id": "US:MN:27027",
+          "valid_contest_votes": 24403,
+          "votes": [
+            8480,
+            14950,
+            748,
+            219,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27029",
+          "valid_contest_votes": 3487,
+          "votes": [
+            2080,
+            1302,
+            75,
+            30,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27031",
+          "valid_contest_votes": 3215,
+          "votes": [
+            911,
+            2178,
+            78,
+            45,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27033",
+          "valid_contest_votes": 5047,
+          "votes": [
+            2488,
+            2413,
+            102,
+            43,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27035",
+          "valid_contest_votes": 31436,
+          "votes": [
+            16132,
+            14206,
+            892,
+            201,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27037",
+          "valid_contest_votes": 207324,
+          "votes": [
+            73462,
+            127016,
+            4878,
+            1894,
+            74
+          ]
+        },
+        {
+          "unit_id": "US:MN:27039",
+          "valid_contest_votes": 9133,
+          "votes": [
+            4527,
+            4278,
+            240,
+            84,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27041",
+          "valid_contest_votes": 18084,
+          "votes": [
+            9113,
+            8504,
+            366,
+            98,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27043",
+          "valid_contest_votes": 6377,
+          "votes": [
+            3103,
+            3031,
+            201,
+            41,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27045",
+          "valid_contest_votes": 9732,
+          "votes": [
+            4263,
+            5128,
+            249,
+            87,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27047",
+          "valid_contest_votes": 14001,
+          "votes": [
+            5779,
+            7675,
+            443,
+            103,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27049",
+          "valid_contest_votes": 23177,
+          "votes": [
+            9940,
+            12379,
+            647,
+            206,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27051",
+          "valid_contest_votes": 3140,
+          "votes": [
+            1402,
+            1637,
+            79,
+            22,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27053",
+          "valid_contest_votes": 629534,
+          "votes": [
+            149297,
+            459729,
+            14192,
+            6034,
+            282
+          ]
+        },
+        {
+          "unit_id": "US:MN:27055",
+          "valid_contest_votes": 8949,
+          "votes": [
+            4149,
+            4425,
+            287,
+            86,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27057",
+          "valid_contest_votes": 10145,
+          "votes": [
+            5312,
+            4494,
+            265,
+            73,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27059",
+          "valid_contest_votes": 17420,
+          "votes": [
+            9226,
+            7440,
+            594,
+            154,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27061",
+          "valid_contest_votes": 21655,
+          "votes": [
+            9203,
+            11585,
+            696,
+            165,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27063",
+          "valid_contest_votes": 4683,
+          "votes": [
+            2341,
+            2174,
+            142,
+            26,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27065",
+          "valid_contest_votes": 6719,
+          "votes": [
+            3363,
+            3138,
+            171,
+            47,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27067",
+          "valid_contest_votes": 18669,
+          "votes": [
+            8596,
+            9378,
+            555,
+            134,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27069",
+          "valid_contest_votes": 2365,
+          "votes": [
+            943,
+            1325,
+            76,
+            21,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27071",
+          "valid_contest_votes": 5256,
+          "votes": [
+            2238,
+            2886,
+            102,
+            30,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27073",
+          "valid_contest_votes": 3362,
+          "votes": [
+            1404,
+            1866,
+            79,
+            13,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27075",
+          "valid_contest_votes": 5916,
+          "votes": [
+            2196,
+            3539,
+            115,
+            65,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27077",
+          "valid_contest_votes": 1852,
+          "votes": [
+            1072,
+            729,
+            42,
+            8,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27079",
+          "valid_contest_votes": 12880,
+          "votes": [
+            5979,
+            6444,
+            360,
+            92,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27081",
+          "valid_contest_votes": 2428,
+          "votes": [
+            1213,
+            1164,
+            41,
+            10,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27083",
+          "valid_contest_votes": 9986,
+          "votes": [
+            4700,
+            4973,
+            231,
+            78,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27085",
+          "valid_contest_votes": 14965,
+          "votes": [
+            7684,
+            6825,
+            356,
+            96,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27087",
+          "valid_contest_votes": 1922,
+          "votes": [
+            708,
+            1098,
+            93,
+            23,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27089",
+          "valid_contest_votes": 4110,
+          "votes": [
+            2120,
+            1864,
+            92,
+            34,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27091",
+          "valid_contest_votes": 8739,
+          "votes": [
+            4664,
+            3770,
+            248,
+            54,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27093",
+          "valid_contest_votes": 10338,
+          "votes": [
+            5363,
+            4677,
+            218,
+            78,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27095",
+          "valid_contest_votes": 10730,
+          "votes": [
+            5492,
+            4771,
+            373,
+            92,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27097",
+          "valid_contest_votes": 14323,
+          "votes": [
+            8678,
+            5246,
+            304,
+            90,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27099",
+          "valid_contest_votes": 14693,
+          "votes": [
+            5705,
+            8396,
+            453,
+            137,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27101",
+          "valid_contest_votes": 4131,
+          "votes": [
+            2070,
+            1925,
+            114,
+            22,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27103",
+          "valid_contest_votes": 15729,
+          "votes": [
+            5517,
+            9632,
+            434,
+            141,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27105",
+          "valid_contest_votes": 7011,
+          "votes": [
+            3523,
+            3185,
+            231,
+            67,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27107",
+          "valid_contest_votes": 2719,
+          "votes": [
+            1049,
+            1588,
+            61,
+            19,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27109",
+          "valid_contest_votes": 71246,
+          "votes": [
+            27291,
+            41769,
+            1557,
+            610,
+            19
+          ]
+        },
+        {
+          "unit_id": "US:MN:27111",
+          "valid_contest_votes": 27466,
+          "votes": [
+            14688,
+            12002,
+            584,
+            192,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27113",
+          "valid_contest_votes": 5371,
+          "votes": [
+            2573,
+            2582,
+            173,
+            41,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27115",
+          "valid_contest_votes": 11599,
+          "votes": [
+            5528,
+            5648,
+            327,
+            88,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27117",
+          "valid_contest_votes": 3725,
+          "votes": [
+            2266,
+            1321,
+            107,
+            29,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27119",
+          "valid_contest_votes": 11877,
+          "votes": [
+            5785,
+            5729,
+            276,
+            85,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27121",
+          "valid_contest_votes": 5452,
+          "votes": [
+            2443,
+            2851,
+            121,
+            36,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27123",
+          "valid_contest_votes": 245570,
+          "votes": [
+            53101,
+            182445,
+            7045,
+            2855,
+            124
+          ]
+        },
+        {
+          "unit_id": "US:MN:27125",
+          "valid_contest_votes": 1668,
+          "votes": [
+            709,
+            900,
+            51,
+            8,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27127",
+          "valid_contest_votes": 6221,
+          "votes": [
+            3334,
+            2688,
+            151,
+            48,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27129",
+          "valid_contest_votes": 6299,
+          "votes": [
+            2888,
+            3194,
+            162,
+            52,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27131",
+          "valid_contest_votes": 28500,
+          "votes": [
+            10604,
+            16881,
+            751,
+            256,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27133",
+          "valid_contest_votes": 3770,
+          "votes": [
+            2217,
+            1452,
+            73,
+            26,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27135",
+          "valid_contest_votes": 6474,
+          "votes": [
+            3771,
+            2517,
+            147,
+            39,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27137",
+          "valid_contest_votes": 99814,
+          "votes": [
+            30293,
+            66056,
+            2517,
+            910,
+            38
+          ]
+        },
+        {
+          "unit_id": "US:MN:27139",
+          "valid_contest_votes": 66274,
+          "votes": [
+            29308,
+            34624,
+            1718,
+            607,
+            17
+          ]
+        },
+        {
+          "unit_id": "US:MN:27141",
+          "valid_contest_votes": 39347,
+          "votes": [
+            21437,
+            16491,
+            1100,
+            305,
+            14
+          ]
+        },
+        {
+          "unit_id": "US:MN:27143",
+          "valid_contest_votes": 6587,
+          "votes": [
+            3337,
+            3050,
+            152,
+            46,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27145",
+          "valid_contest_votes": 66117,
+          "votes": [
+            31821,
+            31970,
+            1757,
+            547,
+            22
+          ]
+        },
+        {
+          "unit_id": "US:MN:27147",
+          "valid_contest_votes": 16351,
+          "votes": [
+            7490,
+            8192,
+            492,
+            171,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27149",
+          "valid_contest_votes": 4394,
+          "votes": [
+            1969,
+            2290,
+            98,
+            37,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27151",
+          "valid_contest_votes": 4051,
+          "votes": [
+            1793,
+            2147,
+            83,
+            28,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27153",
+          "valid_contest_votes": 9636,
+          "votes": [
+            5516,
+            3863,
+            195,
+            61,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27155",
+          "valid_contest_votes": 1530,
+          "votes": [
+            665,
+            825,
+            33,
+            7,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27157",
+          "valid_contest_votes": 10006,
+          "votes": [
+            4695,
+            4961,
+            249,
+            101,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27159",
+          "valid_contest_votes": 5550,
+          "votes": [
+            3379,
+            2044,
+            97,
+            28,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27161",
+          "valid_contest_votes": 8155,
+          "votes": [
+            3872,
+            4035,
+            177,
+            68,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27163",
+          "valid_contest_votes": 130088,
+          "votes": [
+            47785,
+            78364,
+            2858,
+            1038,
+            43
+          ]
+        },
+        {
+          "unit_id": "US:MN:27165",
+          "valid_contest_votes": 4127,
+          "votes": [
+            1819,
+            2200,
+            82,
+            26,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27167",
+          "valid_contest_votes": 2587,
+          "votes": [
+            1243,
+            1251,
+            71,
+            21,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27169",
+          "valid_contest_votes": 21387,
+          "votes": [
+            8236,
+            12090,
+            773,
+            280,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27171",
+          "valid_contest_votes": 59442,
+          "votes": [
+            30572,
+            26821,
+            1612,
+            425,
+            12
+          ]
+        },
+        {
+          "unit_id": "US:MN:27173",
+          "valid_contest_votes": 4314,
+          "votes": [
+            2071,
+            2111,
+            95,
+            35,
+            2
+          ]
+        }
+      ],
+      "election_date": "2018-11-06",
+      "office": "US_SENATE",
+      "race_id": "US:MN:2018-11-06:US_SENATE:CLASS1:REGULAR",
+      "research_eligible": false,
+      "source_event_key": "2018-11-06:US_SENATE",
+      "source_receipts": [
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20181106/ussenate.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "873",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:14:18 GMT",
+            "ETag": "\"32d168251d56d61:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Thu, 09 Jul 2020 18:17:03 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2018-11-06:US_SENATE:state",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "d7eb96607c7648bf6b618fc91e3c4c5319f222ce019323e0de4bfd81093644f5.raw",
+          "retrieved_at": "2026-11-03T21:14:18.064983+00:00",
+          "schema_version": 1,
+          "sha256": "d7eb96607c7648bf6b618fc91e3c4c5319f222ce019323e0de4bfd81093644f5",
+          "source_version": "Thu, 09 Jul 2020 18:17:03 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20181106/ussenate.txt"
+        },
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20181106/ussenatecty.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "70115",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:14:18 GMT",
+            "ETag": "\"7d31c8251d56d61:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Thu, 09 Jul 2020 18:17:04 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2018-11-06:US_SENATE:county",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "3b2887bc2f9ffaf060240a7808a41488985368d484aab18199d25fd09abff095.raw",
+          "retrieved_at": "2026-11-03T21:14:18.333156+00:00",
+          "schema_version": 1,
+          "sha256": "3b2887bc2f9ffaf060240a7808a41488985368d484aab18199d25fd09abff095",
+          "source_version": "Thu, 09 Jul 2020 18:17:04 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20181106/ussenatecty.txt"
+        }
+      ],
+      "state": "MN",
+      "valid_contest_votes": 2596879
+    },
+    {
+      "ballot_lines": [
+        {
+          "name": "Jeff Johnson and Donna Bergstrom",
+          "party": "R",
+          "source_code": "0301",
+          "votes": 1097705
+        },
+        {
+          "name": "Tim Walz and Peggy Flanagan",
+          "party": "DFL",
+          "source_code": "0401",
+          "votes": 1393096
+        },
+        {
+          "name": "Chris Wright and Judith Schwartzbacker",
+          "party": "GLC",
+          "source_code": "0801",
+          "votes": 68667
+        },
+        {
+          "name": "Josh Welter and Mary O'Connor",
+          "party": "LIB",
+          "source_code": "0901",
+          "votes": 26735
+        },
+        {
+          "name": "WRITE-IN**",
+          "party": "WI",
+          "source_code": "9901",
+          "votes": 1084
+        }
+      ],
+      "blockers": [
+        "Official rules, person IDs, certification and historical availability review required"
+      ],
+      "candidate_person_mapping": null,
+      "certification": "NOT_ESTABLISHED",
+      "counties": [
+        {
+          "unit_id": "US:MN:27001",
+          "valid_contest_votes": 8144,
+          "votes": [
+            4481,
+            3360,
+            228,
+            74,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27003",
+          "valid_contest_votes": 159286,
+          "votes": [
+            75957,
+            76239,
+            5033,
+            1920,
+            137
+          ]
+        },
+        {
+          "unit_id": "US:MN:27005",
+          "valid_contest_votes": 14727,
+          "votes": [
+            8784,
+            5400,
+            423,
+            117,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27007",
+          "valid_contest_votes": 17954,
+          "votes": [
+            8328,
+            8848,
+            605,
+            170,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27009",
+          "valid_contest_votes": 16048,
+          "votes": [
+            9405,
+            6020,
+            453,
+            169,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27011",
+          "valid_contest_votes": 2573,
+          "votes": [
+            1353,
+            1111,
+            88,
+            20,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27013",
+          "valid_contest_votes": 28135,
+          "votes": [
+            10806,
+            16317,
+            751,
+            253,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27015",
+          "valid_contest_votes": 11809,
+          "votes": [
+            6461,
+            4932,
+            288,
+            126,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27017",
+          "valid_contest_votes": 16312,
+          "votes": [
+            6621,
+            9051,
+            483,
+            150,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27019",
+          "valid_contest_votes": 50856,
+          "votes": [
+            26822,
+            22334,
+            1154,
+            534,
+            12
+          ]
+        },
+        {
+          "unit_id": "US:MN:27021",
+          "valid_contest_votes": 13981,
+          "votes": [
+            8145,
+            5319,
+            421,
+            94,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27023",
+          "valid_contest_votes": 5507,
+          "votes": [
+            3008,
+            2261,
+            179,
+            57,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27025",
+          "valid_contest_votes": 25774,
+          "votes": [
+            14556,
+            10091,
+            914,
+            207,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27027",
+          "valid_contest_votes": 24219,
+          "votes": [
+            10301,
+            12748,
+            874,
+            288,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27029",
+          "valid_contest_votes": 3467,
+          "votes": [
+            2239,
+            1125,
+            78,
+            25,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27031",
+          "valid_contest_votes": 3191,
+          "votes": [
+            1009,
+            2054,
+            91,
+            35,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27033",
+          "valid_contest_votes": 5019,
+          "votes": [
+            2843,
+            2045,
+            99,
+            30,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27035",
+          "valid_contest_votes": 31310,
+          "votes": [
+            18176,
+            11866,
+            977,
+            285,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27037",
+          "valid_contest_votes": 206771,
+          "votes": [
+            87266,
+            111429,
+            5639,
+            2341,
+            96
+          ]
+        },
+        {
+          "unit_id": "US:MN:27039",
+          "valid_contest_votes": 9128,
+          "votes": [
+            5037,
+            3773,
+            224,
+            90,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27041",
+          "valid_contest_votes": 18045,
+          "votes": [
+            10901,
+            6643,
+            366,
+            128,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27043",
+          "valid_contest_votes": 6364,
+          "votes": [
+            3495,
+            2627,
+            174,
+            65,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27045",
+          "valid_contest_votes": 9704,
+          "votes": [
+            4797,
+            4607,
+            217,
+            81,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27047",
+          "valid_contest_votes": 13970,
+          "votes": [
+            6651,
+            6846,
+            368,
+            101,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27049",
+          "valid_contest_votes": 23091,
+          "votes": [
+            11668,
+            10471,
+            675,
+            266,
+            11
+          ]
+        },
+        {
+          "unit_id": "US:MN:27051",
+          "valid_contest_votes": 3115,
+          "votes": [
+            1710,
+            1287,
+            91,
+            27,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27053",
+          "valid_contest_votes": 626662,
+          "votes": [
+            182128,
+            422618,
+            15035,
+            6592,
+            289
+          ]
+        },
+        {
+          "unit_id": "US:MN:27055",
+          "valid_contest_votes": 8956,
+          "votes": [
+            4269,
+            4416,
+            204,
+            66,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27057",
+          "valid_contest_votes": 10130,
+          "votes": [
+            5885,
+            3883,
+            266,
+            93,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27059",
+          "valid_contest_votes": 17351,
+          "votes": [
+            10483,
+            6084,
+            611,
+            171,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27061",
+          "valid_contest_votes": 21562,
+          "votes": [
+            10470,
+            10130,
+            778,
+            174,
+            10
+          ]
+        },
+        {
+          "unit_id": "US:MN:27063",
+          "valid_contest_votes": 4661,
+          "votes": [
+            2594,
+            1879,
+            135,
+            52,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27065",
+          "valid_contest_votes": 6702,
+          "votes": [
+            3853,
+            2547,
+            209,
+            89,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27067",
+          "valid_contest_votes": 18604,
+          "votes": [
+            10438,
+            7490,
+            487,
+            186,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27069",
+          "valid_contest_votes": 2334,
+          "votes": [
+            1149,
+            1085,
+            80,
+            20,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27071",
+          "valid_contest_votes": 5218,
+          "votes": [
+            2512,
+            2541,
+            119,
+            46,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27073",
+          "valid_contest_votes": 3351,
+          "votes": [
+            1776,
+            1461,
+            90,
+            23,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27075",
+          "valid_contest_votes": 5896,
+          "votes": [
+            2432,
+            3264,
+            142,
+            56,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27077",
+          "valid_contest_votes": 1833,
+          "votes": [
+            1171,
+            601,
+            51,
+            10,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27079",
+          "valid_contest_votes": 12804,
+          "votes": [
+            6827,
+            5533,
+            336,
+            101,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27081",
+          "valid_contest_votes": 2431,
+          "votes": [
+            1326,
+            1049,
+            39,
+            16,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27083",
+          "valid_contest_votes": 9956,
+          "votes": [
+            5468,
+            4143,
+            250,
+            92,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27085",
+          "valid_contest_votes": 14902,
+          "votes": [
+            9065,
+            5241,
+            402,
+            185,
+            9
+          ]
+        },
+        {
+          "unit_id": "US:MN:27087",
+          "valid_contest_votes": 1907,
+          "votes": [
+            823,
+            992,
+            70,
+            21,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27089",
+          "valid_contest_votes": 4088,
+          "votes": [
+            2512,
+            1436,
+            114,
+            25,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27091",
+          "valid_contest_votes": 8729,
+          "votes": [
+            5190,
+            3232,
+            222,
+            82,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27093",
+          "valid_contest_votes": 10307,
+          "votes": [
+            6325,
+            3584,
+            275,
+            116,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27095",
+          "valid_contest_votes": 10717,
+          "votes": [
+            6292,
+            3927,
+            367,
+            126,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27097",
+          "valid_contest_votes": 14286,
+          "votes": [
+            9711,
+            4123,
+            339,
+            107,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27099",
+          "valid_contest_votes": 14672,
+          "votes": [
+            6464,
+            7690,
+            409,
+            107,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27101",
+          "valid_contest_votes": 4122,
+          "votes": [
+            2323,
+            1676,
+            91,
+            32,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27103",
+          "valid_contest_votes": 15733,
+          "votes": [
+            6132,
+            9156,
+            302,
+            138,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27105",
+          "valid_contest_votes": 6971,
+          "votes": [
+            3734,
+            3000,
+            192,
+            40,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27107",
+          "valid_contest_votes": 2682,
+          "votes": [
+            1280,
+            1280,
+            90,
+            32,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27109",
+          "valid_contest_votes": 71145,
+          "votes": [
+            30517,
+            38613,
+            1367,
+            631,
+            17
+          ]
+        },
+        {
+          "unit_id": "US:MN:27111",
+          "valid_contest_votes": 27365,
+          "votes": [
+            16622,
+            9873,
+            637,
+            230,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27113",
+          "valid_contest_votes": 5359,
+          "votes": [
+            2949,
+            2183,
+            164,
+            62,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27115",
+          "valid_contest_votes": 11557,
+          "votes": [
+            6240,
+            4793,
+            403,
+            117,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27117",
+          "valid_contest_votes": 3711,
+          "votes": [
+            2379,
+            1228,
+            73,
+            29,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27119",
+          "valid_contest_votes": 11796,
+          "votes": [
+            6736,
+            4642,
+            325,
+            91,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27121",
+          "valid_contest_votes": 5441,
+          "votes": [
+            3014,
+            2276,
+            105,
+            45,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27123",
+          "valid_contest_votes": 244036,
+          "votes": [
+            63685,
+            170553,
+            6885,
+            2767,
+            146
+          ]
+        },
+        {
+          "unit_id": "US:MN:27125",
+          "valid_contest_votes": 1643,
+          "votes": [
+            855,
+            724,
+            53,
+            11,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27127",
+          "valid_contest_votes": 6206,
+          "votes": [
+            3855,
+            2154,
+            139,
+            55,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27129",
+          "valid_contest_votes": 6270,
+          "votes": [
+            3562,
+            2470,
+            175,
+            62,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27131",
+          "valid_contest_votes": 28380,
+          "votes": [
+            12353,
+            14910,
+            797,
+            308,
+            12
+          ]
+        },
+        {
+          "unit_id": "US:MN:27133",
+          "valid_contest_votes": 3765,
+          "votes": [
+            2288,
+            1390,
+            56,
+            31,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27135",
+          "valid_contest_votes": 6442,
+          "votes": [
+            4335,
+            1915,
+            145,
+            46,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27137",
+          "valid_contest_votes": 99447,
+          "votes": [
+            35212,
+            60383,
+            2909,
+            903,
+            40
+          ]
+        },
+        {
+          "unit_id": "US:MN:27139",
+          "valid_contest_votes": 66040,
+          "votes": [
+            34201,
+            29223,
+            1821,
+            781,
+            14
+          ]
+        },
+        {
+          "unit_id": "US:MN:27141",
+          "valid_contest_votes": 39231,
+          "votes": [
+            23721,
+            13851,
+            1159,
+            481,
+            19
+          ]
+        },
+        {
+          "unit_id": "US:MN:27143",
+          "valid_contest_votes": 6563,
+          "votes": [
+            3936,
+            2387,
+            164,
+            75,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27145",
+          "valid_contest_votes": 65925,
+          "votes": [
+            36830,
+            26707,
+            1688,
+            683,
+            17
+          ]
+        },
+        {
+          "unit_id": "US:MN:27147",
+          "valid_contest_votes": 16326,
+          "votes": [
+            8733,
+            6991,
+            436,
+            162,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27149",
+          "valid_contest_votes": 4378,
+          "votes": [
+            2306,
+            1916,
+            102,
+            52,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27151",
+          "valid_contest_votes": 4041,
+          "votes": [
+            2179,
+            1751,
+            81,
+            29,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27153",
+          "valid_contest_votes": 9602,
+          "votes": [
+            6244,
+            3058,
+            210,
+            88,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27155",
+          "valid_contest_votes": 1511,
+          "votes": [
+            806,
+            649,
+            39,
+            16,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27157",
+          "valid_contest_votes": 9987,
+          "votes": [
+            5324,
+            4311,
+            249,
+            102,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27159",
+          "valid_contest_votes": 5544,
+          "votes": [
+            3667,
+            1731,
+            111,
+            33,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27161",
+          "valid_contest_votes": 8153,
+          "votes": [
+            4406,
+            3500,
+            161,
+            84,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27163",
+          "valid_contest_votes": 129753,
+          "votes": [
+            57537,
+            67751,
+            3027,
+            1384,
+            54
+          ]
+        },
+        {
+          "unit_id": "US:MN:27165",
+          "valid_contest_votes": 4130,
+          "votes": [
+            2018,
+            2005,
+            75,
+            30,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27167",
+          "valid_contest_votes": 2557,
+          "votes": [
+            1528,
+            925,
+            71,
+            32,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27169",
+          "valid_contest_votes": 21361,
+          "votes": [
+            8679,
+            11893,
+            601,
+            179,
+            9
+          ]
+        },
+        {
+          "unit_id": "US:MN:27171",
+          "valid_contest_votes": 59243,
+          "votes": [
+            34992,
+            21834,
+            1742,
+            657,
+            18
+          ]
+        },
+        {
+          "unit_id": "US:MN:27173",
+          "valid_contest_votes": 4312,
+          "votes": [
+            2544,
+            1641,
+            99,
+            28,
+            0
+          ]
+        }
+      ],
+      "election_date": "2018-11-06",
+      "office": "GOVERNOR",
+      "race_id": "US:MN:2018-11-06:GOVERNOR:GOVERNOR:REGULAR",
+      "research_eligible": false,
+      "source_event_key": "2018-11-06:GOVERNOR",
+      "source_receipts": [
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20181106/Governor.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "518",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:14:18 GMT",
+            "ETag": "\"455684291d56d61:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Thu, 09 Jul 2020 18:17:10 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2018-11-06:GOVERNOR:state",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "43d419ef5dc131fb1e117db7c29998145689b6123afe5a75481791655d4628e8.raw",
+          "retrieved_at": "2026-11-03T21:14:18.431728+00:00",
+          "schema_version": 1,
+          "sha256": "43d419ef5dc131fb1e117db7c29998145689b6123afe5a75481791655d4628e8",
+          "source_version": "Thu, 09 Jul 2020 18:17:10 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20181106/Governor.txt"
+        },
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20181106/allracesbycounty.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "720645",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:15:12 GMT",
+            "ETag": "\"e92ba9301d56d61:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Thu, 09 Jul 2020 18:17:22 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2018-11-06:GOVERNOR:county",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "9eb2f62d15ac5425af615f495d8c91b78774d147c9ee79a5e1c0f5c612669f83.raw",
+          "retrieved_at": "2026-11-03T21:15:12.915760+00:00",
+          "schema_version": 1,
+          "sha256": "9eb2f62d15ac5425af615f495d8c91b78774d147c9ee79a5e1c0f5c612669f83",
+          "source_version": "Thu, 09 Jul 2020 18:17:22 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20181106/allracesbycounty.txt"
+        }
+      ],
+      "state": "MN",
+      "valid_contest_votes": 2587287
+    },
+    {
+      "ballot_lines": [
+        {
+          "name": "Kevin O'Connor",
+          "party": "LMN",
+          "source_code": "0101",
+          "votes": 190154
+        },
+        {
+          "name": "Oliver Steinberg",
+          "party": "GLC",
+          "source_code": "0201",
+          "votes": 57174
+        },
+        {
+          "name": "Jason Lewis",
+          "party": "R",
+          "source_code": "0301",
+          "votes": 1398145
+        },
+        {
+          "name": "Tina Smith",
+          "party": "DFL",
+          "source_code": "0401",
+          "votes": 1566522
+        },
+        {
+          "name": "WRITE-IN",
+          "party": "WI",
+          "source_code": "9901",
+          "votes": 2261
+        }
+      ],
+      "blockers": [
+        "Official rules, person IDs, certification and historical availability review required"
+      ],
+      "candidate_person_mapping": null,
+      "certification": "NOT_ESTABLISHED",
+      "counties": [
+        {
+          "unit_id": "US:MN:27001",
+          "valid_contest_votes": 9845,
+          "votes": [
+            462,
+            143,
+            5761,
+            3474,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27003",
+          "valid_contest_votes": 206804,
+          "votes": [
+            15385,
+            3842,
+            98043,
+            89416,
+            118
+          ]
+        },
+        {
+          "unit_id": "US:MN:27005",
+          "valid_contest_votes": 19019,
+          "votes": [
+            1069,
+            297,
+            11274,
+            6370,
+            9
+          ]
+        },
+        {
+          "unit_id": "US:MN:27007",
+          "valid_contest_votes": 23845,
+          "votes": [
+            1804,
+            564,
+            11468,
+            9987,
+            22
+          ]
+        },
+        {
+          "unit_id": "US:MN:27009",
+          "valid_contest_votes": 21771,
+          "votes": [
+            1539,
+            465,
+            12915,
+            6835,
+            17
+          ]
+        },
+        {
+          "unit_id": "US:MN:27011",
+          "valid_contest_votes": 2948,
+          "votes": [
+            163,
+            39,
+            1637,
+            1106,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27013",
+          "valid_contest_votes": 35326,
+          "votes": [
+            2847,
+            871,
+            15040,
+            16527,
+            41
+          ]
+        },
+        {
+          "unit_id": "US:MN:27015",
+          "valid_contest_votes": 14468,
+          "votes": [
+            690,
+            224,
+            8736,
+            4808,
+            10
+          ]
+        },
+        {
+          "unit_id": "US:MN:27017",
+          "valid_contest_votes": 19947,
+          "votes": [
+            1092,
+            361,
+            8906,
+            9577,
+            11
+          ]
+        },
+        {
+          "unit_id": "US:MN:27019",
+          "valid_contest_votes": 65497,
+          "votes": [
+            3292,
+            928,
+            33623,
+            27616,
+            38
+          ]
+        },
+        {
+          "unit_id": "US:MN:27021",
+          "valid_contest_votes": 18105,
+          "votes": [
+            966,
+            333,
+            10877,
+            5913,
+            16
+          ]
+        },
+        {
+          "unit_id": "US:MN:27023",
+          "valid_contest_votes": 6528,
+          "votes": [
+            358,
+            90,
+            3807,
+            2270,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27025",
+          "valid_contest_votes": 33766,
+          "votes": [
+            2340,
+            692,
+            19700,
+            11014,
+            20
+          ]
+        },
+        {
+          "unit_id": "US:MN:27027",
+          "valid_contest_votes": 31537,
+          "votes": [
+            2348,
+            716,
+            13308,
+            15136,
+            29
+          ]
+        },
+        {
+          "unit_id": "US:MN:27029",
+          "valid_contest_votes": 4618,
+          "votes": [
+            242,
+            69,
+            3078,
+            1224,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27031",
+          "valid_contest_votes": 3716,
+          "votes": [
+            133,
+            73,
+            1162,
+            2344,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27033",
+          "valid_contest_votes": 5992,
+          "votes": [
+            321,
+            80,
+            3796,
+            1794,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27035",
+          "valid_contest_votes": 39578,
+          "votes": [
+            2032,
+            774,
+            23792,
+            12964,
+            16
+          ]
+        },
+        {
+          "unit_id": "US:MN:27037",
+          "valid_contest_votes": 258187,
+          "votes": [
+            15318,
+            4162,
+            107117,
+            131394,
+            196
+          ]
+        },
+        {
+          "unit_id": "US:MN:27039",
+          "valid_contest_votes": 11997,
+          "votes": [
+            806,
+            248,
+            6924,
+            4013,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27041",
+          "valid_contest_votes": 23782,
+          "votes": [
+            1055,
+            321,
+            14775,
+            7617,
+            14
+          ]
+        },
+        {
+          "unit_id": "US:MN:27043",
+          "valid_contest_votes": 7750,
+          "votes": [
+            444,
+            148,
+            4624,
+            2531,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27045",
+          "valid_contest_votes": 11972,
+          "votes": [
+            625,
+            205,
+            6440,
+            4696,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27047",
+          "valid_contest_votes": 16541,
+          "votes": [
+            1057,
+            313,
+            8364,
+            6797,
+            10
+          ]
+        },
+        {
+          "unit_id": "US:MN:27049",
+          "valid_contest_votes": 28357,
+          "votes": [
+            1486,
+            489,
+            15171,
+            11186,
+            25
+          ]
+        },
+        {
+          "unit_id": "US:MN:27051",
+          "valid_contest_votes": 3596,
+          "votes": [
+            163,
+            39,
+            2044,
+            1349,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27053",
+          "valid_contest_votes": 741791,
+          "votes": [
+            41282,
+            12130,
+            209754,
+            478129,
+            496
+          ]
+        },
+        {
+          "unit_id": "US:MN:27055",
+          "valid_contest_votes": 11207,
+          "votes": [
+            700,
+            243,
+            5778,
+            4478,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27057",
+          "valid_contest_votes": 12805,
+          "votes": [
+            572,
+            232,
+            7713,
+            4281,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27059",
+          "valid_contest_votes": 23824,
+          "votes": [
+            1671,
+            608,
+            14774,
+            6751,
+            20
+          ]
+        },
+        {
+          "unit_id": "US:MN:27061",
+          "valid_contest_votes": 26237,
+          "votes": [
+            1353,
+            458,
+            13949,
+            10463,
+            14
+          ]
+        },
+        {
+          "unit_id": "US:MN:27063",
+          "valid_contest_votes": 5708,
+          "votes": [
+            323,
+            115,
+            3524,
+            1744,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27065",
+          "valid_contest_votes": 9034,
+          "votes": [
+            577,
+            185,
+            5657,
+            2612,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27067",
+          "valid_contest_votes": 22984,
+          "votes": [
+            1151,
+            312,
+            13388,
+            8117,
+            16
+          ]
+        },
+        {
+          "unit_id": "US:MN:27069",
+          "valid_contest_votes": 2597,
+          "votes": [
+            98,
+            32,
+            1350,
+            1116,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27071",
+          "valid_contest_votes": 6748,
+          "votes": [
+            365,
+            114,
+            3629,
+            2637,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27073",
+          "valid_contest_votes": 3983,
+          "votes": [
+            139,
+            52,
+            2314,
+            1477,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27075",
+          "valid_contest_votes": 7120,
+          "votes": [
+            332,
+            144,
+            3155,
+            3485,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27077",
+          "valid_contest_votes": 2354,
+          "votes": [
+            121,
+            37,
+            1545,
+            650,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27079",
+          "valid_contest_votes": 16497,
+          "votes": [
+            969,
+            297,
+            9825,
+            5401,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27081",
+          "valid_contest_votes": 3083,
+          "votes": [
+            183,
+            49,
+            1936,
+            911,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27083",
+          "valid_contest_votes": 12742,
+          "votes": [
+            668,
+            195,
+            7401,
+            4464,
+            14
+          ]
+        },
+        {
+          "unit_id": "US:MN:27085",
+          "valid_contest_votes": 20624,
+          "votes": [
+            1223,
+            393,
+            12875,
+            6114,
+            19
+          ]
+        },
+        {
+          "unit_id": "US:MN:27087",
+          "valid_contest_votes": 2266,
+          "votes": [
+            169,
+            48,
+            1007,
+            1039,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27089",
+          "valid_contest_votes": 5011,
+          "votes": [
+            198,
+            62,
+            3255,
+            1490,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27091",
+          "valid_contest_votes": 10874,
+          "votes": [
+            613,
+            200,
+            6707,
+            3348,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27093",
+          "valid_contest_votes": 13356,
+          "votes": [
+            664,
+            221,
+            8575,
+            3889,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27095",
+          "valid_contest_votes": 14348,
+          "votes": [
+            1025,
+            334,
+            8851,
+            4123,
+            15
+          ]
+        },
+        {
+          "unit_id": "US:MN:27097",
+          "valid_contest_votes": 19146,
+          "votes": [
+            1012,
+            307,
+            13368,
+            4452,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27099",
+          "valid_contest_votes": 18859,
+          "votes": [
+            1380,
+            385,
+            8615,
+            8472,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27101",
+          "valid_contest_votes": 4803,
+          "votes": [
+            221,
+            52,
+            3081,
+            1448,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27103",
+          "valid_contest_votes": 18876,
+          "votes": [
+            1062,
+            412,
+            8397,
+            8992,
+            13
+          ]
+        },
+        {
+          "unit_id": "US:MN:27105",
+          "valid_contest_votes": 8445,
+          "votes": [
+            543,
+            162,
+            4959,
+            2776,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27107",
+          "valid_contest_votes": 3357,
+          "votes": [
+            193,
+            48,
+            1617,
+            1497,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27109",
+          "valid_contest_votes": 88909,
+          "votes": [
+            4730,
+            1604,
+            36972,
+            45543,
+            60
+          ]
+        },
+        {
+          "unit_id": "US:MN:27111",
+          "valid_contest_votes": 35812,
+          "votes": [
+            1817,
+            510,
+            21738,
+            11728,
+            19
+          ]
+        },
+        {
+          "unit_id": "US:MN:27113",
+          "valid_contest_votes": 7197,
+          "votes": [
+            566,
+            133,
+            3919,
+            2574,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27115",
+          "valid_contest_votes": 15716,
+          "votes": [
+            1005,
+            310,
+            9341,
+            5055,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27117",
+          "valid_contest_votes": 4862,
+          "votes": [
+            264,
+            71,
+            3324,
+            1200,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27119",
+          "valid_contest_votes": 15299,
+          "votes": [
+            917,
+            236,
+            8559,
+            5577,
+            10
+          ]
+        },
+        {
+          "unit_id": "US:MN:27121",
+          "valid_contest_votes": 6896,
+          "votes": [
+            290,
+            77,
+            4135,
+            2390,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27123",
+          "valid_contest_votes": 287991,
+          "votes": [
+            19087,
+            6158,
+            73638,
+            188784,
+            324
+          ]
+        },
+        {
+          "unit_id": "US:MN:27125",
+          "valid_contest_votes": 2141,
+          "votes": [
+            114,
+            33,
+            1222,
+            769,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27127",
+          "valid_contest_votes": 8186,
+          "votes": [
+            355,
+            114,
+            5415,
+            2297,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27129",
+          "valid_contest_votes": 7945,
+          "votes": [
+            390,
+            122,
+            4927,
+            2500,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27131",
+          "valid_contest_votes": 35063,
+          "votes": [
+            2138,
+            701,
+            15999,
+            16201,
+            24
+          ]
+        },
+        {
+          "unit_id": "US:MN:27133",
+          "valid_contest_votes": 5140,
+          "votes": [
+            294,
+            98,
+            3286,
+            1461,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27135",
+          "valid_contest_votes": 8310,
+          "votes": [
+            396,
+            95,
+            5494,
+            2321,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27137",
+          "valid_contest_votes": 117135,
+          "votes": [
+            6545,
+            2451,
+            45016,
+            63036,
+            87
+          ]
+        },
+        {
+          "unit_id": "US:MN:27139",
+          "valid_contest_votes": 86506,
+          "votes": [
+            5218,
+            1269,
+            44215,
+            35758,
+            46
+          ]
+        },
+        {
+          "unit_id": "US:MN:27141",
+          "valid_contest_votes": 54447,
+          "votes": [
+            3702,
+            974,
+            33145,
+            16584,
+            42
+          ]
+        },
+        {
+          "unit_id": "US:MN:27143",
+          "valid_contest_votes": 8302,
+          "votes": [
+            426,
+            112,
+            5391,
+            2368,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27145",
+          "valid_contest_votes": 83402,
+          "votes": [
+            4843,
+            1484,
+            47080,
+            29931,
+            64
+          ]
+        },
+        {
+          "unit_id": "US:MN:27147",
+          "valid_contest_votes": 20591,
+          "votes": [
+            1381,
+            435,
+            11358,
+            7412,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27149",
+          "valid_contest_votes": 5013,
+          "votes": [
+            192,
+            67,
+            2848,
+            1906,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27151",
+          "valid_contest_votes": 5148,
+          "votes": [
+            226,
+            63,
+            3020,
+            1838,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27153",
+          "valid_contest_votes": 13061,
+          "votes": [
+            650,
+            205,
+            8842,
+            3354,
+            10
+          ]
+        },
+        {
+          "unit_id": "US:MN:27155",
+          "valid_contest_votes": 1829,
+          "votes": [
+            98,
+            27,
+            1045,
+            656,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27157",
+          "valid_contest_votes": 12886,
+          "votes": [
+            643,
+            190,
+            7535,
+            4513,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27159",
+          "valid_contest_votes": 7578,
+          "votes": [
+            419,
+            137,
+            5041,
+            1977,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27161",
+          "valid_contest_votes": 10213,
+          "votes": [
+            629,
+            172,
+            6043,
+            3365,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27163",
+          "valid_contest_votes": 163552,
+          "votes": [
+            8382,
+            2679,
+            71906,
+            80479,
+            106
+          ]
+        },
+        {
+          "unit_id": "US:MN:27165",
+          "valid_contest_votes": 5094,
+          "votes": [
+            298,
+            81,
+            2752,
+            1960,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27167",
+          "valid_contest_votes": 3358,
+          "votes": [
+            203,
+            71,
+            1988,
+            1095,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27169",
+          "valid_contest_votes": 26390,
+          "votes": [
+            1813,
+            594,
+            11961,
+            12002,
+            20
+          ]
+        },
+        {
+          "unit_id": "US:MN:27171",
+          "valid_contest_votes": 80661,
+          "votes": [
+            5009,
+            1523,
+            48173,
+            25896,
+            60
+          ]
+        },
+        {
+          "unit_id": "US:MN:27173",
+          "valid_contest_votes": 5452,
+          "votes": [
+            270,
+            65,
+            3436,
+            1678,
+            3
+          ]
+        }
+      ],
+      "election_date": "2020-11-03",
+      "office": "US_SENATE",
+      "race_id": "US:MN:2020-11-03:US_SENATE:CLASS2:REGULAR",
+      "research_eligible": false,
+      "source_event_key": "2020-11-03:US_SENATE",
+      "source_receipts": [
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20201103/ussenate.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "392",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:14:18 GMT",
+            "ETag": "\"3dbace450d0d61:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Fri, 11 Dec 2020 20:57:44 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2020-11-03:US_SENATE:state",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "44b13763766bb263af9c9b9944adc9aa6e6865ab1da34f1323d469dc6df94c4f.raw",
+          "retrieved_at": "2026-11-03T21:14:18.609402+00:00",
+          "schema_version": 1,
+          "sha256": "44b13763766bb263af9c9b9944adc9aa6e6865ab1da34f1323d469dc6df94c4f",
+          "source_version": "Fri, 11 Dec 2020 20:57:44 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20201103/ussenate.txt"
+        },
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20201103/ussenatecty.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "31159",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:14:18 GMT",
+            "ETag": "\"d72fe4450d0d61:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Fri, 11 Dec 2020 20:57:44 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2020-11-03:US_SENATE:county",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "02e353f991be29a0621971d0e1bdfe59a29c0534b3343966692e655c3da4a557.raw",
+          "retrieved_at": "2026-11-03T21:14:18.805392+00:00",
+          "schema_version": 1,
+          "sha256": "02e353f991be29a0621971d0e1bdfe59a29c0534b3343966692e655c3da4a557",
+          "source_version": "Fri, 11 Dec 2020 20:57:44 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20201103/ussenatecty.txt"
+        }
+      ],
+      "state": "MN",
+      "valid_contest_votes": 3214256
+    },
+    {
+      "ballot_lines": [
+        {
+          "name": "Steve Patterson and Matt Huff",
+          "party": "GLC",
+          "source_code": "0101",
+          "votes": 22599
+        },
+        {
+          "name": "James McCaskel and David Sandbeck",
+          "party": "LMN",
+          "source_code": "0201",
+          "votes": 29346
+        },
+        {
+          "name": "Scott Jensen and Matt Birk",
+          "party": "R",
+          "source_code": "0301",
+          "votes": 1119941
+        },
+        {
+          "name": "Tim Walz and Peggy Flanagan",
+          "party": "DFL",
+          "source_code": "0401",
+          "votes": 1312349
+        },
+        {
+          "name": "Hugh McTavish and Mike Winter",
+          "party": "IA",
+          "source_code": "0501",
+          "votes": 18156
+        },
+        {
+          "name": "Gabrielle M. Prosser and Kevin A. Dwire",
+          "party": "SWP",
+          "source_code": "0701",
+          "votes": 7241
+        },
+        {
+          "name": "WRITE-IN",
+          "party": "WI",
+          "source_code": "9901",
+          "votes": 1029
+        }
+      ],
+      "blockers": [
+        "Official rules, person IDs, certification and historical availability review required"
+      ],
+      "candidate_person_mapping": null,
+      "certification": "NOT_ESTABLISHED",
+      "counties": [
+        {
+          "unit_id": "US:MN:27001",
+          "valid_contest_votes": 8434,
+          "votes": [
+            89,
+            120,
+            5110,
+            3030,
+            66,
+            19,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27003",
+          "valid_contest_votes": 156313,
+          "votes": [
+            1600,
+            1985,
+            76587,
+            74515,
+            1188,
+            361,
+            77
+          ]
+        },
+        {
+          "unit_id": "US:MN:27005",
+          "valid_contest_votes": 14747,
+          "votes": [
+            140,
+            219,
+            9486,
+            4738,
+            140,
+            21,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27007",
+          "valid_contest_votes": 18085,
+          "votes": [
+            209,
+            301,
+            9248,
+            8124,
+            138,
+            58,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27009",
+          "valid_contest_votes": 16387,
+          "votes": [
+            195,
+            245,
+            10495,
+            5244,
+            154,
+            48,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27011",
+          "valid_contest_votes": 2438,
+          "votes": [
+            23,
+            38,
+            1492,
+            863,
+            17,
+            5,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27013",
+          "valid_contest_votes": 26509,
+          "votes": [
+            225,
+            265,
+            11904,
+            13783,
+            234,
+            89,
+            9
+          ]
+        },
+        {
+          "unit_id": "US:MN:27015",
+          "valid_contest_votes": 11648,
+          "votes": [
+            87,
+            99,
+            7439,
+            3915,
+            82,
+            19,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27017",
+          "valid_contest_votes": 15896,
+          "votes": [
+            196,
+            289,
+            7274,
+            7913,
+            174,
+            38,
+            12
+          ]
+        },
+        {
+          "unit_id": "US:MN:27019",
+          "valid_contest_votes": 54214,
+          "votes": [
+            381,
+            391,
+            28078,
+            24888,
+            377,
+            74,
+            25
+          ]
+        },
+        {
+          "unit_id": "US:MN:27021",
+          "valid_contest_votes": 15217,
+          "votes": [
+            168,
+            220,
+            9626,
+            5071,
+            108,
+            22,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27023",
+          "valid_contest_votes": 4930,
+          "votes": [
+            48,
+            40,
+            3115,
+            1676,
+            42,
+            7,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27025",
+          "valid_contest_votes": 25925,
+          "votes": [
+            371,
+            332,
+            15647,
+            9321,
+            202,
+            48,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27027",
+          "valid_contest_votes": 22241,
+          "votes": [
+            220,
+            402,
+            10199,
+            11139,
+            185,
+            89,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27029",
+          "valid_contest_votes": 3569,
+          "votes": [
+            48,
+            51,
+            2550,
+            879,
+            30,
+            7,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27031",
+          "valid_contest_votes": 3221,
+          "votes": [
+            28,
+            27,
+            958,
+            2171,
+            28,
+            7,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27033",
+          "valid_contest_votes": 4619,
+          "votes": [
+            47,
+            62,
+            3087,
+            1363,
+            49,
+            11,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27035",
+          "valid_contest_votes": 32656,
+          "votes": [
+            324,
+            459,
+            20188,
+            11388,
+            246,
+            41,
+            10
+          ]
+        },
+        {
+          "unit_id": "US:MN:27037",
+          "valid_contest_votes": 200613,
+          "votes": [
+            1431,
+            2061,
+            83220,
+            112003,
+            1365,
+            451,
+            82
+          ]
+        },
+        {
+          "unit_id": "US:MN:27039",
+          "valid_contest_votes": 9421,
+          "votes": [
+            93,
+            83,
+            5855,
+            3287,
+            84,
+            17,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27041",
+          "valid_contest_votes": 19710,
+          "votes": [
+            164,
+            201,
+            12797,
+            6358,
+            161,
+            23,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27043",
+          "valid_contest_votes": 6028,
+          "votes": [
+            52,
+            67,
+            3846,
+            2000,
+            53,
+            8,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27045",
+          "valid_contest_votes": 9501,
+          "votes": [
+            89,
+            86,
+            5432,
+            3809,
+            68,
+            16,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27047",
+          "valid_contest_votes": 13034,
+          "votes": [
+            137,
+            171,
+            7262,
+            5350,
+            98,
+            15,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27049",
+          "valid_contest_votes": 23104,
+          "votes": [
+            239,
+            266,
+            12407,
+            9940,
+            205,
+            42,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27051",
+          "valid_contest_votes": 2953,
+          "votes": [
+            38,
+            45,
+            1771,
+            1054,
+            37,
+            5,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27053",
+          "valid_contest_votes": 575529,
+          "votes": [
+            4150,
+            5939,
+            154393,
+            405013,
+            3326,
+            2412,
+            296
+          ]
+        },
+        {
+          "unit_id": "US:MN:27055",
+          "valid_contest_votes": 8745,
+          "votes": [
+            69,
+            128,
+            4874,
+            3604,
+            61,
+            9,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27057",
+          "valid_contest_votes": 10649,
+          "votes": [
+            112,
+            155,
+            6590,
+            3672,
+            105,
+            12,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27059",
+          "valid_contest_votes": 18862,
+          "votes": [
+            277,
+            320,
+            12271,
+            5778,
+            175,
+            37,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27061",
+          "valid_contest_votes": 21373,
+          "votes": [
+            265,
+            352,
+            11488,
+            9017,
+            200,
+            43,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27063",
+          "valid_contest_votes": 4560,
+          "votes": [
+            48,
+            51,
+            3055,
+            1350,
+            45,
+            9,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27065",
+          "valid_contest_votes": 7160,
+          "votes": [
+            113,
+            120,
+            4582,
+            2277,
+            58,
+            9,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27067",
+          "valid_contest_votes": 18233,
+          "votes": [
+            148,
+            204,
+            11281,
+            6421,
+            141,
+            31,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27069",
+          "valid_contest_votes": 1926,
+          "votes": [
+            25,
+            37,
+            1160,
+            689,
+            13,
+            2,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27071",
+          "valid_contest_votes": 5227,
+          "votes": [
+            56,
+            100,
+            2953,
+            2058,
+            52,
+            6,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27073",
+          "valid_contest_votes": 3150,
+          "votes": [
+            43,
+            26,
+            1935,
+            1102,
+            38,
+            6,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27075",
+          "valid_contest_votes": 5661,
+          "votes": [
+            68,
+            72,
+            2501,
+            2970,
+            35,
+            15,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27077",
+          "valid_contest_votes": 1828,
+          "votes": [
+            14,
+            24,
+            1297,
+            473,
+            19,
+            1,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27079",
+          "valid_contest_votes": 13217,
+          "votes": [
+            140,
+            169,
+            8184,
+            4591,
+            107,
+            19,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27081",
+          "valid_contest_votes": 2440,
+          "votes": [
+            29,
+            32,
+            1653,
+            710,
+            12,
+            3,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27083",
+          "valid_contest_votes": 9800,
+          "votes": [
+            66,
+            96,
+            6267,
+            3264,
+            86,
+            15,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27085",
+          "valid_contest_votes": 16457,
+          "votes": [
+            145,
+            190,
+            10768,
+            5171,
+            143,
+            37,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27087",
+          "valid_contest_votes": 1648,
+          "votes": [
+            21,
+            36,
+            898,
+            651,
+            34,
+            7,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27089",
+          "valid_contest_votes": 4067,
+          "votes": [
+            41,
+            50,
+            2970,
+            954,
+            43,
+            8,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27091",
+          "valid_contest_votes": 8374,
+          "votes": [
+            81,
+            101,
+            5644,
+            2471,
+            63,
+            10,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27093",
+          "valid_contest_votes": 10814,
+          "votes": [
+            108,
+            125,
+            7249,
+            3214,
+            95,
+            20,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27095",
+          "valid_contest_votes": 11078,
+          "votes": [
+            161,
+            176,
+            7209,
+            3390,
+            113,
+            25,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27097",
+          "valid_contest_votes": 15458,
+          "votes": [
+            133,
+            183,
+            11529,
+            3451,
+            132,
+            29,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27099",
+          "valid_contest_votes": 14112,
+          "votes": [
+            170,
+            192,
+            7043,
+            6573,
+            94,
+            40,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27101",
+          "valid_contest_votes": 3915,
+          "votes": [
+            25,
+            48,
+            2729,
+            1051,
+            49,
+            11,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27103",
+          "valid_contest_votes": 15309,
+          "votes": [
+            99,
+            154,
+            6962,
+            7929,
+            122,
+            38,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27105",
+          "valid_contest_votes": 6082,
+          "votes": [
+            44,
+            87,
+            4013,
+            1854,
+            68,
+            15,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27107",
+          "valid_contest_votes": 2504,
+          "votes": [
+            33,
+            52,
+            1448,
+            929,
+            31,
+            5,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27109",
+          "valid_contest_votes": 68121,
+          "votes": [
+            445,
+            576,
+            29068,
+            37471,
+            412,
+            136,
+            13
+          ]
+        },
+        {
+          "unit_id": "US:MN:27111",
+          "valid_contest_votes": 28518,
+          "votes": [
+            278,
+            358,
+            18618,
+            8950,
+            254,
+            47,
+            13
+          ]
+        },
+        {
+          "unit_id": "US:MN:27113",
+          "valid_contest_votes": 5461,
+          "votes": [
+            59,
+            106,
+            3464,
+            1734,
+            82,
+            15,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27115",
+          "valid_contest_votes": 12393,
+          "votes": [
+            178,
+            211,
+            7601,
+            4290,
+            90,
+            20,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27117",
+          "valid_contest_votes": 3809,
+          "votes": [
+            37,
+            38,
+            2819,
+            872,
+            36,
+            7,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27119",
+          "valid_contest_votes": 10934,
+          "votes": [
+            98,
+            148,
+            7180,
+            3400,
+            80,
+            23,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27121",
+          "valid_contest_votes": 5673,
+          "votes": [
+            43,
+            50,
+            3549,
+            1970,
+            47,
+            9,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27123",
+          "valid_contest_votes": 218077,
+          "votes": [
+            2247,
+            2626,
+            54771,
+            155850,
+            1338,
+            1118,
+            127
+          ]
+        },
+        {
+          "unit_id": "US:MN:27125",
+          "valid_contest_votes": 1602,
+          "votes": [
+            14,
+            30,
+            1047,
+            483,
+            24,
+            3,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27127",
+          "valid_contest_votes": 6439,
+          "votes": [
+            43,
+            71,
+            4581,
+            1698,
+            35,
+            10,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27129",
+          "valid_contest_votes": 6297,
+          "votes": [
+            70,
+            90,
+            4192,
+            1883,
+            51,
+            9,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27131",
+          "valid_contest_votes": 28379,
+          "votes": [
+            267,
+            353,
+            13182,
+            14252,
+            195,
+            127,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27133",
+          "valid_contest_votes": 4139,
+          "votes": [
+            40,
+            41,
+            2877,
+            1139,
+            34,
+            7,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27135",
+          "valid_contest_votes": 6501,
+          "votes": [
+            51,
+            70,
+            4783,
+            1535,
+            53,
+            9,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27137",
+          "valid_contest_votes": 92840,
+          "votes": [
+            1159,
+            1616,
+            35372,
+            53551,
+            769,
+            334,
+            39
+          ]
+        },
+        {
+          "unit_id": "US:MN:27139",
+          "valid_contest_votes": 67960,
+          "votes": [
+            484,
+            716,
+            35289,
+            30870,
+            446,
+            124,
+            31
+          ]
+        },
+        {
+          "unit_id": "US:MN:27141",
+          "valid_contest_votes": 41621,
+          "votes": [
+            443,
+            537,
+            26517,
+            13697,
+            345,
+            74,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27143",
+          "valid_contest_votes": 6620,
+          "votes": [
+            54,
+            73,
+            4519,
+            1907,
+            51,
+            14,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27145",
+          "valid_contest_votes": 65485,
+          "votes": [
+            665,
+            767,
+            39171,
+            24162,
+            542,
+            151,
+            27
+          ]
+        },
+        {
+          "unit_id": "US:MN:27147",
+          "valid_contest_votes": 16539,
+          "votes": [
+            176,
+            208,
+            9485,
+            6498,
+            133,
+            34,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27149",
+          "valid_contest_votes": 4033,
+          "votes": [
+            28,
+            36,
+            2437,
+            1490,
+            28,
+            12,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27151",
+          "valid_contest_votes": 3917,
+          "votes": [
+            33,
+            45,
+            2409,
+            1389,
+            28,
+            8,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27153",
+          "valid_contest_votes": 10859,
+          "votes": [
+            120,
+            161,
+            7780,
+            2649,
+            117,
+            30,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27155",
+          "valid_contest_votes": 1548,
+          "votes": [
+            17,
+            24,
+            968,
+            519,
+            17,
+            2,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27157",
+          "valid_contest_votes": 10731,
+          "votes": [
+            96,
+            119,
+            6366,
+            4020,
+            103,
+            26,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27159",
+          "valid_contest_votes": 5983,
+          "votes": [
+            67,
+            83,
+            4260,
+            1511,
+            52,
+            10,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27161",
+          "valid_contest_votes": 8383,
+          "votes": [
+            94,
+            118,
+            5212,
+            2843,
+            93,
+            21,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27163",
+          "valid_contest_votes": 130714,
+          "votes": [
+            1019,
+            1212,
+            56472,
+            70814,
+            889,
+            254,
+            54
+          ]
+        },
+        {
+          "unit_id": "US:MN:27165",
+          "valid_contest_votes": 3868,
+          "votes": [
+            35,
+            41,
+            2325,
+            1445,
+            17,
+            4,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27167",
+          "valid_contest_votes": 2592,
+          "votes": [
+            23,
+            41,
+            1783,
+            704,
+            28,
+            10,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27169",
+          "valid_contest_votes": 20450,
+          "votes": [
+            176,
+            250,
+            9913,
+            9889,
+            159,
+            62,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27171",
+          "valid_contest_votes": 66223,
+          "votes": [
+            671,
+            729,
+            40993,
+            23116,
+            579,
+            114,
+            21
+          ]
+        },
+        {
+          "unit_id": "US:MN:27173",
+          "valid_contest_votes": 4361,
+          "votes": [
+            43,
+            58,
+            2919,
+            1299,
+            38,
+            2,
+            2
+          ]
+        }
+      ],
+      "election_date": "2022-11-08",
+      "office": "GOVERNOR",
+      "race_id": "US:MN:2022-11-08:GOVERNOR:GOVERNOR:REGULAR",
+      "research_eligible": false,
+      "source_event_key": "2022-11-08:GOVERNOR",
+      "source_receipts": [
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20221108/Governor.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "723",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:14:18 GMT",
+            "ETag": "\"bb4958607811d91:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Fri, 16 Dec 2022 18:01:09 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2022-11-08:GOVERNOR:state",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "e623ab3e86bf704bdf9df144d910b8126b71d168e1fb51e03250c5c102f94474.raw",
+          "retrieved_at": "2026-11-03T21:14:18.890979+00:00",
+          "schema_version": 1,
+          "sha256": "e623ab3e86bf704bdf9df144d910b8126b71d168e1fb51e03250c5c102f94474",
+          "source_version": "Fri, 16 Dec 2022 18:01:09 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20221108/Governor.txt"
+        },
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20221108/allracesbycounty.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "725160",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:15:12 GMT",
+            "ETag": "\"ff9dd5677811d91:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Fri, 16 Dec 2022 18:01:21 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2022-11-08:GOVERNOR:county",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "9055d39c08b9b5a0bb405b8faa375f04ee14f2330bcaf01de7a0216462b7b1d4.raw",
+          "retrieved_at": "2026-11-03T21:15:13.427704+00:00",
+          "schema_version": 1,
+          "sha256": "9055d39c08b9b5a0bb405b8faa375f04ee14f2330bcaf01de7a0216462b7b1d4",
+          "source_version": "Fri, 16 Dec 2022 18:01:21 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20221108/allracesbycounty.txt"
+        }
+      ],
+      "state": "MN",
+      "valid_contest_votes": 2510661
+    },
+    {
+      "ballot_lines": [
+        {
+          "name": "Royce White",
+          "party": "R",
+          "source_code": "0104",
+          "votes": 1291712
+        },
+        {
+          "name": "Amy Klobuchar",
+          "party": "DFL",
+          "source_code": "0202",
+          "votes": 1792441
+        },
+        {
+          "name": "Rebecca Whiting",
+          "party": "LIB",
+          "source_code": "0301",
+          "votes": 55215
+        },
+        {
+          "name": "Joyce Lynne Lacey",
+          "party": "IA",
+          "source_code": "1303",
+          "votes": 46377
+        },
+        {
+          "name": "WRITE-IN",
+          "party": "WI",
+          "source_code": "9901",
+          "votes": 3578
+        }
+      ],
+      "blockers": [
+        "Official rules, person IDs, certification and historical availability review required"
+      ],
+      "candidate_person_mapping": null,
+      "certification": "NOT_ESTABLISHED",
+      "counties": [
+        {
+          "unit_id": "US:MN:27001",
+          "valid_contest_votes": 10284,
+          "votes": [
+            5857,
+            4135,
+            151,
+            131,
+            10
+          ]
+        },
+        {
+          "unit_id": "US:MN:27003",
+          "valid_contest_votes": 206111,
+          "votes": [
+            91380,
+            106871,
+            4140,
+            3464,
+            256
+          ]
+        },
+        {
+          "unit_id": "US:MN:27005",
+          "valid_contest_votes": 19475,
+          "votes": [
+            11489,
+            7539,
+            206,
+            233,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27007",
+          "valid_contest_votes": 24569,
+          "votes": [
+            11278,
+            12390,
+            447,
+            436,
+            18
+          ]
+        },
+        {
+          "unit_id": "US:MN:27009",
+          "valid_contest_votes": 22308,
+          "votes": [
+            13048,
+            8435,
+            455,
+            355,
+            15
+          ]
+        },
+        {
+          "unit_id": "US:MN:27011",
+          "valid_contest_votes": 2805,
+          "votes": [
+            1516,
+            1225,
+            32,
+            29,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27013",
+          "valid_contest_votes": 35699,
+          "votes": [
+            15185,
+            19135,
+            723,
+            618,
+            38
+          ]
+        },
+        {
+          "unit_id": "US:MN:27015",
+          "valid_contest_votes": 14381,
+          "votes": [
+            8137,
+            5851,
+            192,
+            196,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27017",
+          "valid_contest_votes": 20402,
+          "votes": [
+            8650,
+            11056,
+            334,
+            345,
+            17
+          ]
+        },
+        {
+          "unit_id": "US:MN:27019",
+          "valid_contest_votes": 68128,
+          "votes": [
+            31720,
+            34470,
+            1160,
+            737,
+            41
+          ]
+        },
+        {
+          "unit_id": "US:MN:27021",
+          "valid_contest_votes": 19052,
+          "votes": [
+            11259,
+            7294,
+            238,
+            250,
+            11
+          ]
+        },
+        {
+          "unit_id": "US:MN:27023",
+          "valid_contest_votes": 6233,
+          "votes": [
+            3320,
+            2748,
+            82,
+            80,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27025",
+          "valid_contest_votes": 34932,
+          "votes": [
+            20205,
+            13673,
+            563,
+            455,
+            36
+          ]
+        },
+        {
+          "unit_id": "US:MN:27027",
+          "valid_contest_votes": 32134,
+          "votes": [
+            13220,
+            17750,
+            587,
+            551,
+            26
+          ]
+        },
+        {
+          "unit_id": "US:MN:27029",
+          "valid_contest_votes": 4713,
+          "votes": [
+            3203,
+            1379,
+            71,
+            58,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27031",
+          "valid_contest_votes": 3614,
+          "votes": [
+            1000,
+            2517,
+            45,
+            49,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27033",
+          "valid_contest_votes": 5913,
+          "votes": [
+            3328,
+            2405,
+            82,
+            97,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27035",
+          "valid_contest_votes": 41664,
+          "votes": [
+            23953,
+            16451,
+            630,
+            604,
+            26
+          ]
+        },
+        {
+          "unit_id": "US:MN:27037",
+          "valid_contest_votes": 255245,
+          "votes": [
+            93160,
+            153609,
+            4545,
+            3621,
+            310
+          ]
+        },
+        {
+          "unit_id": "US:MN:27039",
+          "valid_contest_votes": 12303,
+          "votes": [
+            6992,
+            4905,
+            206,
+            191,
+            9
+          ]
+        },
+        {
+          "unit_id": "US:MN:27041",
+          "valid_contest_votes": 24587,
+          "votes": [
+            13741,
+            10179,
+            389,
+            267,
+            11
+          ]
+        },
+        {
+          "unit_id": "US:MN:27043",
+          "valid_contest_votes": 7670,
+          "votes": [
+            4305,
+            3091,
+            129,
+            139,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27045",
+          "valid_contest_votes": 12189,
+          "votes": [
+            6417,
+            5428,
+            167,
+            169,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27047",
+          "valid_contest_votes": 16343,
+          "votes": [
+            8013,
+            7818,
+            233,
+            273,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27049",
+          "valid_contest_votes": 28374,
+          "votes": [
+            13947,
+            13629,
+            446,
+            345,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27051",
+          "valid_contest_votes": 3503,
+          "votes": [
+            1791,
+            1576,
+            46,
+            89,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27053",
+          "valid_contest_votes": 705827,
+          "votes": [
+            168903,
+            513644,
+            12196,
+            9824,
+            1260
+          ]
+        },
+        {
+          "unit_id": "US:MN:27055",
+          "valid_contest_votes": 11188,
+          "votes": [
+            6036,
+            4811,
+            175,
+            163,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27057",
+          "valid_contest_votes": 13461,
+          "votes": [
+            7886,
+            5208,
+            210,
+            148,
+            9
+          ]
+        },
+        {
+          "unit_id": "US:MN:27059",
+          "valid_contest_votes": 25363,
+          "votes": [
+            15642,
+            8837,
+            457,
+            407,
+            20
+          ]
+        },
+        {
+          "unit_id": "US:MN:27061",
+          "valid_contest_votes": 26447,
+          "votes": [
+            14065,
+            11741,
+            358,
+            268,
+            15
+          ]
+        },
+        {
+          "unit_id": "US:MN:27063",
+          "valid_contest_votes": 5550,
+          "votes": [
+            3327,
+            2076,
+            77,
+            68,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27065",
+          "valid_contest_votes": 9469,
+          "votes": [
+            5797,
+            3371,
+            162,
+            136,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27067",
+          "valid_contest_votes": 22920,
+          "votes": [
+            12797,
+            9522,
+            327,
+            263,
+            11
+          ]
+        },
+        {
+          "unit_id": "US:MN:27069",
+          "valid_contest_votes": 2461,
+          "votes": [
+            1226,
+            1189,
+            18,
+            28,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27071",
+          "valid_contest_votes": 6654,
+          "votes": [
+            3537,
+            2940,
+            88,
+            86,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27073",
+          "valid_contest_votes": 3943,
+          "votes": [
+            2048,
+            1790,
+            50,
+            53,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27075",
+          "valid_contest_votes": 6842,
+          "votes": [
+            2747,
+            3916,
+            99,
+            78,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27077",
+          "valid_contest_votes": 2293,
+          "votes": [
+            1514,
+            721,
+            26,
+            32,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27079",
+          "valid_contest_votes": 17119,
+          "votes": [
+            9570,
+            6994,
+            277,
+            265,
+            13
+          ]
+        },
+        {
+          "unit_id": "US:MN:27081",
+          "valid_contest_votes": 3178,
+          "votes": [
+            1815,
+            1258,
+            45,
+            58,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27083",
+          "valid_contest_votes": 12819,
+          "votes": [
+            6976,
+            5436,
+            188,
+            210,
+            9
+          ]
+        },
+        {
+          "unit_id": "US:MN:27085",
+          "valid_contest_votes": 20915,
+          "votes": [
+            11985,
+            8209,
+            370,
+            330,
+            21
+          ]
+        },
+        {
+          "unit_id": "US:MN:27087",
+          "valid_contest_votes": 2140,
+          "votes": [
+            997,
+            1084,
+            23,
+            35,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27089",
+          "valid_contest_votes": 4911,
+          "votes": [
+            3010,
+            1764,
+            70,
+            64,
+            3
+          ]
+        },
+        {
+          "unit_id": "US:MN:27091",
+          "valid_contest_votes": 10624,
+          "votes": [
+            6272,
+            4065,
+            141,
+            139,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27093",
+          "valid_contest_votes": 13515,
+          "votes": [
+            8306,
+            4791,
+            233,
+            179,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27095",
+          "valid_contest_votes": 14864,
+          "votes": [
+            9099,
+            5184,
+            299,
+            273,
+            9
+          ]
+        },
+        {
+          "unit_id": "US:MN:27097",
+          "valid_contest_votes": 19885,
+          "votes": [
+            13495,
+            5793,
+            283,
+            302,
+            12
+          ]
+        },
+        {
+          "unit_id": "US:MN:27099",
+          "valid_contest_votes": 18561,
+          "votes": [
+            8415,
+            9386,
+            332,
+            418,
+            10
+          ]
+        },
+        {
+          "unit_id": "US:MN:27101",
+          "valid_contest_votes": 4687,
+          "votes": [
+            2796,
+            1760,
+            51,
+            78,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27103",
+          "valid_contest_votes": 19103,
+          "votes": [
+            8094,
+            10408,
+            317,
+            270,
+            14
+          ]
+        },
+        {
+          "unit_id": "US:MN:27105",
+          "valid_contest_votes": 8027,
+          "votes": [
+            4654,
+            3103,
+            130,
+            139,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27107",
+          "valid_contest_votes": 3234,
+          "votes": [
+            1549,
+            1574,
+            55,
+            55,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27109",
+          "valid_contest_votes": 89148,
+          "votes": [
+            34077,
+            52328,
+            1520,
+            1160,
+            63
+          ]
+        },
+        {
+          "unit_id": "US:MN:27111",
+          "valid_contest_votes": 36124,
+          "votes": [
+            21085,
+            14125,
+            398,
+            497,
+            19
+          ]
+        },
+        {
+          "unit_id": "US:MN:27113",
+          "valid_contest_votes": 7286,
+          "votes": [
+            3879,
+            3162,
+            117,
+            122,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27115",
+          "valid_contest_votes": 16519,
+          "votes": [
+            9431,
+            6527,
+            274,
+            274,
+            13
+          ]
+        },
+        {
+          "unit_id": "US:MN:27117",
+          "valid_contest_votes": 4755,
+          "votes": [
+            3154,
+            1468,
+            61,
+            67,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27119",
+          "valid_contest_votes": 15098,
+          "votes": [
+            8558,
+            6133,
+            228,
+            171,
+            8
+          ]
+        },
+        {
+          "unit_id": "US:MN:27121",
+          "valid_contest_votes": 7131,
+          "votes": [
+            3768,
+            3160,
+            107,
+            91,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27123",
+          "valid_contest_votes": 269572,
+          "votes": [
+            60719,
+            198504,
+            5314,
+            4513,
+            522
+          ]
+        },
+        {
+          "unit_id": "US:MN:27125",
+          "valid_contest_votes": 2087,
+          "votes": [
+            1127,
+            886,
+            37,
+            33,
+            4
+          ]
+        },
+        {
+          "unit_id": "US:MN:27127",
+          "valid_contest_votes": 8235,
+          "votes": [
+            4937,
+            3075,
+            104,
+            114,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27129",
+          "valid_contest_votes": 7951,
+          "votes": [
+            4488,
+            3231,
+            96,
+            129,
+            7
+          ]
+        },
+        {
+          "unit_id": "US:MN:27131",
+          "valid_contest_votes": 35701,
+          "votes": [
+            15362,
+            19235,
+            595,
+            478,
+            31
+          ]
+        },
+        {
+          "unit_id": "US:MN:27133",
+          "valid_contest_votes": 5274,
+          "votes": [
+            3283,
+            1810,
+            88,
+            93,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27135",
+          "valid_contest_votes": 8345,
+          "votes": [
+            5262,
+            2843,
+            115,
+            123,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27137",
+          "valid_contest_votes": 117278,
+          "votes": [
+            41273,
+            72294,
+            2045,
+            1534,
+            132
+          ]
+        },
+        {
+          "unit_id": "US:MN:27139",
+          "valid_contest_votes": 88394,
+          "votes": [
+            41018,
+            44408,
+            1601,
+            1289,
+            78
+          ]
+        },
+        {
+          "unit_id": "US:MN:27141",
+          "valid_contest_votes": 56606,
+          "votes": [
+            33341,
+            21183,
+            1172,
+            875,
+            35
+          ]
+        },
+        {
+          "unit_id": "US:MN:27143",
+          "valid_contest_votes": 8406,
+          "votes": [
+            4949,
+            3199,
+            142,
+            111,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27145",
+          "valid_contest_votes": 84543,
+          "votes": [
+            45225,
+            36587,
+            1431,
+            1231,
+            69
+          ]
+        },
+        {
+          "unit_id": "US:MN:27147",
+          "valid_contest_votes": 20455,
+          "votes": [
+            10601,
+            9089,
+            362,
+            386,
+            17
+          ]
+        },
+        {
+          "unit_id": "US:MN:27149",
+          "valid_contest_votes": 5054,
+          "votes": [
+            2667,
+            2266,
+            63,
+            56,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27151",
+          "valid_contest_votes": 4971,
+          "votes": [
+            2667,
+            2164,
+            61,
+            74,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27153",
+          "valid_contest_votes": 13459,
+          "votes": [
+            8651,
+            4403,
+            184,
+            219,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27155",
+          "valid_contest_votes": 1779,
+          "votes": [
+            906,
+            815,
+            25,
+            33,
+            0
+          ]
+        },
+        {
+          "unit_id": "US:MN:27157",
+          "valid_contest_votes": 13324,
+          "votes": [
+            7194,
+            5730,
+            209,
+            186,
+            5
+          ]
+        },
+        {
+          "unit_id": "US:MN:27159",
+          "valid_contest_votes": 7898,
+          "votes": [
+            5295,
+            2398,
+            105,
+            94,
+            6
+          ]
+        },
+        {
+          "unit_id": "US:MN:27161",
+          "valid_contest_votes": 10288,
+          "votes": [
+            5789,
+            4206,
+            144,
+            147,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27163",
+          "valid_contest_votes": 166578,
+          "votes": [
+            64562,
+            96678,
+            2942,
+            2249,
+            147
+          ]
+        },
+        {
+          "unit_id": "US:MN:27165",
+          "valid_contest_votes": 4832,
+          "votes": [
+            2488,
+            2174,
+            79,
+            89,
+            2
+          ]
+        },
+        {
+          "unit_id": "US:MN:27167",
+          "valid_contest_votes": 3285,
+          "votes": [
+            1875,
+            1298,
+            52,
+            59,
+            1
+          ]
+        },
+        {
+          "unit_id": "US:MN:27169",
+          "valid_contest_votes": 27128,
+          "votes": [
+            12806,
+            13474,
+            426,
+            409,
+            13
+          ]
+        },
+        {
+          "unit_id": "US:MN:27171",
+          "valid_contest_votes": 87825,
+          "votes": [
+            49500,
+            35333,
+            1692,
+            1255,
+            45
+          ]
+        },
+        {
+          "unit_id": "US:MN:27173",
+          "valid_contest_votes": 5363,
+          "votes": [
+            3103,
+            2121,
+            70,
+            65,
+            4
+          ]
+        }
+      ],
+      "election_date": "2024-11-05",
+      "office": "US_SENATE",
+      "race_id": "US:MN:2024-11-05:US_SENATE:CLASS1:REGULAR",
+      "research_eligible": false,
+      "source_event_key": "2024-11-05:US_SENATE",
+      "source_receipts": [
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20241105/ussenate.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "395",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:14:19 GMT",
+            "ETag": "\"d06354d2c52db1:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Thu, 19 Dec 2024 15:38:29 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2024-11-05:US_SENATE:state",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "8d513ac8b45c445d6f78dbc498253695bef1e357be2d3e9cad4d3e32fa10fdc9.raw",
+          "retrieved_at": "2026-11-03T21:14:19.062666+00:00",
+          "schema_version": 1,
+          "sha256": "8d513ac8b45c445d6f78dbc498253695bef1e357be2d3e9cad4d3e32fa10fdc9",
+          "source_version": "Thu, 19 Dec 2024 15:38:29 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20241105/ussenate.txt"
+        },
+        {
+          "final_url": "https://electionresultsfiles.sos.mn.gov/20241105/ussenatecty.txt",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "31470",
+            "Content-Type": "text/plain",
+            "Date": "Tue, 03 Nov 2026 21:14:19 GMT",
+            "ETag": "\"bad888d2c52db1:0\"",
+            "Expect-CT": "max-age=60; enforce",
+            "Last-Modified": "Thu, 19 Dec 2024 15:38:29 GMT",
+            "Referrer-Policy": "no-referrer-when-downgrade",
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+            "X-Content-Type-Options": "nosniff",
+            "X-Frame-Options": "SAMEORIGIN",
+            "X-XSS-Protection": "1; mode=block"
+          },
+          "key": "2024-11-05:US_SENATE:county",
+          "license": "No license grant inferred; public access only; see source terms",
+          "published_at": null,
+          "raw_file": "2c900d612c5d2116e61986472d263f702c70dc905383648e1e56a8e143314876.raw",
+          "retrieved_at": "2026-11-03T21:14:19.318283+00:00",
+          "schema_version": 1,
+          "sha256": "2c900d612c5d2116e61986472d263f702c70dc905383648e1e56a8e143314876",
+          "source_version": "Thu, 19 Dec 2024 15:38:29 GMT",
+          "status": 200,
+          "url": "https://electionresultsfiles.sos.mn.gov/20241105/ussenatecty.txt"
+        }
+      ],
+      "state": "MN",
+      "valid_contest_votes": 3189323
+    }
+  ],
+  "fundamentals": {
+    "accepted_historical_observations": 0,
+    "limitation": "Current vintage only; original release instants and historical revision vintages unknown",
+    "observations": [
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.3"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.2"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2015-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2016-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.3"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.3"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.3"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.2"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.2"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2017-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2018-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2019-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "14.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "13.2"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "11.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "10.2"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "8.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "7.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "6.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "6.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2020-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "6.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "6.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "6.2"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "6.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "6.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "5.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2021-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.0"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2022-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.4"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.6"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.5"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2023-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.8"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-01-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.7"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-02-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-03-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-04-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-05-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "3.9"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-06-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-07-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.2"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-08-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.2"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-09-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-10-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.1"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-11-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.2"
+      },
+      {
+        "historical_available_at": null,
+        "observed_at": "2024-12-01",
+        "published_at": null,
+        "research_eligible": false,
+        "unit": "percent",
+        "value": "4.1"
+      }
+    ],
+    "receipt": {
+      "final_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000?startyear=2015&endyear=2024",
+      "headers": {
+        "APC-Route-id": "_02_09v",
+        "Access-Control-Allow-Headers": "origin,x-requested-with,access-control-request-headers,content-type,access-control-request-method,accept",
+        "Access-Control-Allow-Origin": "*",
+        "Alt-Svc": "h3=\":443\"; ma=93600",
+        "Cache-Control": "max-age=0, no-cache, no-store",
+        "Connection": "close",
+        "Content-Length": "10227",
+        "Content-Security-Policy": "frame-ancestors https://*.bls.gov",
+        "Content-Type": "application/json",
+        "Cross-Origin-Opener-Policy": "same-origin",
+        "Date": "Tue, 03 Nov 2026 21:16:28 GMT",
+        "Expires": "Tue, 03 Nov 2026 21:16:28 GMT",
+        "Pool-Info": "AP02",
+        "Pragma": "no-cache",
+        "Route-Id": "_t8_08v; ",
+        "Server-Timing": "cdn-cache; desc=MISS",
+        "Set-Cookie": "JSESSIONID=D1E25000C31E9A7D9767EB551AE2BCDC._t8_08v; Path=/publicAPI; Version=1; Secure; Httponly",
+        "Strict-Transport-Security": "max-age=31536000 ; includeSubDomains ; preload",
+        "Vary": "origin",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "ALLOW-FROM https://www.bls.gov"
+      },
+      "key": "bls-unemployment",
+      "license": "No license grant inferred; public access only; see source terms",
+      "published_at": null,
+      "raw_file": "0a771942090c6b79855716e2ae8a20da9e51761318aa9e180050056169855cc5.raw",
+      "retrieved_at": "2026-11-03T21:16:28.871968+00:00",
+      "schema_version": 1,
+      "sha256": "0a771942090c6b79855716e2ae8a20da9e51761318aa9e180050056169855cc5",
+      "source_version": null,
+      "status": 200,
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000?startyear=2015&endyear=2024"
+    },
+    "series_id": "LNS14000000"
+  },
+  "historically_available_fundamental_observations": 0,
+  "historically_available_poll_observations": 0,
+  "independent_checks": [
+    {
+      "candidate": "Amy Klobuchar",
+      "event": "2024-11-05:US_SENATE",
+      "receipt": {
+        "final_url": "https://mn.electionarchives.lib.umn.edu/candidate/amy-klobuchar/",
+        "headers": {
+          "Cache-Control": "max-age=86400",
+          "Connection": "close",
+          "Content-Length": "36320",
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Tue, 03 Nov 2026 21:15:13 GMT",
+          "Expires": "Wed, 04 Nov 2026 21:15:13 GMT",
+          "Nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+          "Report-To": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=TSHDuxAeL0XF%2BbsWgsYjw2dh%2BPDxONJuL1FBbnaPg0c%3D\\u0026sid=1b10b0ff-8a76-4548-befa-353fc6c6c045\\u0026ts=1793740513\"}],\"max_age\":3600}",
+          "Reporting-Endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=TSHDuxAeL0XF%2BbsWgsYjw2dh%2BPDxONJuL1FBbnaPg0c%3D&sid=1b10b0ff-8a76-4548-befa-353fc6c6c045&ts=1793740513\"",
+          "Server": "Heroku",
+          "Via": "1.1 heroku-router",
+          "X-Frame-Options": "SAMEORIGIN"
+        },
+        "key": "independent-amy",
+        "license": "No license grant inferred; public access only; see source terms",
+        "published_at": null,
+        "raw_file": "f28abcde43643939b758363f59f6a18e54124553251e5df02eb331bd069faaf6.raw",
+        "retrieved_at": "2026-11-03T21:15:13.789994+00:00",
+        "schema_version": 1,
+        "sha256": "f28abcde43643939b758363f59f6a18e54124553251e5df02eb331bd069faaf6",
+        "source_version": null,
+        "status": 200,
+        "url": "https://mn.electionarchives.lib.umn.edu/candidate/amy-klobuchar/"
+      },
+      "scope": "Winning candidate vote total only; not certification or full-roster validation",
+      "votes": 1792441
+    }
+  ],
+  "minimum_input_date": "2015-01-01",
+  "missing": [],
+  "polling_archives": [
+    {
+      "accepted_observations": 0,
+      "key": "polls-senate",
+      "reason": "Unreviewed redirect",
+      "receipt": {
+        "final_url": "https://abcnews.com/politics",
+        "headers": {
+          "Cache-Control": "max-age=9",
+          "Connection": "close",
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Tue, 03 Nov 2026 21:14:19 GMT",
+          "Expires": "Tue, 03 Nov 2026 21:14:28 GMT",
+          "Last-Modified": "Tue, 03 Nov 2026 21:14:28 GMT",
+          "Server": "nginx/1.28.3",
+          "Set-Cookie": "region=ccpa; path=/; Expires=Tue, 10 Nov 2026 21:14:19 GMT;",
+          "Transfer-Encoding": "chunked",
+          "Vary": "Accept-Encoding",
+          "Via": "1.1 2f287c20cdddf2f90567f944ab5d6ab0.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Id": "Laf6DFe61nDuRmm-qCgmZLy3p4oSgM_d-qZKOZ75fs5voGdjWT6_wg==",
+          "X-Amz-Cf-Pop": "ORD56-P17",
+          "X-Cache": "Miss from cloudfront"
+        },
+        "key": "polls-senate",
+        "license": "No license grant inferred; public access only; see source terms",
+        "published_at": null,
+        "raw_file": "6c5bfae8eaadd11c9f071af1b9ca1dc78979c8fa4d5ec9d19b030a85ee1de703.raw",
+        "retrieved_at": "2026-11-03T21:14:19.872959+00:00",
+        "schema_version": 1,
+        "sha256": "6c5bfae8eaadd11c9f071af1b9ca1dc78979c8fa4d5ec9d19b030a85ee1de703",
+        "source_version": "Tue, 03 Nov 2026 21:14:28 GMT",
+        "status": 200,
+        "url": "https://projects.fivethirtyeight.com/polls-page/data/senate_polls_historical.csv"
+      }
+    },
+    {
+      "accepted_observations": 0,
+      "key": "polls-governor",
+      "reason": "Unreviewed redirect",
+      "receipt": {
+        "final_url": "https://abcnews.com/politics",
+        "headers": {
+          "Age": "1",
+          "Cache-Control": "max-age=9",
+          "Connection": "close",
+          "Content-Type": "text/html; charset=utf-8",
+          "Date": "Tue, 03 Nov 2026 21:14:19 GMT",
+          "Expires": "Tue, 03 Nov 2026 21:14:28 GMT",
+          "Last-Modified": "Tue, 03 Nov 2026 21:14:28 GMT",
+          "Server": "nginx/1.28.3",
+          "Set-Cookie": "region=ccpa; path=/; Expires=Tue, 10 Nov 2026 21:14:19 GMT;",
+          "Transfer-Encoding": "chunked",
+          "Vary": "Accept-Encoding",
+          "Via": "1.1 1543097fda03aa32e85e0b3ff1853d24.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Id": "A02_CHOEOAa4BaiTbQhB8E6ttWZbP5D4AXZu88aEBjSsOWkvN-OPDw==",
+          "X-Amz-Cf-Pop": "ORD56-P17",
+          "X-Cache": "Hit from cloudfront"
+        },
+        "key": "polls-governor",
+        "license": "No license grant inferred; public access only; see source terms",
+        "published_at": null,
+        "raw_file": "6c5bfae8eaadd11c9f071af1b9ca1dc78979c8fa4d5ec9d19b030a85ee1de703.raw",
+        "retrieved_at": "2026-11-03T21:14:20.114268+00:00",
+        "schema_version": 1,
+        "sha256": "6c5bfae8eaadd11c9f071af1b9ca1dc78979c8fa4d5ec9d19b030a85ee1de703",
+        "source_version": "Tue, 03 Nov 2026 21:14:28 GMT",
+        "status": 200,
+        "url": "https://projects.fivethirtyeight.com/polls-page/data/governor_polls_historical.csv"
+      }
+    }
+  ],
+  "schema_version": 1,
+  "unique_counties": 87,
+  "yearly_state_missingness": [
+    {
+      "checked_elections": 0,
+      "states_with_checked_data": [],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2015
+    },
+    {
+      "checked_elections": 0,
+      "states_with_checked_data": [],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2016
+    },
+    {
+      "checked_elections": 0,
+      "states_with_checked_data": [],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2017
+    },
+    {
+      "checked_elections": 2,
+      "states_with_checked_data": [
+        "MN"
+      ],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2018
+    },
+    {
+      "checked_elections": 0,
+      "states_with_checked_data": [],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2019
+    },
+    {
+      "checked_elections": 1,
+      "states_with_checked_data": [
+        "MN"
+      ],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2020
+    },
+    {
+      "checked_elections": 0,
+      "states_with_checked_data": [],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2021
+    },
+    {
+      "checked_elections": 1,
+      "states_with_checked_data": [
+        "MN"
+      ],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2022
+    },
+    {
+      "checked_elections": 0,
+      "states_with_checked_data": [],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2023
+    },
+    {
+      "checked_elections": 1,
+      "states_with_checked_data": [
+        "MN"
+      ],
+      "states_without_checked_data": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ],
+      "year": 2024
+    }
+  ]
+}

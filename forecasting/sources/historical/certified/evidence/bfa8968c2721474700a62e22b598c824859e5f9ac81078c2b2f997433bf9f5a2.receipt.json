@@ -1,0 +1,28 @@
+{
+  "final_url": "https://www.revisor.mn.gov/statutes/2020/cite/204C.33",
+  "headers": {
+    "Connection": "close",
+    "Content-Length": "69990",
+    "Content-Type": "text/html; charset=utf-8",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Date": "Tue, 03 Nov 2026 21:49:17 GMT",
+    "Referrer-Policy": "same-origin",
+    "Server": "nginx/1.30.6",
+    "Strict-Transport-Security": "max-age=15768000; includeSubDomains",
+    "Vary": "origin",
+    "X-Cache-Bucket": "long",
+    "X-Cache-Status": "MISS",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY"
+  },
+  "key": "mn-2020-rules",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "b417da46656ffcaa5ed59ea378f8f6e3d23590871466becb90cb0f63701ab878.raw",
+  "retrieved_at": "2026-11-03T21:49:17.617748+00:00",
+  "schema_version": 1,
+  "sha256": "b417da46656ffcaa5ed59ea378f8f6e3d23590871466becb90cb0f63701ab878",
+  "source_version": null,
+  "status": 200,
+  "url": "https://www.revisor.mn.gov/statutes/2020/cite/204C.33"
+}

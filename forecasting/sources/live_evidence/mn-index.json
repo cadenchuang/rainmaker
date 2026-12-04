@@ -1,0 +1,22 @@
+{
+  "url": "https://electionresults.sos.mn.gov/Select/MediaFiles/Index?ersElectionId=201",
+  "status": 200,
+  "received_at": "2026-11-03T21:48:45.475529+00:00",
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Set-Cookie": "__uzma=fd108355-2a21-4b19-8509-5be1bb242e5d; HttpOnly; path=/; Expires=Tue, 04-May-27 21:48:45 GMT; Max-Age=15724800; SameSite=Lax, __uzmb=1793742525; HttpOnly; path=/; Expires=Tue, 04-May-27 21:48:45 GMT; Max-Age=15724800; SameSite=Lax, __uzme=8877; HttpOnly; path=/; Expires=Tue, 04-May-27 21:48:45 GMT; Max-Age=15724800; SameSite=Lax, __uzmc=325381076224; HttpOnly; path=/; Expires=Tue, 04-May-27 21:48:45 GMT; Max-Age=15724800; SameSite=Lax, __uzmd=1793742525; HttpOnly; path=/; Expires=Tue, 04-May-27 21:48:45 GMT; Max-Age=15724800; SameSite=Lax, __uzmf=7f9000fd108355-2a21-4b19-8509-5be1bb242e5d1-17937425253700-005b003d3570395cf4810; HttpOnly; path=/; Expires=Tue, 04-May-27 21:48:45 GMT; Max-Age=15724800; SameSite=Lax, uzmx=7fc0000816c2a9-d3d0-42de-9102-8a08b10e61f81-17937425253700-00c9eda1744f478a5f410; Domain=.mn.gov; HttpOnly; path=/; Expires=Tue, 04-May-27 21:48:45 GMT; Max-Age=15724800; SameSite=Lax",
+    "Age": "347",
+    "Date": "Tue, 03 Nov 2026 21:48:44 GMT",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-XSS-Protection": "1; mode=block",
+    "X-Content-Type-Options": "nosniff",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Expect-CT": "max-age=60; enforce",
+    "Vary": "Accept-Encoding",
+    "Content-Encoding": "gzip"
+  },
+  "sha256": "4df5faafcca92da997434fe97e4d69a0c0e14ec6491fdcc31c48e7df59a4e0a2"
+}

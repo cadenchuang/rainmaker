@@ -1,0 +1,7 @@
+{
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "key": "ca-rules",
+  "retrieved_at": "2026-11-03T21:50:54.640914+00:00",
+  "schema_version": 1,
+  "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=15452.&lawCode=ELEC"
+}

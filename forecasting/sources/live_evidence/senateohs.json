@@ -1,0 +1,17 @@
+{
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets?limit=100&status=open&series_ticker=SENATEOHS",
+  "received_at": "2026-11-03T21:49:42.669418+00:00",
+  "headers": {
+    "Date": "Tue, 03 Nov 2026 21:49:42 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "cache-control": "public, max-age=15",
+    "content-security-policy": "default-src 'none';",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "Accept-Encoding, Accept-Language",
+    "x-content-type-options": "nosniff",
+    "x-kalshi-cache-hits": "0"
+  },
+  "sha256": "338b08ab123c42d379b3479a148716ff6da900d347b53d4138f35c0010e48713"
+}

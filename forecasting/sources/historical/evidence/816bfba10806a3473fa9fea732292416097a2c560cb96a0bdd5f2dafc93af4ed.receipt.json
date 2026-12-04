@@ -1,0 +1,30 @@
+{
+  "final_url": "https://abcnews.com/politics",
+  "headers": {
+    "Age": "1",
+    "Cache-Control": "max-age=9",
+    "Connection": "close",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Tue, 03 Nov 2026 21:14:19 GMT",
+    "Expires": "Tue, 03 Nov 2026 21:14:28 GMT",
+    "Last-Modified": "Tue, 03 Nov 2026 21:14:28 GMT",
+    "Server": "nginx/1.28.3",
+    "Set-Cookie": "region=ccpa; path=/; Expires=Tue, 10 Nov 2026 21:14:19 GMT;",
+    "Transfer-Encoding": "chunked",
+    "Vary": "Accept-Encoding",
+    "Via": "1.1 1543097fda03aa32e85e0b3ff1853d24.cloudfront.net (CloudFront)",
+    "X-Amz-Cf-Id": "A02_CHOEOAa4BaiTbQhB8E6ttWZbP5D4AXZu88aEBjSsOWkvN-OPDw==",
+    "X-Amz-Cf-Pop": "ORD56-P17",
+    "X-Cache": "Hit from cloudfront"
+  },
+  "key": "polls-governor",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "6c5bfae8eaadd11c9f071af1b9ca1dc78979c8fa4d5ec9d19b030a85ee1de703.raw",
+  "retrieved_at": "2026-11-03T21:14:20.114268+00:00",
+  "schema_version": 1,
+  "sha256": "6c5bfae8eaadd11c9f071af1b9ca1dc78979c8fa4d5ec9d19b030a85ee1de703",
+  "source_version": "Tue, 03 Nov 2026 21:14:28 GMT",
+  "status": 200,
+  "url": "https://projects.fivethirtyeight.com/polls-page/data/governor_polls_historical.csv"
+}

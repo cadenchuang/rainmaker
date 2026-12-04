@@ -84,7 +84,7 @@ def prepare(root: Path, office: str) -> SyntheticCase:
     assert any(row['state'] == state and office in row['offices'] for row in registry['states'])
     store.put(Path(__file__).with_name('sources').joinpath('registry.json').read_bytes())
     histories = []
-    for index, year in enumerate((2002, 2006, 2010, 2014, 2018, 2022, 2026)):
+    for index, year in enumerate((2015, 2016, 2018, 2020, 2022, 2024, 2026)):
         rules = case.evidence(f'{office}-{year}-rules', 'OFFICIAL_RULES', instant(year),
                              'Fictional single-seat plurality rules; no official provenance')
         roster = case.evidence(f'{office}-{year}-roster', 'OFFICIAL_ROSTER', instant(year),

@@ -1,0 +1,20 @@
+{
+  "url": "https://liveresults.ohiosos.gov/",
+  "status": 403,
+  "received_at": "2026-11-03T21:48:45.002582+00:00",
+  "headers": {
+    "Date": "Tue, 03 Nov 2026 21:48:44 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Cache-Control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+    "Expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+    "Referrer-Policy": "same-origin",
+    "X-Frame-Options": "SAMEORIGIN",
+    "set-cookie": "__cf_bm=OASfwMKLmj00HUDq8oYFhUOQcyWQqnKcL3qZ2AXDyOU-1793742524.816949-1.0.1.1-Y4rZkfONoGuz7gW.9LBbBwGx0AdbTMbYV48HFqFCksMA2pcF.6P3GLwfo6tspLhrCkBzSsc4mL7RG42FRjGHA0Ik8vMp5DvU4qNH2DUvx5_x1PHSg5QaBE3gJeMhCmtY; HttpOnly; SameSite=None; Secure; Path=/; Domain=ohiosos.gov; Expires=Tue, 03 Nov 2026 22:18:44 GMT",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a54e95bc1cb4a8a9-IND"
+  },
+  "sha256": "5b8c28a575cea40c3280b29398507e94d870a7a795b377c15ab8db56d185c8bd"
+}

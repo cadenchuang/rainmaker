@@ -1,0 +1,231 @@
+{
+  "running": false,
+  "accepted_observations": 0,
+  "source_health": [
+    {
+      "ordinal": 7,
+      "at": "2026-11-03T21:51:44.666839+00:00",
+      "url": "https://electionresults.sos.mn.gov/robots.txt",
+      "state": "UNAVAILABLE",
+      "receipt_id": "3d9331f6-bcd2-4a88-9ae4-9ca13fabfe14",
+      "details": {
+        "error": null,
+        "status": 302
+      }
+    },
+    {
+      "ordinal": 8,
+      "at": "2026-11-03T21:51:44.916520+00:00",
+      "url": "https://electionresults.sos.mn.gov/NotFound",
+      "state": "UNAVAILABLE",
+      "receipt_id": "19465394-bf8e-48a5-9818-ac2ab02b9624",
+      "details": {
+        "error": null,
+        "status": 302
+      }
+    },
+    {
+      "ordinal": 9,
+      "at": "2026-11-03T21:51:44.917137+00:00",
+      "url": "https://electionresults.sos.mn.gov/Select/MediaFiles/Index?ersElectionId=201",
+      "state": "ACCESS_BLOCKED",
+      "receipt_id": null,
+      "details": {
+        "reason": "External robots redirect; no challenge followed"
+      }
+    },
+    {
+      "ordinal": 18,
+      "at": "2026-11-03T21:53:59.026537+00:00",
+      "url": "https://electionresultsfiles.sos.mn.gov/robots.txt",
+      "state": "UNAVAILABLE",
+      "receipt_id": "fcf6beb8-fd66-4227-9553-184c61968020",
+      "details": {
+        "error": null,
+        "status": 404
+      }
+    },
+    {
+      "ordinal": 21,
+      "at": "2026-11-03T21:53:59.160946+00:00",
+      "url": "https://electionresultsfiles.sos.mn.gov/20261103/ussenatecty.txt",
+      "state": "UNVERIFIED_CONTEXT",
+      "receipt_id": "298d0efe-9254-4fe8-b487-7c442ad3b9c5",
+      "details": {
+        "accepted": 0,
+        "ballot_method": "ALL",
+        "candidate_lines": [
+          [
+            "0304",
+            "Michele Tafoya",
+            "R"
+          ],
+          [
+            "0403",
+            "Peggy Flanagan",
+            "DFL"
+          ],
+          [
+            "1001",
+            "Marisa Simonetti",
+            "IND"
+          ],
+          [
+            "1102",
+            "Rebecca Whiting",
+            "LIB"
+          ],
+          [
+            "9901",
+            "WRITE-IN",
+            "WI"
+          ]
+        ],
+        "duplicate": true,
+        "office": "US_SENATE",
+        "payload_state": "ZERO_REPORTING_PLACEHOLDERS",
+        "rows": 435,
+        "scope": "COUNTY",
+        "source_counties": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "50",
+          "51",
+          "52",
+          "53",
+          "54",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "62",
+          "63",
+          "64",
+          "65",
+          "66",
+          "67",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75",
+          "76",
+          "77",
+          "78",
+          "79",
+          "80",
+          "81",
+          "82",
+          "83",
+          "84",
+          "85",
+          "86",
+          "87"
+        ]
+      }
+    },
+    {
+      "ordinal": 23,
+      "at": "2026-11-03T21:53:59.250959+00:00",
+      "url": "https://electionresultsfiles.sos.mn.gov/20261103/Governor.txt",
+      "state": "UNVERIFIED_CONTEXT",
+      "receipt_id": "aa00f7ed-50d7-4ee4-8598-5f44753df5d4",
+      "details": {
+        "accepted": 0,
+        "ballot_method": "ALL",
+        "candidate_lines": [
+          [
+            "0303",
+            "Lisa Demuth and Ryan Wilson",
+            "R"
+          ],
+          [
+            "0402",
+            "Amy Klobuchar and Ben Schierer",
+            "DFL"
+          ],
+          [
+            "0901",
+            "Steven Young and Jane Kirby",
+            "GP"
+          ],
+          [
+            "9901",
+            "WRITE-IN",
+            "WI"
+          ]
+        ],
+        "duplicate": true,
+        "office": "GOVERNOR",
+        "payload_state": "ZERO_REPORTING_PLACEHOLDERS",
+        "rows": 4,
+        "scope": "STATE",
+        "source_counties": []
+      }
+    },
+    {
+      "ordinal": 24,
+      "at": "2026-11-03T21:54:03.267691+00:00",
+      "url": "collector",
+      "state": "STOPPED",
+      "receipt_id": null,
+      "details": {
+        "requested": true
+      }
+    }
+  ],
+  "receipts": 11
+}

@@ -1,0 +1,28 @@
+{
+  "final_url": "https://www.sos.mn.gov/media/3606/2018-state-general-canvass-report-with-filed-certificate.pdf",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Connection": "close",
+    "Content-Length": "2631971",
+    "Content-Type": "application/pdf",
+    "Date": "Tue, 03 Nov 2026 21:49:13 GMT",
+    "ETag": "\"1db30817589bf23\"",
+    "Expect-CT": "max-age=60; enforce",
+    "Last-Modified": "Wed, 06 Nov 2024 19:24:12 GMT",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-XSS-Protection": "1; mode=block"
+  },
+  "key": "mn-2018-canvass",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "219714e3399d932bcfe30a23cce5126c175b068f5c3800ca46af782b6f092bde.raw",
+  "retrieved_at": "2026-11-03T21:49:14.013598+00:00",
+  "schema_version": 1,
+  "sha256": "219714e3399d932bcfe30a23cce5126c175b068f5c3800ca46af782b6f092bde",
+  "source_version": "Wed, 06 Nov 2024 19:24:12 GMT",
+  "status": 200,
+  "url": "https://www.sos.mn.gov/media/3606/2018-state-general-canvass-report-with-filed-certificate.pdf"
+}

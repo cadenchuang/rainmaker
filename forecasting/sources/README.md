@@ -133,3 +133,17 @@ correction scenarios; those reports are not claimed as authentic election result
 The retained real test release separately exercises quarantine. Tests cover raw
 retention, timestamps, invalid revisions, multiple sources, overlap, correction,
 missingness, idempotency, restart/replay, schema refusal, and contract handoff.
+
+## Historical archive (2015 onward)
+
+See [historical/README.md](historical/README.md) for the separate reproducible
+historical acquisition pipeline, retained raw sources, versioned manifest,
+coverage/missingness and historical-availability limitations. It currently checks
+five Minnesota regular elections and 435 election–county pairs, with no certified
+or contract-ready historical outcomes. This does not change the live 2026 test
+release quarantine described above.
+
+The follow-up [certified archive](historical/certified/README.md) supplies two
+independently verified certified label artifacts (145 county observations).
+California passes the current roster prerequisites; Minnesota retains unresolved
+write-ins. Historical pre-election fit/replay eligibility remains zero.

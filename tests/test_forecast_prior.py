@@ -20,7 +20,7 @@ def instant(year, month=1, day=1):
 def dataset(office='US_SENATE'):
     template=make_race(office)
     histories=[]; catalog=[]
-    for i,year in enumerate((2002,2006,2010,2014,2018,2022)):
+    for i,year in enumerate((2015,2016,2018,2020,2022,2024)):
         race=replace(template, election_date=date(year,11,3),
             race_id=template.race_id.replace('2026',str(year)),
             rules_evidence=evidence(f'{office}-{year}-rules','OFFICIAL_RULES',i*10,instant(year)),

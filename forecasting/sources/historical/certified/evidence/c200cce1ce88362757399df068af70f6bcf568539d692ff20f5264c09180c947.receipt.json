@@ -1,0 +1,31 @@
+{
+  "final_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2024-general/cert-list-candidates.pdf",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Connection": "close",
+    "Content-Length": "1683057",
+    "Content-Type": "application/pdf",
+    "Date": "Tue, 03 Nov 2026 21:50:53 GMT",
+    "ETag": "\"d7ea6268fcecef3925deb0b73e75680e\"",
+    "Last-Modified": "Mon, 16 Jun 2025 21:47:48 GMT",
+    "Server": "AmazonS3",
+    "Via": "1.1 5c6378d8df629965f0f1b436121920a6.cloudfront.net (CloudFront)",
+    "X-Amz-Cf-Id": "a40SCXuUykbD8xQ0sV0L5zxG_zzeioZOdek7s5PCo0-z-8pqetOc4Q==",
+    "X-Amz-Cf-Pop": "ORD58-P16",
+    "X-Cache": "Miss from cloudfront",
+    "x-amz-meta-cb-modifiedtime": "Thu, 29 Aug 2024 23:28:40 GMT",
+    "x-amz-server-side-encryption": "AES256",
+    "x-amz-storage-class": "INTELLIGENT_TIERING",
+    "x-amz-version-id": "grXqPiBdwVBv.KuZVx8BrFNEsmY06Jxy"
+  },
+  "key": "ca-2024-roster",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "07a2dd2362b2d7e43ef3bbb9e6e559c2c4d5a498e42885030c45ec4b3abd7a7c.raw",
+  "retrieved_at": "2026-11-03T21:50:54.022404+00:00",
+  "schema_version": 1,
+  "sha256": "07a2dd2362b2d7e43ef3bbb9e6e559c2c4d5a498e42885030c45ec4b3abd7a7c",
+  "source_version": "Mon, 16 Jun 2025 21:47:48 GMT",
+  "status": 200,
+  "url": "https://elections.cdn.sos.ca.gov/statewide-elections/2024-general/cert-list-candidates.pdf"
+}

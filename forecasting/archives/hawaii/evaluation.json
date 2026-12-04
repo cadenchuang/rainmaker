@@ -1,0 +1,921 @@
+{
+  "archive_sha256": "e3bde57bb192522ca88985367ca7a426aa68e894cd77e7ca2e2cd01bcb275786",
+  "evaluation_only": true,
+  "uncertainty_status": "INSUFFICIENT_CONFIRMED_CORRECTION_DATA",
+  "statewide_scale_basis": "EX_POST_FINAL_VALID_CONTEST_VOTES; EVALUATION ONLY",
+  "final_consistency": [
+    {
+      "office": "US_SENATE",
+      "county_sum": [
+        290894,
+        106358,
+        4915,
+        4142,
+        2208
+      ],
+      "statewide": [
+        290894,
+        106358,
+        4915,
+        4142,
+        2208
+      ],
+      "candidate_differences": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quality_event": false
+    },
+    {
+      "office": "GOVERNOR",
+      "county_sum": [
+        261025,
+        152237
+      ],
+      "statewide": [
+        261025,
+        152237
+      ],
+      "candidate_differences": [
+        0,
+        0
+      ],
+      "quality_event": false
+    }
+  ],
+  "comparisons": [
+    {
+      "file": "2022-com-1.pdf",
+      "unit": "US:HI:15009",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:01:20+00:00",
+      "ex_post_fraction_of_final": 0.5903074169502193,
+      "final_difference": {
+        "net_added": 20830,
+        "absolute_change": 20830,
+        "relative_change": 0.6940325858794523,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 20830,
+        "margin_change_votes": 8435,
+        "margin_change_statewide_bps": 206.47855535999724,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-run-1.pdf",
+      "unit": "US:HI",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:04:21+00:00",
+      "ex_post_fraction_of_final": 0.7444757500911835,
+      "final_difference": {
+        "net_added": 104386,
+        "absolute_change": 104386,
+        "relative_change": 0.34322709621840586,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 104386,
+        "margin_change_votes": 25866,
+        "margin_change_statewide_bps": 633.1682647233774,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-cok-1.pdf",
+      "unit": "US:HI:15007",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:04:47+00:00",
+      "ex_post_fraction_of_final": 0.5881274254765662,
+      "final_difference": {
+        "net_added": 9658,
+        "absolute_change": 9658,
+        "relative_change": 0.7003117975491262,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 9658,
+        "margin_change_votes": 3070,
+        "margin_change_statewide_bps": 75.1498713639824,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-cch-1.pdf",
+      "unit": "US:HI:15003",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:05:09+00:00",
+      "ex_post_fraction_of_final": 0.7652172950393187,
+      "final_difference": {
+        "net_added": 63624,
+        "absolute_change": 63624,
+        "relative_change": 0.30681834621709336,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 63624,
+        "margin_change_votes": 13001,
+        "margin_change_statewide_bps": 318.2486897730082,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-coh-1.pdf",
+      "unit": "US:HI:15001",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:07:12+00:00",
+      "ex_post_fraction_of_final": 0.8375241167726223,
+      "final_difference": {
+        "net_added": 10274,
+        "absolute_change": 10274,
+        "relative_change": 0.19399546827794562,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 10274,
+        "margin_change_votes": 1360,
+        "margin_change_statewide_bps": 33.2911482263896,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-com-2.pdf",
+      "unit": "US:HI:15009",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:40:53+00:00",
+      "ex_post_fraction_of_final": 0.6829062014436599,
+      "final_difference": {
+        "net_added": 16122,
+        "absolute_change": 16122,
+        "relative_change": 0.46432994441404335,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 16122,
+        "margin_change_votes": 7196,
+        "margin_change_statewide_bps": 176.1493401743379,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 4708,
+        "absolute_change": 4708,
+        "relative_change": 0.1568653583447173,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 4708,
+        "margin_change_votes": 1239,
+        "margin_change_statewide_bps": 30.329215185659347,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-run-2.pdf",
+      "unit": "US:HI",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:42:58+00:00",
+      "ex_post_fraction_of_final": 0.8445376814183988,
+      "final_difference": {
+        "net_added": 63509,
+        "absolute_change": 63509,
+        "relative_change": 0.1840797894541576,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 63509,
+        "margin_change_votes": 20564,
+        "margin_change_statewide_bps": 503.3817442113792,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 40877,
+        "absolute_change": 40877,
+        "relative_change": 0.1344058974586609,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 40877,
+        "margin_change_votes": 5302,
+        "margin_change_statewide_bps": 129.78652051199828,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-cok-2.pdf",
+      "unit": "US:HI:15007",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:43:23+00:00",
+      "ex_post_fraction_of_final": 0.7157661307518445,
+      "final_difference": {
+        "net_added": 6665,
+        "absolute_change": 6665,
+        "relative_change": 0.397104385128694,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 6665,
+        "margin_change_votes": 2578,
+        "margin_change_statewide_bps": 63.10630891737676,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 2993,
+        "absolute_change": 2993,
+        "relative_change": 0.21702559640345154,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 2993,
+        "margin_change_votes": 492,
+        "margin_change_statewide_bps": 12.04356244660565,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-cch-2.pdf",
+      "unit": "US:HI:15003",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:43:39+00:00",
+      "ex_post_fraction_of_final": 0.8763390666110683,
+      "final_difference": {
+        "net_added": 33511,
+        "absolute_change": 33511,
+        "relative_change": 0.1411108303857167,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 33511,
+        "margin_change_votes": 8509,
+        "margin_change_statewide_bps": 208.28998548408023,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 30113,
+        "absolute_change": 30113,
+        "relative_change": 0.14521596975410744,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 30113,
+        "margin_change_votes": 4492,
+        "margin_change_statewide_bps": 109.958704288928,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-coh-2.pdf",
+      "unit": "US:HI:15001",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:45:28+00:00",
+      "ex_post_fraction_of_final": 0.8859632476199513,
+      "final_difference": {
+        "net_added": 7211,
+        "absolute_change": 7211,
+        "relative_change": 0.1287149920568338,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 7211,
+        "margin_change_votes": 2281,
+        "margin_change_statewide_bps": 55.83610963558432,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 3063,
+        "absolute_change": 3063,
+        "relative_change": 0.057836102719033236,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 3063,
+        "margin_change_votes": -921,
+        "margin_change_statewide_bps": -22.54496140919472,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-coh-3.pdf",
+      "unit": "US:HI:15001",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T14:39:19+00:00",
+      "ex_post_fraction_of_final": 0.9981339152987317,
+      "final_difference": {
+        "net_added": 118,
+        "absolute_change": 118,
+        "relative_change": 0.001869573483744217,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 118,
+        "margin_change_votes": 37,
+        "margin_change_statewide_bps": 0.9057150620414818,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 7093,
+        "absolute_change": 7093,
+        "relative_change": 0.12660871427806436,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 7093,
+        "margin_change_votes": 2244,
+        "margin_change_statewide_bps": 54.93039457354284,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-com-3.pdf",
+      "unit": "US:HI:15009",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T22:12:50+00:00",
+      "ex_post_fraction_of_final": 0.9978364769978169,
+      "final_difference": {
+        "net_added": 110,
+        "absolute_change": 110,
+        "relative_change": 0.002168213983009087,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 110,
+        "margin_change_votes": 57,
+        "margin_change_statewide_bps": 1.3952907712530935,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 16012,
+        "absolute_change": 16012,
+        "relative_change": 0.46116183289651796,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 16012,
+        "margin_change_votes": 7139,
+        "margin_change_statewide_bps": 174.75404940308482,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-cch-4.pdf",
+      "unit": "US:HI:15003",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-10T05:27:54+00:00",
+      "ex_post_fraction_of_final": 0.9937673206859269,
+      "final_difference": {
+        "net_added": 1689,
+        "absolute_change": 1689,
+        "relative_change": 0.006271769240480947,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 1689,
+        "margin_change_votes": 531,
+        "margin_change_statewide_bps": 12.998235079568293,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 31822,
+        "absolute_change": 31822,
+        "relative_change": 0.13399865251810678,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 31822,
+        "margin_change_votes": 7978,
+        "margin_change_statewide_bps": 195.29175040451193,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-cok-3.pdf",
+      "unit": "US:HI:15007",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-10T07:15:13+00:00",
+      "ex_post_fraction_of_final": 0.9936031387265981,
+      "final_difference": {
+        "net_added": 150,
+        "absolute_change": 150,
+        "relative_change": 0.0064380445512682944,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 150,
+        "margin_change_votes": 30,
+        "margin_change_statewide_bps": 0.7343635638174176,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 6515,
+        "absolute_change": 6515,
+        "relative_change": 0.38816730219256435,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 6515,
+        "margin_change_votes": 2548,
+        "margin_change_statewide_bps": 62.37194535355934,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-run-4.pdf",
+      "unit": "US:HI",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-10T07:20:10+00:00",
+      "ex_post_fraction_of_final": 0.9949402350452979,
+      "final_difference": {
+        "net_added": 2067,
+        "absolute_change": 2067,
+        "relative_change": 0.005085496371017345,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 2067,
+        "margin_change_votes": 655,
+        "margin_change_statewide_bps": 16.033604476680285,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 61442,
+        "absolute_change": 61442,
+        "relative_change": 0.1780886240319065,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 61442,
+        "margin_change_votes": 19909,
+        "margin_change_statewide_bps": 487.3481397346989,
+        "threshold_votes": 40.8517,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-com-1.pdf",
+      "unit": "US:HI:15009",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:01:20+00:00",
+      "ex_post_fraction_of_final": 0.5880144739642795,
+      "final_difference": {
+        "net_added": 21291,
+        "absolute_change": 21291,
+        "relative_change": 0.7006384098986442,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 21291,
+        "margin_change_votes": 3717,
+        "margin_change_statewide_bps": 89.94294176575634,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-run-1.pdf",
+      "unit": "US:HI",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:04:21+00:00",
+      "ex_post_fraction_of_final": 0.7433202181666836,
+      "final_difference": {
+        "net_added": 106076,
+        "absolute_change": 106076,
+        "relative_change": 0.34531521618823774,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 106076,
+        "margin_change_votes": 3016,
+        "margin_change_statewide_bps": 72.98033692911518,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-cok-1.pdf",
+      "unit": "US:HI:15007",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:04:47+00:00",
+      "ex_post_fraction_of_final": 0.5848946623365809,
+      "final_difference": {
+        "net_added": 9970,
+        "absolute_change": 9970,
+        "relative_change": 0.7097095671981777,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 9970,
+        "margin_change_votes": 158,
+        "margin_change_statewide_bps": 3.8232404624669094,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-cch-1.pdf",
+      "unit": "US:HI:15003",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:05:09+00:00",
+      "ex_post_fraction_of_final": 0.7645415894393204,
+      "final_difference": {
+        "net_added": 64408,
+        "absolute_change": 64408,
+        "relative_change": 0.30797331866975874,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 64408,
+        "margin_change_votes": 0,
+        "margin_change_statewide_bps": 0.0,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-coh-1.pdf",
+      "unit": "US:HI:15001",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:07:12+00:00",
+      "ex_post_fraction_of_final": 0.8374465027646747,
+      "final_difference": {
+        "net_added": 10407,
+        "absolute_change": 10407,
+        "relative_change": 0.19410612701669308,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 10407,
+        "margin_change_votes": -859,
+        "margin_change_statewide_bps": -20.78584529910807,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": null
+    },
+    {
+      "file": "2022-com-2.pdf",
+      "unit": "US:HI:15009",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:40:53+00:00",
+      "ex_post_fraction_of_final": 0.6806246250894947,
+      "final_difference": {
+        "net_added": 16505,
+        "absolute_change": 16505,
+        "relative_change": 0.4692386421788821,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 16505,
+        "margin_change_votes": 3357,
+        "margin_change_statewide_bps": 81.23176096519883,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 4786,
+        "absolute_change": 4786,
+        "relative_change": 0.15749638015005923,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 4786,
+        "margin_change_votes": 360,
+        "margin_change_statewide_bps": 8.711180800557516,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-run-2.pdf",
+      "unit": "US:HI",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:42:58+00:00",
+      "ex_post_fraction_of_final": 0.8433729692059758,
+      "final_difference": {
+        "net_added": 64728,
+        "absolute_change": 64728,
+        "relative_change": 0.18571502349842484,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 64728,
+        "margin_change_votes": 5566,
+        "margin_change_statewide_bps": 134.68453426639758,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 41348,
+        "absolute_change": 41348,
+        "relative_change": 0.1346024883946534,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 41348,
+        "margin_change_votes": -2550,
+        "margin_change_statewide_bps": -61.7041973372824,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-cok-2.pdf",
+      "unit": "US:HI:15007",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:43:23+00:00",
+      "ex_post_fraction_of_final": 0.7117162128403697,
+      "final_difference": {
+        "net_added": 6924,
+        "absolute_change": 6924,
+        "relative_change": 0.40505440505440504,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 6924,
+        "margin_change_votes": 532,
+        "margin_change_statewide_bps": 12.873189405268329,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 3046,
+        "absolute_change": 3046,
+        "relative_change": 0.21682801822323464,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 3046,
+        "margin_change_votes": -374,
+        "margin_change_statewide_bps": -9.04994894280142,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-cch-2.pdf",
+      "unit": "US:HI:15003",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:43:39+00:00",
+      "ex_post_fraction_of_final": 0.8757635910990228,
+      "final_difference": {
+        "net_added": 33984,
+        "absolute_change": 33984,
+        "relative_change": 0.14186066897924937,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 33984,
+        "margin_change_votes": 1170,
+        "margin_change_statewide_bps": 28.311337601811925,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 30424,
+        "absolute_change": 30424,
+        "relative_change": 0.1454754106199345,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 30424,
+        "margin_change_votes": -1170,
+        "margin_change_statewide_bps": -28.311337601811925,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-coh-2.pdf",
+      "unit": "US:HI:15001",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:45:28+00:00",
+      "ex_post_fraction_of_final": 0.8857424010496392,
+      "final_difference": {
+        "net_added": 7315,
+        "absolute_change": 7315,
+        "relative_change": 0.12899642019503765,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 7315,
+        "margin_change_votes": 507,
+        "margin_change_statewide_bps": 12.268246294118502,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 3092,
+        "absolute_change": 3092,
+        "relative_change": 0.05767042805185116,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 3092,
+        "margin_change_votes": -1366,
+        "margin_change_statewide_bps": -33.05409159322657,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-coh-3.pdf",
+      "unit": "US:HI:15001",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T14:39:19+00:00",
+      "ex_post_fraction_of_final": 0.9981100246790165,
+      "final_difference": {
+        "net_added": 121,
+        "absolute_change": 121,
+        "relative_change": 0.0018935540914852662,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 121,
+        "margin_change_votes": -7,
+        "margin_change_statewide_bps": -0.1693840711219517,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 7194,
+        "absolute_change": 7194,
+        "relative_change": 0.1268626448233904,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 7194,
+        "margin_change_votes": 514,
+        "margin_change_statewide_bps": 12.437630365240453,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-com-3.pdf",
+      "unit": "US:HI:15009",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T22:12:50+00:00",
+      "ex_post_fraction_of_final": 0.9979101762805008,
+      "final_difference": {
+        "net_added": 108,
+        "absolute_change": 108,
+        "relative_change": 0.0020942002288107655,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 108,
+        "margin_change_votes": 36,
+        "margin_change_statewide_bps": 0.8711180800557515,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 16397,
+        "absolute_change": 16397,
+        "relative_change": 0.46616819241485186,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 16397,
+        "margin_change_votes": 3321,
+        "margin_change_statewide_bps": 80.36064288514308,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-cch-4.pdf",
+      "unit": "US:HI:15003",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-10T05:27:54+00:00",
+      "ex_post_fraction_of_final": 0.993730418983487,
+      "final_difference": {
+        "net_added": 1715,
+        "absolute_change": 1715,
+        "relative_change": 0.006309136659946731,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 1715,
+        "margin_change_votes": 137,
+        "margin_change_statewide_bps": 3.3150882491010547,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 32269,
+        "absolute_change": 32269,
+        "relative_change": 0.1347016810055143,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 32269,
+        "margin_change_votes": 1033,
+        "margin_change_statewide_bps": 24.996249352710873,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-cok-3.pdf",
+      "unit": "US:HI:15007",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-10T07:15:13+00:00",
+      "ex_post_fraction_of_final": 0.9933799650262304,
+      "final_difference": {
+        "net_added": 159,
+        "absolute_change": 159,
+        "relative_change": 0.00666415189236766,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 159,
+        "margin_change_votes": -21,
+        "margin_change_statewide_bps": -0.508152213365855,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 6765,
+        "absolute_change": 6765,
+        "relative_change": 0.39575289575289574,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 6765,
+        "margin_change_votes": 553,
+        "margin_change_statewide_bps": 13.381341618634183,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    },
+    {
+      "file": "2022-run-4.pdf",
+      "unit": "US:HI",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-10T07:20:10+00:00",
+      "ex_post_fraction_of_final": 0.9949112185490077,
+      "final_difference": {
+        "net_added": 2103,
+        "absolute_change": 2103,
+        "relative_change": 0.005114809599206146,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 2103,
+        "margin_change_votes": 145,
+        "margin_change_statewide_bps": 3.508670044668999,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      },
+      "previous_transition": {
+        "net_added": 62625,
+        "absolute_change": 62625,
+        "relative_change": 0.17968117888068308,
+        "downward_revision_lower_bound": 0,
+        "confirmed_revision_absolute": null,
+        "outstanding_or_revision_net": 62625,
+        "margin_change_votes": 5421,
+        "margin_change_statewide_bps": 131.1758642217286,
+        "threshold_votes": 41.3262,
+        "quality_event": false,
+        "interpretation": "ADDITIONS_UNCLASSIFIED"
+      }
+    }
+  ]
+}

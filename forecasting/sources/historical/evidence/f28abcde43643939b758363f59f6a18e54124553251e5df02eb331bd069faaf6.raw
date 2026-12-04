@@ -1,0 +1,1021 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amy Klobuchar | Minnesota Historical Election Archive</title>
+
+    <meta content="Explore over 160 years of election data in Minnesota." name="description" />
+    <meta content="University of Minnesota Libraries" name="author" />
+
+    <!-- Facebook metadata -->
+    <meta content="Minnesota Historical Election Archive" property="og:site_name">
+    <meta content="Minnesota Historical Election Archive" property="og:title">
+    <meta content="website" property="og:type">
+    <meta content="Explore over 160 years of election data in Minnesota." property="og:description">
+    <meta content="https://mn.electionarchives.lib.umn.edu/" property="og:url">
+    <meta content="https://mn.electionarchives.lib.umn.edu/static/images/UofMBanner.jpg" property="og:image">
+    <meta content="3698430473506774" property="fb:app_id">
+
+    <!-- Twitter metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="Minnesota Historical Election Archive">
+    <meta name="twitter:creator" content="University of Minnesota Libraries">
+    <meta name="twitter:title" content=" Minnesota Historical Election Archive">
+    <meta name="twitter:url" content="https://mn.electionarchives.lib.umn.edu/">
+    <meta name="twitter:description" content="Explore over 160 years of election data in Minnesota.">
+    <meta name="twitter:image" content="https://mn.electionarchives.lib.umn.edu/static/images/UofMBanner.jpg">
+
+    
+
+    <link rel="shortcut icon" type="image/ico" href="/static/images/smart-politics-favicon.99cf6348fe52.ico" sizes="16x16" />
+
+    <!-- Bootstrap core CSS -->
+    <link href="/static/css/bootstrap.min.a15c2ac3234a.css" rel="stylesheet">
+    <link href="/static/css/custom.8f7e20b72c6f.css" rel="stylesheet">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Slab|Open+Sans:400,700&display=swap" rel="stylesheet">
+
+    
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light pl-2 pl-md-4 shadow">
+      <div>
+        <div class="col d-flex flex-column align-items-start">
+          
+          <div class="row justify-content-left va-container">
+              <a class="navbar-brand p-0" href="/">
+                <div id="navbar-title" class="d-inline-block mb-0">
+                  <span class="navbar-title-text">Minnesota Historical Election Archive</span> 
+                </div>
+              </a>
+            </div>
+            <small class="row text-muted align-self-center pr-5 mr-5">Curated by &nbsp;
+              <a href="https://editions.lib.umn.edu/smartpolitics/" target="_blank" rel="noopener noreferrer">
+                <img
+                  class="rounded"
+                  style="height:1em"
+                  src="/static/images/smart-politics-logo.233b0cfcfa8e.png"
+                  alt="Smart Politics"
+                >
+              </a>
+            </small>
+          </div>
+        
+        </div>
+
+      <div class="justify-content-right">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-supported-content" aria-controls="navbar-supported-content" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="navbar-supported-content">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item m-2" style="border-bottom: 3px solid #7a121c">
+            <a class="nav-link" href="/#search">Search</a>
+          </li>
+          <li class="nav-item m-2" style="border-bottom: 3px solid #7a121c">
+            <a class="nav-link" href="/offices/">Offices</a>
+          </li>
+          <li class="nav-item m-2" style="border-bottom: 3px solid #7a121c">
+            <a class="nav-link" href="/cycles/">Cycles</a>
+          </li>
+          <li class="nav-item m-2" style="border-bottom: 3px solid #7a121c">
+            <a class="nav-link" href="/counties/">Counties</a>
+          </li>
+          <li class="nav-item m-2" style="border-bottom: 3px solid #7a121c">
+            <a class="nav-link" href="/about/">About</a>
+          </li>
+          <li class="nav-item m-2" style="border-bottom: 3px solid #7a121c">
+            <a class="nav-link" href="/updates/">Updates</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div id="main-body">
+      
+  <div class="container-fluid mt-3 mt-lg-5 mb-5">
+    <div id="main-content">
+      
+  <div class="row mb-3">
+    <div class="col-12 col-lg-10 offset-lg-1">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a class="umn-maroon" href="/">Home</a></li>
+          <li class="breadcrumb-item"><a class="umn-maroon" href="/search/?etype=candidates">Search</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Amy Klobuchar</li>
+        </ol>
+      </nav>
+      <div class="d-flex flex-column flex-wrap">
+        <h1>
+          Amy Klobuchar <small class="text-muted">Candidate</small>
+        </h1>
+        <div class="row">
+  <div class="col">
+    <div id="fb-root"></div>
+    <script
+      async defer crossorigin="anonymous"
+      src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v7.0"
+      nonce="8ANTmWfn"
+    >
+    </script>
+    <div
+      class="fb-share-button"
+      data-href="https://mn.electionarchives.lib.umn.edu/candidate/amy-klobuchar/"
+      data-layout="button"
+      data-size="large"
+    >
+      <a
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://www.facebook.com/sharer/sharer.php?u=https://mn.electionarchives.lib.umn.edu/candidate/amy-klobuchar/&amp;src=sdkpreparse"
+        class="fb-xfbml-parse-ignore"
+      >
+        Share
+      </a>
+    </div>
+    <a
+      class="twitter-share-button"
+      href="https://twitter.com/intent/tweet"
+      rel="noopener noreferrer"
+      data-size="large"
+    >
+      Tweet
+    </a>
+  </div>
+</div>
+
+      </div>
+      <div class="row mt-4">
+        <div class="col-12">
+          <div class="card" style="background-color: #F9FAFB; border: 0;">
+  <div class="card-body p-5">
+    <div class="row">
+      <div class="col-lg-8 pt-4 pt-lg-0">
+        <div class="table-responsive">
+          <table class="table table-sm">
+            <tbody>
+              
+                <tr>
+                  <td class="w-25"><strong>Born:</strong></td>
+                  <td>
+                    
+                      May 25, 1960<br/>
+                    
+                    
+                      
+                        Plymouth, 
+                      
+                      
+                        Minnesota
+                      
+                      <br/>
+                      
+                        
+                          <a href="/county/hennepin/">Hennepin County</a>
+                        
+                        <br/>
+                      
+                      
+                        United States
+                      
+                    
+                  </td>
+                </tr>
+              
+              
+                <tr>
+                  <td class="w-25"><strong>Resided:</strong></td>
+                  <td>
+                    
+                      
+                        Minneapolis, 
+                      
+                      
+                        Minnesota
+                      
+                      <br/>
+                      
+                        
+                          <a href="/county/hennepin/">Hennepin County</a>
+                        
+                        <br/>
+                      
+                      
+                      
+                    
+                  </td>
+                </tr>
+              
+              
+                <tr>
+                  <td class="w-25"><strong>Death:</strong></td>
+                  <td>
+                    
+                      --
+                    
+                  </td>
+                </tr>
+              
+              
+                <tr>
+                  <td class="w-25"><strong>Gender:</strong></td>
+                  <td>
+                    Woman
+                  </td>
+                </tr>
+              
+              
+              
+                <tr>
+                  <td class="w-25"><strong>Occupation:</strong></td>
+                  <td>
+                    Attorney
+                  </td>
+                </tr>
+              
+              
+              
+                <tr>
+                  <td class="w-25"><strong>Political Party:</strong></td>
+                  <td>
+                    Democratic-Farmer-Labor
+                  </td>
+                </tr>
+              
+              
+                <tr>
+                  <td class="w-25"><strong>Offices Held:</strong></td>
+                  <td>
+                    Hennepin County Attorney (1999-2006). U.S. Senator (2007-present).
+                  </td>
+                </tr>
+              
+              
+              
+                <tr>
+                  <td class="w-25"><strong>Sources:</strong></td>
+                  <td>Minnesota Birth Certificate Index. Biographical Directory of the United States Congress.</td>
+                </tr>
+              
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="col-lg-4 text-center pl-lg-5 order-first order-lg-last">
+        
+          <img alt="Photo of Amy Klobuchar" src="https://mn-election-archive-media.s3.amazonaws.com/production/uploads/images/candidate/KlobucharAmy01.png?AWSAccessKeyId=AKIAQUHZIOEIHOCNDFSE&amp;Signature=EcofiC%2FOAdDbmMzF7EHcHmj0ji4%3D&amp;Expires=1793744113" class="img-fluid" style="max-height: 350px;" />
+          <figcaption class="small text-muted text-center">
+            Photo of Amy Klobuchar
+            <br/>
+            Candidate campaign website.
+          </figcaption>
+        
+      </div>
+    </div>
+  </div><!-- .card-body -->
+</div><!-- .card -->
+
+
+  <div class="row">
+    <div class="col px-5 py-4">
+
+    </div>
+  </div>
+
+
+        </div>
+      </div>
+      <div class="row my-4">
+        <div class="col-12">
+          <h3 class="mb-3">Election Details</h3>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col">
+          <div class="table-responsive">
+            <table class="table table-bordered text-center">
+              <thead class="thead-light">
+                <th>Number of state/federal offices sought</th>
+                <th>Number of campaigns</th>
+                <th>Number of winning campaigns</th>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="h4 font-weight-bold">3</td>
+                  <td class="h4 font-weight-bold">10</td>
+                  <td class="h4 font-weight-bold">8</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="row mb-5">
+        <div class="col table-responsive">
+          <table class="table table-bordered">
+            <thead class="thead-light">
+              <th>Date</th>
+              <th>Election</th>
+              <th>Stage</th>
+              <th>Party</th>
+              <th scope="col" class="text-right">Votes</th>
+              <th scope="col" class="text-right">Percent</th>
+              <th scope="col" class="text-center">Result</th>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2024/">
+                      11/05/2024
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320241099911600/">
+                      U.S. Senate
+                    </a>
+                  </td>
+                  <td>General</td>
+                  <td>Democratic-Farmer-Labor</td>
+                  <td class="text-right">
+                    1,792,441
+                  </td>
+                  <td class="text-right">
+                    56.20&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="green">Won</span>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2024/">
+                      08/13/2024
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320244010111600/">
+                      U.S. Senate
+                    </a>
+                  </td>
+                  <td>Primary</td>
+                  <td>Democratic-Farmer-Labor</td>
+                  <td class="text-right">
+                    305,055
+                  </td>
+                  <td class="text-right">
+                    94.29&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="green">Won</span>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2020/">
+                      03/03/2020
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320204010110600/">
+                      President / Vice President
+                    </a>
+                  </td>
+                  <td>Primary</td>
+                  <td>Democratic-Farmer-Labor</td>
+                  <td class="text-right">
+                    41,530
+                  </td>
+                  <td class="text-right">
+                    5.58&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="red">Lost</span>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2018/">
+                      11/06/2018
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320181099911600/">
+                      U.S. Senate
+                    </a>
+                  </td>
+                  <td>General</td>
+                  <td>Democratic-Farmer-Labor</td>
+                  <td class="text-right">
+                    1,566,174
+                  </td>
+                  <td class="text-right">
+                    60.31&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="green">Won</span>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2018/">
+                      08/14/2018
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320184010111600/">
+                      U.S. Senate
+                    </a>
+                  </td>
+                  <td>Primary</td>
+                  <td>Democratic-Farmer-Labor</td>
+                  <td class="text-right">
+                    557,306
+                  </td>
+                  <td class="text-right">
+                    95.70&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="green">Won</span>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2016/">
+                      11/08/2016
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320161099910600/">
+                      President / Vice President
+                    </a>
+                  </td>
+                  <td>General</td>
+                  <td>Write-In</td>
+                  <td class="text-right">
+                    53
+                  </td>
+                  <td class="text-right">
+                    0.00&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="red">Lost</span>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2012/">
+                      11/06/2012
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320121099911600/">
+                      U.S. Senate
+                    </a>
+                  </td>
+                  <td>General</td>
+                  <td>Democratic-Farmer-Labor</td>
+                  <td class="text-right">
+                    1,854,595
+                  </td>
+                  <td class="text-right">
+                    65.23&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="green">Won</span>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2012/">
+                      08/14/2012
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320124010111600/">
+                      U.S. Senate
+                    </a>
+                  </td>
+                  <td>Primary</td>
+                  <td>Democratic-Farmer-Labor</td>
+                  <td class="text-right">
+                    183,766
+                  </td>
+                  <td class="text-right">
+                    90.80&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="green">Won</span>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2006/">
+                      11/07/2006
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320061099911600/">
+                      U.S. Senate
+                    </a>
+                  </td>
+                  <td>General</td>
+                  <td>Democratic-Farmer-Labor</td>
+                  <td class="text-right">
+                    1,278,849
+                  </td>
+                  <td class="text-right">
+                    58.06&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="green">Won</span>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    <a class="umn-maroon" href="/cycle/2006/">
+                      09/12/2006
+                    </a>
+                  </td>
+                  <td>
+                    <a class="umn-maroon" href="/election/2320064010111600/">
+                      U.S. Senate
+                    </a>
+                  </td>
+                  <td>Primary</td>
+                  <td>Democratic-Farmer-Labor</td>
+                  <td class="text-right">
+                    294,671
+                  </td>
+                  <td class="text-right">
+                    92.51&percnt;
+                  </td>
+                  <td class="text-center">
+                    
+                      <span class="green">Won</span>
+                    
+                  </td>
+                </tr>
+              
+            </tbody>
+          </table>
+        </div>
+      </div>
+      
+        <div class="row mt-4 mb-5">
+          <div class="col">
+            <h3 class="mb-3">Related Reports</h3>
+            <ul>
+              
+                <li>
+                  <a
+                    href="https://smartpolitics.lib.umn.edu/2024/07/28/by-how-much-will-amy-klobuchar-outrun-the-top-of-the-dfl-ticket/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    By How Much Will Amy Klobuchar Outrun the Top of the DFL Ticket?
+                  </a>
+                  (July 28, 2024)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://smartpolitics.lib.umn.edu/2023/09/16/will-amy-klobuchar-draw-a-top-tier-gop-challenger-in-2024/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Will Amy Klobuchar Draw a Top-Tier GOP Challenger in 2024?
+                  </a>
+                  (September 16, 2023)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2020/02/28/amy-klobuchars-historic-experience-in-elected-office/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Amy Klobuchar’s Historic Experience in Elected Office
+                  </a>
+                  (February 28, 2020)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2019/12/11/is-klobuchars-surge-in-iowa-a-big-deal/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Is Klobuchar’s Surge in Iowa a Big Deal?
+                  </a>
+                  (December 11, 2019)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2019/03/17/climbing-the-ladder-us-senators-running-for-president/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Climbing the Ladder: US Senators Running for President
+                  </a>
+                  (March 17, 2019)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2018/08/16/amy-klobuchar-nearly-breaks-minnesotas-u-s-senate-primary-record/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Amy Klobuchar Nearly Breaks Minnesota’s US Senate Primary Record
+                  </a>
+                  (August 16, 2018)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2018/03/06/2018-is-15th-cycle-with-multiple-states-hosting-elections-for-both-us-senate-seats/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    2018 is 15th Cycle with Multiple States Hosting Elections for Both US Senate Seats
+                  </a>
+                  (March 6, 2018)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2017/12/13/minnesota-to-become-6th-state-with-women-holding-both-us-senate-seats/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Minnesota to Become 6th State with Women Holding Both US Senate Seats
+                  </a>
+                  (December 13, 2017)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2017/12/07/minnesota-2018-how-often-do-states-host-elections-for-both-us-senate-seats/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Minnesota 2018: How Often Do States Host Elections for Both US Senate Seats?
+                  </a>
+                  (December 7, 2017)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2017/11/16/franken-and-klobuchar-minnesotas-5th-longest-serving-us-senate-delegation/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Franken and Klobuchar: Minnesota’s 5th Longest-Serving US Senate Delegation
+                  </a>
+                  (November 16, 2017)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2017/05/04/have-2-sitting-us-senators-from-the-same-state-simultaneously-run-for-president/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Have 2 Sitting US Senators from the Same State Simultaneously Run for President?
+                  </a>
+                  (May 4, 2017)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2017/01/08/2018-poised-to-shatter-record-for-female-us-senators-seeking-reelection/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    2018 Poised to Shatter Record for Female US Senators Seeking Reelection
+                  </a>
+                  (January 8, 2017)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2016/02/04/president-clinton-governor-klobuchar-in-2018/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    President Clinton = Governor Klobuchar in 2018?
+                  </a>
+                  (February 4, 2016)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2012/10/31/romney-bills-and-klobuchar-oba/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Romney-Bills and Klobuchar-Obama Voter Gaps Could Make History in Minnesota
+                  </a>
+                  (October 31, 2012)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2011/08/16/pawlenty-defeats-klobuchar-don/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Pawlenty Defeats Klobuchar? Don’t Hold Your Breath
+                  </a>
+                  (August 16, 2011)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2011/08/03/could-amy-klobuchar-win-60-per/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Could Amy Klobuchar Win 60 percent of the Vote in 2012?
+                  </a>
+                  (August 3, 2011)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2011/07/22/minnesota-2012-us-senate-race/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Minnesota 2012 US Senate Race Fundraising Down 65 Percent from 2008
+                  </a>
+                  (July 22, 2011)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2011/03/14/klobuchar-franken-moving-up-th/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Klobuchar-Franken Moving Up the List of Oldest U.S. Senate Delegations in Minnesota History
+                  </a>
+                  (March 14, 2011)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2011/02/03/no-gop-challenger-yet-for-klob/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    No GOP Challenger Yet For Amy Klobuchar? No Problem
+                  </a>
+                  (February 3, 2011)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2010/12/02/history-gives-klobuchar-a-2-in/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    History Gives Klobuchar a 2 in 3 Chance to Win Reelection in 2012
+                  </a>
+                  (December 2, 2010)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2010/02/21/klobuchar-and-franken-to-get-boost-in-seniority-after-2010-election/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Klobuchar and Franken to Get Boost in Senate Seniority After 2010 Election
+                  </a>
+                  (February 21, 2010)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2010/01/13/klobuchar-ellison-and-oberstar/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Klobuchar, Ellison, and Oberstar Issue Press Releases on Haitian Disaster
+                  </a>
+                  (January 13, 2010)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2009/10/04/are-klobuchar-and-franken-exce/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Are Klobuchar and Franken Exceeding Expectations? MN Senators Receive All-Time High Job Approval Marks
+                  </a>
+                  (October 4, 2009)
+                </li>
+              
+                <li>
+                  <a
+                    href="https://editions.lib.umn.edu/smartpolitics/2009/03/23/79-days-minnesota-sets-state-r/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    79 Days: Minnesota Sets State Record for Longest Period With Only One U.S. Senator
+                  </a>
+                  (March 23, 2009)
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+      
+    </div>
+  </div>
+  </div>
+  </div>
+
+    </div>
+  </div>
+
+    </div>
+
+    <footer class="footer text-dark pt-5 pb-3">
+      <div class="container-fluid text-center">
+        <h3 class="mb-1">Minnesota Historical Election Archive</h3>
+        <p>
+          <a class="text-dark" href="/">Home</a> |
+          <a class="text-dark" href="/#search">Search</a> |
+          <a class="text-dark" href="/offices/">Offices</a> |
+          <a class="text-dark" href="/cycles/">Cycles</a> |
+          <a class="text-dark" href="/about/">About</a> |
+          <a class="text-dark" href="/updates/">Updates</a>
+        </p>
+
+        <div class="mt-5 row d-flex align-items-center flex-row">
+          <div class="col-md-3">
+            <a
+              href="https://editions.lib.umn.edu/smartpolitics/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="img-fluid mx-auto mb-4 p-3 d-block float-md-right"
+                style="max-height:60px"
+                src="/static/images/smart-politics-logo.233b0cfcfa8e.png"
+                alt="Brought to you by the Smart Politics blog"
+              >
+            </a>
+          </div>
+          <div class="col-md-3">
+            <a
+              href="https://www.lib.umn.edu/publishing"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="img-fluid mx-auto mb-4 d-block"
+                style="max-height:80px"
+                src="/static/images/uofm-libraries-publishing-logo.e3d319c989b0.png"
+                alt="Published by the University of Minnesota Libraries"
+              >
+            </a>
+          </div>
+          <div class="col-md-3">
+            <a
+              href="https://www.hhh.umn.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="img-fluid mx-auto d-block float-md-center"
+                style="max-height:150px"
+                src="/static/images/uofm-humphrey-school-logo.90373820779e.png"
+                alt="University of Minnesota Humphrey School of Public Affairs"
+              >
+            </a>
+          </div>
+          <div class="col-md-3">
+            <a
+              href="https://www.legacy.mn.gov/about-funds"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="img-fluid mx-auto d-block float-md-left"
+                style="max-height:150px"
+                src="/static/images/mn-legacy-logo.43d0bd8626f4.jpg"
+                alt="Funded in part by the Minnesota Legacy Amendment"
+              >
+            </a>
+          </div>
+        </div>
+
+        <p class="mt-4">
+          For more updates, follow us on Twitter:
+        </p>
+        <p>
+          <a
+            href="https://twitter.com/SmartPolitics?ref_src=twsrc%5Etfw"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="twitter-follow-button"
+            data-show-count="false"
+            data-size="large"
+          >
+            Follow @SmartPolitics
+          </a>
+          <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+        </p>
+        <p class="mt-3">
+          Website by <br/>
+          <a
+            href="https://datamade.us"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              class="mb-4 mt-2" style="height:20px"
+              src="/static/images/datamade-logo.9a0cd9f99f76.png"
+              alt="DataMade"
+            />
+          </a>
+        </p>
+      </div>
+    </footer>
+    
+    <script src="/static/js/jquery.min.220afd743d9e.js"></script>
+    <script src="/static/js/bootstrap.bundle.min.a454220fc070.js"></script>
+    <script src="/static/js/fontawesome.min.c194744865b7.js"></script>
+    <script src="/static/js/solid.min.83050de48f5d.js"></script>
+
+    <!-- Default Statcounter code for MN Historical Election
+    Archive https://mn.electionarchives.lib.umn.edu/ -->
+    <script type="text/javascript">
+      var sc_project=12347819;
+      var sc_invisible=1;
+      var sc_security="b3e401a6";
+    </script>
+    <script
+      type="text/javascript"
+      src="https://www.statcounter.com/counter/counter.js"
+      async
+    ></script>
+    <noscript>
+      <div class="statcounter"><a title="Web Analytics"
+      href="https://statcounter.com/" target="_blank"><img
+      class="statcounter"
+      src="https://c.statcounter.com/12347819/0/b3e401a6/1/"
+      alt="Web Analytics"></a></div>
+    </noscript>
+    <!-- End of Statcounter Code -->
+
+    <script type="text/javascript">
+      // Enable all tooltips
+      $(document).ready(function() {
+        $('[data-toggle="tooltip"]').tooltip();
+      });
+    </script>
+
+    
+  </body>
+</html>

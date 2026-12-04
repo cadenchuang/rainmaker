@@ -1,0 +1,27 @@
+{
+  "final_url": "https://validate.perfdrive.com/?ssa=50f7a371-7569-4652-b0f4-980cee3fd1e6&ssb=67361289094&ssc=https%3A%2F%2Fwww.sos.mn.gov%2Fabout-the-office%2Fnews-room%2Fstate-canvassing-board-certifies-results-of-the-2024-general-election%2F&ssi=dd1c84d4-cxge-45bc-867d-82b6a4e8e1eb&ssk=botmanager_support@radware.com&ssm=28813200703924859108049762064320&ssn=177b42ea6434f4a038bc2296eb9a8e2b1df5a16ac6a0-13bf-4127-aeb2dd&sso=e6157390-cad86fcaf292672bfbf865bf8ea156a059ea73b1db32ba41&ssp=96827848751793718009179372832347023&ssq=10162894260201974907342602351672200360242&ssr=NjYuMjU0LjIyOC4yMTA=&sst=Python-urllib/3.14&ssu=&ssv=&ssw=&ssx=eyJyZCI6Im1uLmdvdiIsIl9fdXptZiI6IjdmOTAwMGExNmFjNmEwLTEzYmYtNDEyNy1hMzkwLWNhZDg2ZmNhZjI5MjEtMTc5Mzc0MjYwMjk4MzAtMDA1ZjhlOTQxOWM2YzEzNDM3ODEwIiwidXpteCI6IjdmYzAwMGQxMDg5ODVlLWI3YjMtNDgwOS1iOGZiLTRjNWE3ZmNlYjNlNDEtMTc5Mzc0MjYwMjk4MzAtMDBjYTQ0ZDI0ZTllZTIyOTgxNDEwIn0=",
+  "headers": {
+    "Alt-Svc": "h3=\":443\"; ma=2592000",
+    "Connection": "close",
+    "Content-Length": "15134",
+    "Content-Type": "text/html; charset=UTF-8",
+    "cache-control": "no-store, no-cache, must-revalidate",
+    "date": "Tue, 03 Nov 2026 21:50:03 GMT",
+    "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+    "pragma": "no-cache",
+    "server": "Apache",
+    "set-cookie": "PHPSESSID=kat3tapp83navk32r9todubamc; path=/; secure",
+    "vary": "Accept-Encoding",
+    "via": "1.1 google"
+  },
+  "key": "mn-2024-news",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "1c9304fee8e52a3836de9ed8071b01321f959a6a370e2a3ac6d6ff58dd82b030.raw",
+  "retrieved_at": "2026-11-03T21:50:03.200195+00:00",
+  "schema_version": 1,
+  "sha256": "1c9304fee8e52a3836de9ed8071b01321f959a6a370e2a3ac6d6ff58dd82b030",
+  "source_version": null,
+  "status": 200,
+  "url": "https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2024-general-election/"
+}

@@ -1,0 +1,513 @@
+{
+  "adapter_sha256": "a088d9f0167bf113b50029e51a61e9bac6518474f30924943769676b6d084a11",
+  "adapter_version": "reviewed-official-canvass-v1",
+  "blockers": [
+    {
+      "blocker": "Signed canvass acquired; governor/lieutenant-governor ticket-to-person mapping and exact office-specific roster/eligibility review and parser not completed. Not promoted.",
+      "event": "MN-2018-GOVERNOR"
+    },
+    {
+      "blocker": "Post-PER official PDF acquired; original URL redirects to canonical sos.mn.gov and certification page returned CAPTCHA. Signed final certification/precise attachment linkage, write-in roster reconciliation and identity/rules review remain incomplete. No promotion from totals alone.",
+      "event": "MN-2020-SENATE"
+    },
+    {
+      "blocker": "Official document 224677 (Details/140194) identifies certification dated 2022-11-29; download exposes metadata only and asks users to request a copy. Actual signed report and ticket mapping required.",
+      "event": "MN-2022-GOVERNOR"
+    },
+    {
+      "blocker": "Official document 20244152 (Details/152508) identifies certification dated 2024-11-21; actual report not downloadable from details page. Obtain signed report and any amended final report; certification news alone does not bind candidate totals.",
+      "event": "MN-2024-SENATE"
+    },
+    {
+      "blocker": "Certified historical label only. Aggregate write-ins and unresolved losing-candidate eligibility prevent current party_axis fitter and winner scorer use. Preserve aggregate votes; do not relabel them as one eligible person.",
+      "event": "MN-2018-SENATE"
+    },
+    {
+      "blocker": "All actual receipts are 2026. Zero training examples or pre-election replay eligibility at 2018\u20132024 cutoffs. No historical poll archive or release-vintage fundamentals acquired; current-vintage BLS excluded.",
+      "event": "ALL-PAST-REPLAYS"
+    },
+    {
+      "blocker": "Official Wisconsin results page returned HTTP 403. A human-provided official signed canvass with original URL/receipt evidence or restored public access is required.",
+      "event": "WI"
+    },
+    {
+      "blocker": "Legislature section/text URLs returned HTTP 403. Official contemporaneous San Diego County 2024 candidate guide supplies the exact Senate general-election rule instead; no bypass attempted.",
+      "event": "CA-STATUTORY-TEXT"
+    },
+    {
+      "blocker": "MIT/Harvard Senate API access and validated pre-election polling archives remain unavailable as recorded in historical acquisition receipts.",
+      "event": "NATIONAL"
+    }
+  ],
+  "certified_election_county_pairs": 145,
+  "certified_label_eligible_elections": 2,
+  "current_fitter_axis_compatible_elections": 1,
+  "current_scorer_roster_eligible_elections": 1,
+  "elections": [
+    {
+      "available_at": "2026-11-03T21:52:19.565663+00:00",
+      "candidate_ids": [
+        "rainmaker:person:3c4dcd22-eac0-4bf8-be02-ff466c1c5be0",
+        "rainmaker:person:155dbd50-21f5-43e0-8240-0eda891440a6"
+      ],
+      "certified_label_eligible": true,
+      "county_count": 58,
+      "current_fitter_axis_compatible": true,
+      "current_scorer_roster_eligible": true,
+      "definition": "fc63f836d55a659047941f47bb0d0ebd84afdd0d0ec12d6ff23434226c4ad5f8",
+      "historical_preelection_replay_eligible": false,
+      "history": "71c616b0a8a8372fa7a1241b872a4c0d1a738c0d142f4babf809e36e2e7c3f16",
+      "key": "CA-2024-SENATE",
+      "materialization": "ce03cece97b39a8df9601555a075a545b8529ea218de6dfeb686fc5ad4de3acc",
+      "origin": "REAL",
+      "race_id": "US:CA:2024-11-05:US_SENATE:CLASS1:REGULAR",
+      "selection": {
+        "catalog": [
+          {
+            "evidence_id": "official:county-census:OTHER:33707269e9e6897487e0b2f6252b2304ee7325adc34e7fdb75f67e0851a49d65",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "9f6e5f6eb6ac2f5e9a36d5fd01dec77991bddc75118f748a069441a4782970d6",
+              "type": "ArtifactRef",
+              "uri": "sha256:9f6e5f6eb6ac2f5e9a36d5fd01dec77991bddc75118f748a069441a4782970d6"
+            },
+            "receipt_order": 24,
+            "received_at": "2026-11-03T12:22:43.932234+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:county-census",
+            "source_kind": "OTHER",
+            "source_object_id": "county-census:OTHER",
+            "source_url": "https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:ca-2024-canvass:OFFICIAL_RESULTS:47363ccbe20048e0f5d30f3652e1b2f41eff4741ba7e8dca8256c35c6de10c76",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "VERIFIED_OFFICIAL",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "ca837adf4817c37b64c4f5972b5fa605b7eeb19b52f7fca425a7cc915c7a0c71",
+              "type": "ArtifactRef",
+              "uri": "sha256:ca837adf4817c37b64c4f5972b5fa605b7eeb19b52f7fca425a7cc915c7a0c71"
+            },
+            "receipt_order": 173,
+            "received_at": "2026-11-03T21:50:23.129464+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:ca-2024-canvass",
+            "source_kind": "OFFICIAL_RESULTS",
+            "source_object_id": "ca-2024-canvass:OFFICIAL_RESULTS",
+            "source_url": "https://elections.cdn.sos.ca.gov/sov/2024-general/sov/complete-sov.pdf",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:ca-2024-roster:OFFICIAL_ROSTER:ac8e52ffc03cdb8516978dd237283d1b7b5caddf08a8e5701438b3266092696e",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "VERIFIED_OFFICIAL",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "07a2dd2362b2d7e43ef3bbb9e6e559c2c4d5a498e42885030c45ec4b3abd7a7c",
+              "type": "ArtifactRef",
+              "uri": "sha256:07a2dd2362b2d7e43ef3bbb9e6e559c2c4d5a498e42885030c45ec4b3abd7a7c"
+            },
+            "receipt_order": 182,
+            "received_at": "2026-11-03T21:50:54.022404+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:ca-2024-roster",
+            "source_kind": "OFFICIAL_ROSTER",
+            "source_object_id": "ca-2024-roster:OFFICIAL_ROSTER",
+            "source_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2024-general/cert-list-candidates.pdf",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:ca-2024-authority:OTHER:29766ed094fffa4ba33073f4d0c2b0a05129eef86bbacc3ea594e235ecd6ab4f",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "bf47964d0ca951ed28db434956ba2a6dcc17ec0cafa0c154ea02dafa08c31fc2",
+              "type": "ArtifactRef",
+              "uri": "sha256:bf47964d0ca951ed28db434956ba2a6dcc17ec0cafa0c154ea02dafa08c31fc2"
+            },
+            "receipt_order": 194,
+            "received_at": "2026-11-03T21:50:54.550818+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:ca-2024-authority",
+            "source_kind": "OTHER",
+            "source_object_id": "ca-2024-authority:OTHER",
+            "source_url": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2024-news-releases-and-advisories/secretary-state-shirley-n-weber-phd-has-certified-results-california-november-5-2024-general-election",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:ca-2024-guide:OTHER:c6a9b5db68cc248c8408b440d7c263bdedb73ddb8c4c9f063333e0e2a9dbb247",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "393fdf7ec1f372f378a65131cff503c83bf1bf075919e2cc9c7fe99a30bb4826",
+              "type": "ArtifactRef",
+              "uri": "sha256:393fdf7ec1f372f378a65131cff503c83bf1bf075919e2cc9c7fe99a30bb4826"
+            },
+            "receipt_order": 214,
+            "received_at": "2026-11-03T21:50:54.989843+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:ca-2024-guide",
+            "source_kind": "OTHER",
+            "source_object_id": "ca-2024-guide:OTHER",
+            "source_url": "https://vigarchive.sos.ca.gov/2024/general/voter-info/info-about-candidate-statements.htm",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:ca-2024-election-guide:OTHER:998c17393bebf2442deab68493b91960264d4fc26780faba5145a72cfee1a780",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "a2b6161ef0cfcb6309bb28b4db94739a2f78f103bb1517f1c987351c4fc36a85",
+              "type": "ArtifactRef",
+              "uri": "sha256:a2b6161ef0cfcb6309bb28b4db94739a2f78f103bb1517f1c987351c4fc36a85"
+            },
+            "receipt_order": 234,
+            "received_at": "2026-11-03T21:51:28.891051+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:ca-2024-election-guide",
+            "source_kind": "OTHER",
+            "source_object_id": "ca-2024-election-guide:OTHER",
+            "source_url": "https://vigarchive.sos.ca.gov/2024/general/voter-info/elections-in-california.htm",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:ca-2024-rules-guide:OFFICIAL_RULES:4ef04051c7d0f0c4e58d0954ea77c45609954c605d20fd3695c9e62a7bb4b6c7",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "VERIFIED_OFFICIAL",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "4a7e9c5f7a2a26397bc15ca286559cee8807af86ad69cd1b027bef5826aad27b",
+              "type": "ArtifactRef",
+              "uri": "sha256:4a7e9c5f7a2a26397bc15ca286559cee8807af86ad69cd1b027bef5826aad27b"
+            },
+            "receipt_order": 241,
+            "received_at": "2026-11-03T21:51:43.937749+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:ca-2024-rules-guide",
+            "source_kind": "OFFICIAL_RULES",
+            "source_object_id": "ca-2024-rules-guide:OFFICIAL_RULES",
+            "source_url": "https://www.sdvote.com/content/dam/rov/shared/candidate-filing/CandidateFilingGuideUpdateJan24.pdf",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:senate-class1:OTHER:314c7e8b73a0798524515e55277226e01a88a37911263152021b9938bf92bc40",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "68453e923b8717ee1b21878390b0bfa1d64f982eca4928c21b74a367cf97cdd1",
+              "type": "ArtifactRef",
+              "uri": "sha256:68453e923b8717ee1b21878390b0bfa1d64f982eca4928c21b74a367cf97cdd1"
+            },
+            "receipt_order": 254,
+            "received_at": "2026-11-03T21:52:19.565663+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:senate-class1",
+            "source_kind": "OTHER",
+            "source_object_id": "senate-class1:OTHER",
+            "source_url": "https://www.senate.gov/senators/Class_I.htm",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          }
+        ],
+        "cutoff": "2026-11-03T21:52:19.565663+00:00",
+        "schema_version": 2,
+        "selected_ids": [
+          "official:county-census:OTHER:33707269e9e6897487e0b2f6252b2304ee7325adc34e7fdb75f67e0851a49d65",
+          "official:ca-2024-canvass:OFFICIAL_RESULTS:47363ccbe20048e0f5d30f3652e1b2f41eff4741ba7e8dca8256c35c6de10c76",
+          "official:ca-2024-roster:OFFICIAL_ROSTER:ac8e52ffc03cdb8516978dd237283d1b7b5caddf08a8e5701438b3266092696e",
+          "official:ca-2024-authority:OTHER:29766ed094fffa4ba33073f4d0c2b0a05129eef86bbacc3ea594e235ecd6ab4f",
+          "official:ca-2024-guide:OTHER:c6a9b5db68cc248c8408b440d7c263bdedb73ddb8c4c9f063333e0e2a9dbb247",
+          "official:ca-2024-election-guide:OTHER:998c17393bebf2442deab68493b91960264d4fc26780faba5145a72cfee1a780",
+          "official:ca-2024-rules-guide:OFFICIAL_RULES:4ef04051c7d0f0c4e58d0954ea77c45609954c605d20fd3695c9e62a7bb4b6c7",
+          "official:senate-class1:OTHER:314c7e8b73a0798524515e55277226e01a88a37911263152021b9938bf92bc40"
+        ],
+        "type": "EvidenceSelection"
+      },
+      "votes": [
+        9036252,
+        6312594
+      ]
+    },
+    {
+      "available_at": "2026-11-03T21:52:19.565663+00:00",
+      "candidate_ids": [
+        "rainmaker:person:a51690a1-4b84-447d-8467-f835d5184c03",
+        "rainmaker:person:5053ee00-68d9-4b94-8dc1-6d0f3f2fef51",
+        "rainmaker:person:1c84ba46-85ec-4f86-a3b9-d822414a3523",
+        "rainmaker:person:b4630d09-c91e-4e0c-92a1-589addff661e",
+        "rainmaker:bucket:mn-2018-senate-writeins"
+      ],
+      "certified_label_eligible": true,
+      "county_count": 87,
+      "current_fitter_axis_compatible": false,
+      "current_scorer_roster_eligible": false,
+      "definition": "568ea2801df63468bc9809d6a488aa1520d4336e8a6959b4e799524d1776a7de",
+      "historical_preelection_replay_eligible": false,
+      "history": "a2c564874ddb3e382b6d3dee54f99e149b8d58cabc06a4b889b3c637d55408db",
+      "key": "MN-2018-SENATE",
+      "materialization": "9697ac07e1cc4a6e85c59af57fe25a0f76b861afd0aba004eb27f6a36f7a9d39",
+      "origin": "REAL",
+      "race_id": "US:MN:2018-11-06:US_SENATE:CLASS1:REGULAR",
+      "selection": {
+        "catalog": [
+          {
+            "evidence_id": "official:mn-county-crosswalk:OTHER:8c136ccf6203d66fd41d086856c9f20dfa5d57ad32f26cf80cd112b0b454f707",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "1830c4b1993606049c397c7f318cf36db33219d660b1528ba4df074ab8e5a570",
+              "type": "ArtifactRef",
+              "uri": "sha256:1830c4b1993606049c397c7f318cf36db33219d660b1528ba4df074ab8e5a570"
+            },
+            "receipt_order": 14,
+            "received_at": "2026-11-03T12:22:23.445550+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:mn-county-crosswalk",
+            "source_kind": "OTHER",
+            "source_object_id": "mn-county-crosswalk:OTHER",
+            "source_url": "https://electionresultsfiles.sos.mn.gov/20261103/Cntytbl.txt",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:county-census:OTHER:33707269e9e6897487e0b2f6252b2304ee7325adc34e7fdb75f67e0851a49d65",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "9f6e5f6eb6ac2f5e9a36d5fd01dec77991bddc75118f748a069441a4782970d6",
+              "type": "ArtifactRef",
+              "uri": "sha256:9f6e5f6eb6ac2f5e9a36d5fd01dec77991bddc75118f748a069441a4782970d6"
+            },
+            "receipt_order": 24,
+            "received_at": "2026-11-03T12:22:43.932234+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:county-census",
+            "source_kind": "OTHER",
+            "source_object_id": "county-census:OTHER",
+            "source_url": "https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:mn-2018-state:OTHER:a1a4401ef29c98e67010c62d1f967a3d2ffda6905ef7335e302442d2b0f53617",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "d7eb96607c7648bf6b618fc91e3c4c5319f222ce019323e0de4bfd81093644f5",
+              "type": "ArtifactRef",
+              "uri": "sha256:d7eb96607c7648bf6b618fc91e3c4c5319f222ce019323e0de4bfd81093644f5"
+            },
+            "receipt_order": 34,
+            "received_at": "2026-11-03T21:14:18.064983+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:mn-2018-state",
+            "source_kind": "OTHER",
+            "source_object_id": "mn-2018-state:OTHER",
+            "source_url": "https://electionresultsfiles.sos.mn.gov/20181106/ussenate.txt",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:mn-2018-county:OTHER:2abad00b47b3bbccff73361a002e228f366bc369b408bb1dac35decc9949334d",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "3b2887bc2f9ffaf060240a7808a41488985368d484aab18199d25fd09abff095",
+              "type": "ArtifactRef",
+              "uri": "sha256:3b2887bc2f9ffaf060240a7808a41488985368d484aab18199d25fd09abff095"
+            },
+            "receipt_order": 44,
+            "received_at": "2026-11-03T21:14:18.333156+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:mn-2018-county",
+            "source_kind": "OTHER",
+            "source_object_id": "mn-2018-county:OTHER",
+            "source_url": "https://electionresultsfiles.sos.mn.gov/20181106/ussenatecty.txt",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:mn-2018-canvass:OFFICIAL_RULES:8324705153d3950efc4ca852b81faaa8b199aed646f123b8e59c84cc8982b41c",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "VERIFIED_OFFICIAL",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "219714e3399d932bcfe30a23cce5126c175b068f5c3800ca46af782b6f092bde",
+              "type": "ArtifactRef",
+              "uri": "sha256:219714e3399d932bcfe30a23cce5126c175b068f5c3800ca46af782b6f092bde"
+            },
+            "receipt_order": 51,
+            "received_at": "2026-11-03T21:49:14.013598+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:mn-2018-canvass",
+            "source_kind": "OFFICIAL_RULES",
+            "source_object_id": "mn-2018-canvass:OFFICIAL_RULES",
+            "source_url": "https://www.sos.mn.gov/media/3606/2018-state-general-canvass-report-with-filed-certificate.pdf",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:mn-2018-canvass:OFFICIAL_ROSTER:8324705153d3950efc4ca852b81faaa8b199aed646f123b8e59c84cc8982b41c",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "VERIFIED_OFFICIAL",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "219714e3399d932bcfe30a23cce5126c175b068f5c3800ca46af782b6f092bde",
+              "type": "ArtifactRef",
+              "uri": "sha256:219714e3399d932bcfe30a23cce5126c175b068f5c3800ca46af782b6f092bde"
+            },
+            "receipt_order": 52,
+            "received_at": "2026-11-03T21:49:14.013598+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:mn-2018-canvass",
+            "source_kind": "OFFICIAL_ROSTER",
+            "source_object_id": "mn-2018-canvass:OFFICIAL_ROSTER",
+            "source_url": "https://www.sos.mn.gov/media/3606/2018-state-general-canvass-report-with-filed-certificate.pdf",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:mn-2018-canvass:OFFICIAL_RESULTS:8324705153d3950efc4ca852b81faaa8b199aed646f123b8e59c84cc8982b41c",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "VERIFIED_OFFICIAL",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "219714e3399d932bcfe30a23cce5126c175b068f5c3800ca46af782b6f092bde",
+              "type": "ArtifactRef",
+              "uri": "sha256:219714e3399d932bcfe30a23cce5126c175b068f5c3800ca46af782b6f092bde"
+            },
+            "receipt_order": 53,
+            "received_at": "2026-11-03T21:49:14.013598+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:mn-2018-canvass",
+            "source_kind": "OFFICIAL_RESULTS",
+            "source_object_id": "mn-2018-canvass:OFFICIAL_RESULTS",
+            "source_url": "https://www.sos.mn.gov/media/3606/2018-state-general-canvass-report-with-filed-certificate.pdf",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:mn-2018-rules:OTHER:4dd16005554fd01be4c86f0db5d027c776fa802e0ad3d0be5b0f11a0f2b0d646",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "da742f99e709c6bc1a4c2bb97eeeedbe7463ce2b22a5d1d8db8577e629823fb9",
+              "type": "ArtifactRef",
+              "uri": "sha256:da742f99e709c6bc1a4c2bb97eeeedbe7463ce2b22a5d1d8db8577e629823fb9"
+            },
+            "receipt_order": 114,
+            "received_at": "2026-11-03T21:49:17.311289+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:mn-2018-rules",
+            "source_kind": "OTHER",
+            "source_object_id": "mn-2018-rules:OTHER",
+            "source_url": "https://www.revisor.mn.gov/statutes/2018/cite/204C.33",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          },
+          {
+            "evidence_id": "official:senate-class1:OTHER:314c7e8b73a0798524515e55277226e01a88a37911263152021b9938bf92bc40",
+            "origin": "REAL",
+            "published_at": null,
+            "quality": "UNVERIFIED",
+            "raw_payload": {
+              "schema_version": 2,
+              "sha256": "68453e923b8717ee1b21878390b0bfa1d64f982eca4928c21b74a367cf97cdd1",
+              "type": "ArtifactRef",
+              "uri": "sha256:68453e923b8717ee1b21878390b0bfa1d64f982eca4928c21b74a367cf97cdd1"
+            },
+            "receipt_order": 254,
+            "received_at": "2026-11-03T21:52:19.565663+00:00",
+            "revision": 0,
+            "schema_version": 2,
+            "source_id": "official:senate-class1",
+            "source_kind": "OTHER",
+            "source_object_id": "senate-class1:OTHER",
+            "source_url": "https://www.senate.gov/senators/Class_I.htm",
+            "supersedes_id": null,
+            "type": "EvidenceEnvelope"
+          }
+        ],
+        "cutoff": "2026-11-03T21:52:19.565663+00:00",
+        "schema_version": 2,
+        "selected_ids": [
+          "official:mn-county-crosswalk:OTHER:8c136ccf6203d66fd41d086856c9f20dfa5d57ad32f26cf80cd112b0b454f707",
+          "official:county-census:OTHER:33707269e9e6897487e0b2f6252b2304ee7325adc34e7fdb75f67e0851a49d65",
+          "official:mn-2018-state:OTHER:a1a4401ef29c98e67010c62d1f967a3d2ffda6905ef7335e302442d2b0f53617",
+          "official:mn-2018-county:OTHER:2abad00b47b3bbccff73361a002e228f366bc369b408bb1dac35decc9949334d",
+          "official:mn-2018-canvass:OFFICIAL_RULES:8324705153d3950efc4ca852b81faaa8b199aed646f123b8e59c84cc8982b41c",
+          "official:mn-2018-canvass:OFFICIAL_ROSTER:8324705153d3950efc4ca852b81faaa8b199aed646f123b8e59c84cc8982b41c",
+          "official:mn-2018-canvass:OFFICIAL_RESULTS:8324705153d3950efc4ca852b81faaa8b199aed646f123b8e59c84cc8982b41c",
+          "official:mn-2018-rules:OTHER:4dd16005554fd01be4c86f0db5d027c776fa802e0ad3d0be5b0f11a0f2b0d646",
+          "official:senate-class1:OTHER:314c7e8b73a0798524515e55277226e01a88a37911263152021b9938bf92bc40"
+        ],
+        "type": "EvidenceSelection"
+      },
+      "votes": [
+        940437,
+        1566174,
+        66236,
+        23101,
+        931
+      ]
+    }
+  ],
+  "historical_fit_examples": 0,
+  "historical_preelection_replay_eligible_elections": 0,
+  "parser_version": "6.21.4",
+  "review_sha256": "4a196df3b294235f19d612e72dce2743a2a7a7ef8031fc1fda3d93242c27decc",
+  "schema_version": 1,
+  "unique_counties": 145
+}

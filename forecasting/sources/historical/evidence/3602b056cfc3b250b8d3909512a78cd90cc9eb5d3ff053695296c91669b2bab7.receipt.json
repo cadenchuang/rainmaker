@@ -1,0 +1,28 @@
+{
+  "final_url": "https://electionresultsfiles.sos.mn.gov/20221108/allracesbycounty.txt",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Connection": "close",
+    "Content-Length": "725160",
+    "Content-Type": "text/plain",
+    "Date": "Tue, 03 Nov 2026 21:15:12 GMT",
+    "ETag": "\"ff9dd5677811d91:0\"",
+    "Expect-CT": "max-age=60; enforce",
+    "Last-Modified": "Fri, 16 Dec 2022 18:01:21 GMT",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload;",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-XSS-Protection": "1; mode=block"
+  },
+  "key": "2022-11-08:GOVERNOR:county",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "9055d39c08b9b5a0bb405b8faa375f04ee14f2330bcaf01de7a0216462b7b1d4.raw",
+  "retrieved_at": "2026-11-03T21:15:13.427704+00:00",
+  "schema_version": 1,
+  "sha256": "9055d39c08b9b5a0bb405b8faa375f04ee14f2330bcaf01de7a0216462b7b1d4",
+  "source_version": "Fri, 16 Dec 2022 18:01:21 GMT",
+  "status": 200,
+  "url": "https://electionresultsfiles.sos.mn.gov/20221108/allracesbycounty.txt"
+}

@@ -1,0 +1,3 @@
+# Preserve exact prospectively collected bytes and receipt timestamps.
+* -text
+*.raw -diff

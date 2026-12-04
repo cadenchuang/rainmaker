@@ -67,7 +67,7 @@ def test_complete_synthetic_label_and_actual_membership(case):
     row = evaluate_record(case.pre_record, label, case.artifacts, training=training)
     assert row['origin'] == 'SYNTHETIC'
     assert row['outcome_sha256'] == label.materialization.sha256
-    assert len(case.examples) == 5 and len(row['training_ids']) == 6  # local profiles/features include 2002
+    assert len(case.examples) == 5 and len(row['training_ids']) == 6  # local profiles/features include 2015
     binding = json.loads(case.artifacts.get(label.materialization))
     assert binding['votes'] == [900,650,160]
     assert binding['partition']['require_complete_counts']

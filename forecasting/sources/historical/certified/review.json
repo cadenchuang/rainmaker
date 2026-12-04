@@ -1,0 +1,372 @@
+{
+  "blockers": [
+    {
+      "blocker": "Signed canvass acquired; governor/lieutenant-governor ticket-to-person mapping and exact office-specific roster/eligibility review and parser not completed. Not promoted.",
+      "event": "MN-2018-GOVERNOR"
+    },
+    {
+      "blocker": "Post-PER official PDF acquired; original URL redirects to canonical sos.mn.gov and certification page returned CAPTCHA. Signed final certification/precise attachment linkage, write-in roster reconciliation and identity/rules review remain incomplete. No promotion from totals alone.",
+      "event": "MN-2020-SENATE"
+    },
+    {
+      "blocker": "Official document 224677 (Details/140194) identifies certification dated 2022-11-29; download exposes metadata only and asks users to request a copy. Actual signed report and ticket mapping required.",
+      "event": "MN-2022-GOVERNOR"
+    },
+    {
+      "blocker": "Official document 20244152 (Details/152508) identifies certification dated 2024-11-21; actual report not downloadable from details page. Obtain signed report and any amended final report; certification news alone does not bind candidate totals.",
+      "event": "MN-2024-SENATE"
+    },
+    {
+      "blocker": "Certified historical label only. Aggregate write-ins and unresolved losing-candidate eligibility prevent current party_axis fitter and winner scorer use. Preserve aggregate votes; do not relabel them as one eligible person.",
+      "event": "MN-2018-SENATE"
+    },
+    {
+      "blocker": "All actual receipts are 2026. Zero training examples or pre-election replay eligibility at 2018\u20132024 cutoffs. No historical poll archive or release-vintage fundamentals acquired; current-vintage BLS excluded.",
+      "event": "ALL-PAST-REPLAYS"
+    },
+    {
+      "blocker": "Official Wisconsin results page returned HTTP 403. A human-provided official signed canvass with original URL/receipt evidence or restored public access is required.",
+      "event": "WI"
+    },
+    {
+      "blocker": "Legislature section/text URLs returned HTTP 403. Official contemporaneous San Diego County 2024 candidate guide supplies the exact Senate general-election rule instead; no bypass attempted.",
+      "event": "CA-STATUTORY-TEXT"
+    },
+    {
+      "blocker": "MIT/Harvard Senate API access and validated pre-election polling archives remain unavailable as recorded in historical acquisition receipts.",
+      "event": "NATIONAL"
+    }
+  ],
+  "census_sha256": "9f6e5f6eb6ac2f5e9a36d5fd01dec77991bddc75118f748a069441a4782970d6",
+  "elections": {
+    "CA-2024-SENATE": {
+      "candidates": [
+        {
+          "candidate_id": "rainmaker:person:3c4dcd22-eac0-4bf8-be02-ff466c1c5be0",
+          "kind": "NAMED",
+          "name": "Adam B. Schiff",
+          "party": "DEM",
+          "winner_eligibility": "ELIGIBLE"
+        },
+        {
+          "candidate_id": "rainmaker:person:155dbd50-21f5-43e0-8240-0eda891440a6",
+          "kind": "NAMED",
+          "name": "Steve Garvey",
+          "party": "REP",
+          "winner_eligibility": "ELIGIBLE"
+        }
+      ],
+      "certification_date": "2024-12-13",
+      "date": "2024-11-05",
+      "publication_date": null,
+      "results": "ca-2024-canvass",
+      "review_basis": "Statement of Vote signed certificate, PDF page 17, dated December 13, 2024; official certification announcement independently corroborates release. Full-term Senate tables only (PDF 21\u201323). Certified candidate list PDF 1\u20132 states both persons entitled to receive votes. San Diego County 2024 guide PDF 17 describes U.S. Senate plurality general election and six-year term beginning 2025-01-03. Separate partial-term contest excluded.",
+      "roster": "ca-2024-roster",
+      "roster_document_date": "2024-08-29",
+      "rules": "ca-2024-rules-guide",
+      "state": "CA",
+      "supporting_sources": [
+        "ca-2024-authority",
+        "ca-2024-guide",
+        "ca-2024-election-guide",
+        "senate-class1",
+        "county-census"
+      ],
+      "term_end": "2031-01-03",
+      "timezone": "America/Los_Angeles"
+    },
+    "MN-2018-SENATE": {
+      "candidates": [
+        {
+          "candidate_id": "rainmaker:person:a51690a1-4b84-447d-8467-f835d5184c03",
+          "kind": "NAMED",
+          "name": "Jim Newberger",
+          "party": "R",
+          "winner_eligibility": "UNRESOLVED"
+        },
+        {
+          "candidate_id": "rainmaker:person:5053ee00-68d9-4b94-8dc1-6d0f3f2fef51",
+          "kind": "NAMED",
+          "name": "Amy Klobuchar",
+          "party": "DFL",
+          "winner_eligibility": "ELIGIBLE"
+        },
+        {
+          "candidate_id": "rainmaker:person:1c84ba46-85ec-4f86-a3b9-d822414a3523",
+          "kind": "NAMED",
+          "name": "Dennis Schuller",
+          "party": "LMN",
+          "winner_eligibility": "UNRESOLVED"
+        },
+        {
+          "candidate_id": "rainmaker:person:b4630d09-c91e-4e0c-92a1-589addff661e",
+          "kind": "NAMED",
+          "name": "Paula M Overby",
+          "party": "MGP",
+          "winner_eligibility": "UNRESOLVED"
+        },
+        {
+          "candidate_id": "rainmaker:bucket:mn-2018-senate-writeins",
+          "kind": "WRITE_IN_AGGREGATE",
+          "name": "WRITE-IN**",
+          "party": "WI",
+          "winner_eligibility": "UNRESOLVED"
+        }
+      ],
+      "certification_date": "2018-11-27",
+      "date": "2018-11-06",
+      "publication_date": null,
+      "results": "mn-2018-canvass",
+      "review_basis": "Signed certificate PDF page 1 explicitly declares highest-vote candidate elected; term expiring 2025. Printed pages 4\u20138 (PDF 6\u201310) are regular U.S. Senator; special election is excluded. Four exact named ballot candidates plus unresolved write-in aggregate; no individual winner eligibility inferred for losers or write-ins.",
+      "roster": "mn-2018-canvass",
+      "rules": "mn-2018-canvass",
+      "source_lines": [
+        [
+          "0301",
+          "Jim Newberger",
+          "R"
+        ],
+        [
+          "0401",
+          "Amy Klobuchar",
+          "DFL"
+        ],
+        [
+          "0601",
+          "Dennis Schuller",
+          "LMN"
+        ],
+        [
+          "1001",
+          "Paula M Overby",
+          "MGP"
+        ],
+        [
+          "9901",
+          "WRITE-IN**",
+          "WI"
+        ]
+      ],
+      "state": "MN",
+      "supporting_sources": [
+        "mn-2018-rules",
+        "mn-2018-state",
+        "mn-2018-county",
+        "senate-class1",
+        "county-census",
+        "mn-county-crosswalk"
+      ],
+      "term_end": "2025-01-03",
+      "timezone": "America/Chicago"
+    }
+  },
+  "mn_counties_sha256": "1830c4b1993606049c397c7f318cf36db33219d660b1528ba4df074ab8e5a570",
+  "person_identity_policy": "Opaque Rainmaker IDs allocated by explicit review of exact office/candidate names and party in the official certified roster. These are not source filing IDs or inferred name hashes. No cross-election continuity is asserted except by a future reviewed registry revision.",
+  "receipt_order_policy": "Fixed local normalization namespace ordered by original retained receipt UTC instant; role subordinals distinguish rules, roster, result and context envelopes for the same captured bytes. This is not a source-provided release sequence or a retroactively invented source receipt counter.",
+  "review_date": "2026-11-03",
+  "schema_version": 1,
+  "sources": {
+    "ca-2024-authority": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 19,
+      "receipt": "7d75c42da7c1a49ced85f8a777413a818964acd4cfbdb58c757526bcfabab9e7.receipt.json",
+      "receipt_sha256": "29766ed094fffa4ba33073f4d0c2b0a05129eef86bbacc3ea594e235ecd6ab4f",
+      "sha256": "bf47964d0ca951ed28db434956ba2a6dcc17ec0cafa0c154ea02dafa08c31fc2"
+    },
+    "ca-2024-canvass": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 17,
+      "receipt": "8f18c64500c12fd68b1a221dd284e393f6a4a17d56ae5a64104a380cf6b4d604.receipt.json",
+      "receipt_sha256": "47363ccbe20048e0f5d30f3652e1b2f41eff4741ba7e8dca8256c35c6de10c76",
+      "sha256": "ca837adf4817c37b64c4f5972b5fa605b7eeb19b52f7fca425a7cc915c7a0c71"
+    },
+    "ca-2024-election-guide": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 23,
+      "receipt": "1fe01827f4e58dd24f63a9ba4894a751e5814b6647d089b8363ca8ad8b6ac298.receipt.json",
+      "receipt_sha256": "998c17393bebf2442deab68493b91960264d4fc26780faba5145a72cfee1a780",
+      "sha256": "a2b6161ef0cfcb6309bb28b4db94739a2f78f103bb1517f1c987351c4fc36a85"
+    },
+    "ca-2024-guide": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 21,
+      "receipt": "5f3aef71641daa3d12b51cb133a63279ca79d4536fdaf8876ec5ed7345da7fb1.receipt.json",
+      "receipt_sha256": "c6a9b5db68cc248c8408b440d7c263bdedb73ddb8c4c9f063333e0e2a9dbb247",
+      "sha256": "393fdf7ec1f372f378a65131cff503c83bf1bf075919e2cc9c7fe99a30bb4826"
+    },
+    "ca-2024-roster": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 18,
+      "receipt": "c200cce1ce88362757399df068af70f6bcf568539d692ff20f5264c09180c947.receipt.json",
+      "receipt_sha256": "ac8e52ffc03cdb8516978dd237283d1b7b5caddf08a8e5701438b3266092696e",
+      "sha256": "07a2dd2362b2d7e43ef3bbb9e6e559c2c4d5a498e42885030c45ec4b3abd7a7c"
+    },
+    "ca-2024-rules-guide": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 24,
+      "receipt": "f180206312466fb6fcaa3d97943a5f4f25a3e954948d58f0b1e33b4f66f0cb45.receipt.json",
+      "receipt_sha256": "4ef04051c7d0f0c4e58d0954ea77c45609954c605d20fd3695c9e62a7bb4b6c7",
+      "sha256": "4a7e9c5f7a2a26397bc15ca286559cee8807af86ad69cd1b027bef5826aad27b"
+    },
+    "ca-rules": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 20,
+      "receipt": "de78e9645b658019b53c104a5ec0b126bee726da68284d2f8b6774d286c35933.receipt.json",
+      "receipt_sha256": "6bf757e0320ff058e925723c6ff77454ddf18206c8c7926bb6646a9394e06bd9",
+      "sha256": null
+    },
+    "ca-rules-text": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 22,
+      "receipt": "d3ec46c8291fbe4de0e88e728c7ae270175733be92db4958a3181b9392b42e46.receipt.json",
+      "receipt_sha256": "d66591e1ef7358544771208ea6fbeaab6dcf47ef5e3d9be7c7ab40dbc5aff3d1",
+      "sha256": null
+    },
+    "county-census": {
+      "authority": "Retained original official county identity registry; context only, not election results",
+      "location": "sources",
+      "order": 2,
+      "raw_file": "census-counties.raw",
+      "receipt": "census-counties.receipt.json",
+      "receipt_sha256": "33707269e9e6897487e0b2f6252b2304ee7325adc34e7fdb75f67e0851a49d65",
+      "sha256": "9f6e5f6eb6ac2f5e9a36d5fd01dec77991bddc75118f748a069441a4782970d6"
+    },
+    "mn-2018-canvass": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 5,
+      "receipt": "d22b212587f57fd150b25d91d6432294d03f7458ba926774fcc75c84b6cf9c13.receipt.json",
+      "receipt_sha256": "8324705153d3950efc4ca852b81faaa8b199aed646f123b8e59c84cc8982b41c",
+      "sha256": "219714e3399d932bcfe30a23cce5126c175b068f5c3800ca46af782b6f092bde"
+    },
+    "mn-2018-county": {
+      "authority": "Minnesota OSS media returns; not certification authority",
+      "location": "historical",
+      "order": 4,
+      "receipt": "c78e8be28b4beab0fbe099b599a8213e9aafbf6f49be2829c340b10ccecd89d1.receipt.json",
+      "receipt_sha256": "2abad00b47b3bbccff73361a002e228f366bc369b408bb1dac35decc9949334d",
+      "sha256": "3b2887bc2f9ffaf060240a7808a41488985368d484aab18199d25fd09abff095"
+    },
+    "mn-2018-plurality": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 13,
+      "receipt": "55e1dd8b7572a9a94043631bfa9ec9c5fcf783e1acd1e32f2f15ea02909101ba.receipt.json",
+      "receipt_sha256": "2551ba1a3c03e9c405bb4327618e1ba440cba8224c87d693e89d6151f2c893ce",
+      "sha256": "c5d7b516c1fc9d8b1dc66756c51c02e08ccf2449e131d777056a7f21946588d1"
+    },
+    "mn-2018-rules": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 11,
+      "receipt": "98f4482491d9eb2574640c132009031bc4160c69c814eeaa13c5cbbe61e1ac67.receipt.json",
+      "receipt_sha256": "4dd16005554fd01be4c86f0db5d027c776fa802e0ad3d0be5b0f11a0f2b0d646",
+      "sha256": "da742f99e709c6bc1a4c2bb97eeeedbe7463ce2b22a5d1d8db8577e629823fb9"
+    },
+    "mn-2018-state": {
+      "authority": "Minnesota OSS media returns; not certification authority",
+      "location": "historical",
+      "order": 3,
+      "receipt": "050cac9a144817325216c7b8d43cd90d067cca99a0129d248dac6ed4b84f3216.receipt.json",
+      "receipt_sha256": "a1a4401ef29c98e67010c62d1f967a3d2ffda6905ef7335e302442d2b0f53617",
+      "sha256": "d7eb96607c7648bf6b618fc91e3c4c5319f222ce019323e0de4bfd81093644f5"
+    },
+    "mn-2020-authority": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 14,
+      "receipt": "35a1919ebb91062676675ac7f20785d511889ae16bc973060b1d4eb3aa9b5f74.receipt.json",
+      "receipt_sha256": "758e1adbf28183da57155f43a8448016ddaebbb94fed967a0cb3ff502313fbb4",
+      "sha256": "ee728b656fb248eabbd646c6f85bf5ea4123c9d33fe521d7dc88df22a20cb1e2"
+    },
+    "mn-2020-canvass": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 6,
+      "receipt": "d1925b3ad336a084a07cf41a4f3bc3e703d35e6a091d29e0421b5c79425d8c30.receipt.json",
+      "receipt_sha256": "2cb3e203e79bebd912ecb4b32fded66117722d9e43319f5ee40a8c05cfd66279",
+      "sha256": "599e0678977c1294ea3b79c413738c11521fac81e01d5b962866fda0be158681"
+    },
+    "mn-2020-rules": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 12,
+      "receipt": "bfa8968c2721474700a62e22b598c824859e5f9ac81078c2b2f997433bf9f5a2.receipt.json",
+      "receipt_sha256": "69ca11ade029379a990dcc2a568d1d117f5d41e5896808e3c755748d91ca16e2",
+      "sha256": "b417da46656ffcaa5ed59ea378f8f6e3d23590871466becb90cb0f63701ab878"
+    },
+    "mn-2022-authority": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 7,
+      "receipt": "0594bff9f3716d3a670914e2a482330ce1a7b3dfae3ddf54d785c6692b938c40.receipt.json",
+      "receipt_sha256": "27356c20894488090aeb2daadc2da9d45e693f48b81297af7b0686a13f5d6383",
+      "sha256": "fa0957e454397dc67eb74ecc525d70a944a6ae0e33bcb7feb8fc3fd45a4e1233"
+    },
+    "mn-2022-details": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 9,
+      "receipt": "35f264ba193c1cc386317004ee3978c0890a28c2ba7def8b1f241d10c5b51f63.receipt.json",
+      "receipt_sha256": "2f3d2acb0218201797afe61588fc0bcef0ede6b8843d87c6b4714e8c27c6cf7a",
+      "sha256": "9702ef42941b46dcfc279b0704fe9e8870fe11ee64dee828f94a5321222e7c79"
+    },
+    "mn-2024-authority": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 8,
+      "receipt": "f832c8b9dad15def6847fa4c3385b412158ab61a78417416d0280b92bae9d18a.receipt.json",
+      "receipt_sha256": "202471c0f587e475e457fc006b16cdc06c81f2d9ca1c0a4899327c6bce6f2c23",
+      "sha256": "195ea2ed9df1b5fd0183a76c364861ef7d1482d60e80f07408855314aab6270d"
+    },
+    "mn-2024-details": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 10,
+      "receipt": "f45510a3756644b51af34e52432d9757bf4861f68894cda928fc3bcfc78bf9ec.receipt.json",
+      "receipt_sha256": "844e220cd1dda0e7c4fe92b3005c9b034c062fc5d5759a3287778fb393ff9bd7",
+      "sha256": "75f3008f1d414173b072f9e44ed3a821ed31cbe12cbe690a43c5660b1fda0842"
+    },
+    "mn-2024-news": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 16,
+      "receipt": "893a0e7ae1d80992cedcb41fe585c4b6bcf2841a1af2add432db837e56aa295d.receipt.json",
+      "receipt_sha256": "1500e7da1e751ca444837cca70ad51fb5687f0badb3d0be990fce36d441d176b",
+      "sha256": "1c9304fee8e52a3836de9ed8071b01321f959a6a370e2a3ac6d6ff58dd82b030"
+    },
+    "mn-county-crosswalk": {
+      "authority": "Retained original official county identity registry; context only, not election results",
+      "location": "sources",
+      "order": 1,
+      "raw_file": "mn-counties.raw",
+      "receipt": "mn-counties.receipt.json",
+      "receipt_sha256": "8c136ccf6203d66fd41d086856c9f20dfa5d57ad32f26cf80cd112b0b454f707",
+      "sha256": "1830c4b1993606049c397c7f318cf36db33219d660b1528ba4df074ab8e5a570"
+    },
+    "senate-class1": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 25,
+      "receipt": "eb4b670ceb4fa0511b3cc6d48c5b1d520ad33ea04bdb51930a04ead3189db487.receipt.json",
+      "receipt_sha256": "314c7e8b73a0798524515e55277226e01a88a37911263152021b9938bf92bc40",
+      "sha256": "68453e923b8717ee1b21878390b0bfa1d64f982eca4928c21b74a367cf97cdd1"
+    },
+    "wi-2024-results": {
+      "authority": "Original government publisher; acquisition failure/CAPTCHA is not accepted evidence",
+      "location": "certified",
+      "order": 15,
+      "receipt": "ebb70a2bfc14cdd30d561b80e8d8f89562fe619e39636296ef2c90c8e1f28087.receipt.json",
+      "receipt_sha256": "44520af0fc89cfa3b165c05d9b14775117615dc3621091f7ada4c57168af05a8",
+      "sha256": null
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "final_url": "https://www.sos.mn.gov/media/4364/mn-2020-state-general-canvassing-report-post-per.pdf",
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Connection": "close",
+    "Content-Length": "3291001",
+    "Content-Type": "application/pdf",
+    "Date": "Tue, 03 Nov 2026 21:49:14 GMT",
+    "ETag": "\"1db30834ed66879\"",
+    "Expect-CT": "max-age=60; enforce",
+    "Last-Modified": "Wed, 06 Nov 2024 19:37:26 GMT",
+    "Referrer-Policy": "no-referrer-when-downgrade",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-XSS-Protection": "1; mode=block"
+  },
+  "key": "mn-2020-canvass",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "599e0678977c1294ea3b79c413738c11521fac81e01d5b962866fda0be158681.raw",
+  "retrieved_at": "2026-11-03T21:49:15.767039+00:00",
+  "schema_version": 1,
+  "sha256": "599e0678977c1294ea3b79c413738c11521fac81e01d5b962866fda0be158681",
+  "source_version": "Wed, 06 Nov 2024 19:37:26 GMT",
+  "status": 200,
+  "url": "https://www.sos.state.mn.us/media/4364/mn-2020-state-general-canvassing-report-post-per.pdf"
+}

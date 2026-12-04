@@ -1,0 +1,728 @@
+{
+  "reports": 20,
+  "updates": 30,
+  "final_comparators": 10,
+  "sha256": "e3bde57bb192522ca88985367ca7a426aa68e894cd77e7ca2e2cd01bcb275786",
+  "records": [
+    {
+      "file": "2022-com-1.pdf",
+      "unit": "US:HI:15009",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:01:20+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        21498,
+        8890
+      ]
+    },
+    {
+      "file": "2022-com-1.pdf",
+      "unit": "US:HI:15009",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:01:20+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        23522,
+        5537,
+        397,
+        328,
+        229
+      ]
+    },
+    {
+      "file": "2022-run-1.pdf",
+      "unit": "US:HI",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:04:21+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        206479,
+        100707
+      ]
+    },
+    {
+      "file": "2022-run-1.pdf",
+      "unit": "US:HI",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:04:21+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        227825,
+        69155,
+        3092,
+        2674,
+        1385
+      ]
+    },
+    {
+      "file": "2022-cok-1.pdf",
+      "unit": "US:HI:15007",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:04:47+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        9232,
+        4816
+      ]
+    },
+    {
+      "file": "2022-cok-1.pdf",
+      "unit": "US:HI:15007",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:04:47+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(G) POHLMAN, Emma Jane A.",
+        "(L) BONOAN, Feena M.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        10818,
+        2625,
+        143,
+        139,
+        66
+      ]
+    },
+    {
+      "file": "2022-cch-1.pdf",
+      "unit": "US:HI:15003",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:05:09+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        138371,
+        70764
+      ]
+    },
+    {
+      "file": "2022-cch-1.pdf",
+      "unit": "US:HI:15003",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:05:09+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        152959,
+        50047,
+        1961,
+        1587,
+        813
+      ]
+    },
+    {
+      "file": "2022-coh-1.pdf",
+      "unit": "US:HI:15001",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T05:07:12+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        37378,
+        16237
+      ]
+    },
+    {
+      "file": "2022-coh-1.pdf",
+      "unit": "US:HI:15001",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T05:07:12+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(G) POHLMAN, Emma Jane A.",
+        "(L) BONOAN, Feena M.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        40526,
+        10946,
+        616,
+        595,
+        277
+      ]
+    },
+    {
+      "file": "2022-com-2.pdf",
+      "unit": "US:HI:15009",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:40:53+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        24071,
+        11103
+      ]
+    },
+    {
+      "file": "2022-com-2.pdf",
+      "unit": "US:HI:15009",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:40:53+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        26383,
+        7159,
+        501,
+        410,
+        268
+      ]
+    },
+    {
+      "file": "2022-run-2.pdf",
+      "unit": "US:HI",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:42:58+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        225878,
+        122656
+      ]
+    },
+    {
+      "file": "2022-run-2.pdf",
+      "unit": "US:HI",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:42:58+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        250183,
+        86211,
+        3770,
+        3182,
+        1662
+      ]
+    },
+    {
+      "file": "2022-cok-2.pdf",
+      "unit": "US:HI:15007",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:43:23+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        10568,
+        6526
+      ]
+    },
+    {
+      "file": "2022-cok-2.pdf",
+      "unit": "US:HI:15007",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:43:23+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(G) POHLMAN, Emma Jane A.",
+        "(L) BONOAN, Feena M.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        12494,
+        3809,
+        197,
+        193,
+        91
+      ]
+    },
+    {
+      "file": "2022-cch-2.pdf",
+      "unit": "US:HI:15003",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:43:39+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        152998,
+        86561
+      ]
+    },
+    {
+      "file": "2022-cch-2.pdf",
+      "unit": "US:HI:15003",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:43:39+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        169784,
+        62380,
+        2417,
+        1903,
+        996
+      ]
+    },
+    {
+      "file": "2022-coh-2.pdf",
+      "unit": "US:HI:15001",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T07:45:28+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        38241,
+        18466
+      ]
+    },
+    {
+      "file": "2022-coh-2.pdf",
+      "unit": "US:HI:15001",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T07:45:28+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(G) POHLMAN, Emma Jane A.",
+        "(L) BONOAN, Feena M.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        41522,
+        12863,
+        672,
+        659,
+        307
+      ]
+    },
+    {
+      "file": "2022-coh-3.pdf",
+      "unit": "US:HI:15001",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T14:39:19+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        42095,
+        21806
+      ]
+    },
+    {
+      "file": "2022-coh-3.pdf",
+      "unit": "US:HI:15001",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T14:39:19+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        46022,
+        15119,
+        795,
+        789,
+        391
+      ]
+    },
+    {
+      "file": "2022-com-3.pdf",
+      "unit": "US:HI:15009",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-09T22:12:50+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        33930,
+        17641
+      ]
+    },
+    {
+      "file": "2022-com-3.pdf",
+      "unit": "US:HI:15009",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-09T22:12:50+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        37565,
+        11202,
+        813,
+        703,
+        450
+      ]
+    },
+    {
+      "file": "2022-cch-4.pdf",
+      "unit": "US:HI:15003",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-10T05:27:54+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        169649,
+        102179
+      ]
+    },
+    {
+      "file": "2022-cch-4.pdf",
+      "unit": "US:HI:15003",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-10T05:27:54+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        189107,
+        73725,
+        2956,
+        2304,
+        1210
+      ]
+    },
+    {
+      "file": "2022-cok-3.pdf",
+      "unit": "US:HI:15007",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-10T07:15:13+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        14227,
+        9632
+      ]
+    },
+    {
+      "file": "2022-cok-3.pdf",
+      "unit": "US:HI:15007",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-10T07:15:13+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        16891,
+        5658,
+        306,
+        306,
+        138
+      ]
+    },
+    {
+      "file": "2022-run-4.pdf",
+      "unit": "US:HI",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-10T07:20:10+00:00",
+      "final": false,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        259901,
+        151258
+      ]
+    },
+    {
+      "file": "2022-run-4.pdf",
+      "unit": "US:HI",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-10T07:20:10+00:00",
+      "final": false,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        289585,
+        105704,
+        4870,
+        4102,
+        2189
+      ]
+    },
+    {
+      "file": "2022-cch-final.pdf",
+      "unit": "US:HI:15003",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-17T05:50:04+00:00",
+      "final": true,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        170575,
+        102968
+      ]
+    },
+    {
+      "file": "2022-cch-final.pdf",
+      "unit": "US:HI:15003",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-17T05:50:04+00:00",
+      "final": true,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        190178,
+        74265,
+        2991,
+        2334,
+        1223
+      ]
+    },
+    {
+      "file": "2022-coh-final.pdf",
+      "unit": "US:HI:15001",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-18T00:35:11+00:00",
+      "final": true,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        42152,
+        21870
+      ]
+    },
+    {
+      "file": "2022-coh-final.pdf",
+      "unit": "US:HI:15001",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-18T00:35:11+00:00",
+      "final": true,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        46096,
+        15156,
+        798,
+        792,
+        392
+      ]
+    },
+    {
+      "file": "2022-com-final.pdf",
+      "unit": "US:HI:15009",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-22T00:31:34+00:00",
+      "final": true,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        34002,
+        17677
+      ]
+    },
+    {
+      "file": "2022-com-final.pdf",
+      "unit": "US:HI:15009",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-22T00:31:34+00:00",
+      "final": true,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        37646,
+        11226,
+        815,
+        704,
+        452
+      ]
+    },
+    {
+      "file": "2022-cok-final.pdf",
+      "unit": "US:HI:15007",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-22T22:33:22+00:00",
+      "final": true,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        14296,
+        9722
+      ]
+    },
+    {
+      "file": "2022-cok-final.pdf",
+      "unit": "US:HI:15007",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-22T22:33:22+00:00",
+      "final": true,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(G) POHLMAN, Emma Jane A.",
+        "(L) BONOAN, Feena M.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        16974,
+        5711,
+        312,
+        311,
+        141
+      ]
+    },
+    {
+      "file": "2022-histatewide-final.pdf",
+      "unit": "US:HI",
+      "office": "GOVERNOR",
+      "generated_at": "2022-11-22T22:39:46+00:00",
+      "final": true,
+      "candidates": [
+        "(D) GREEN, Josh / LUKE, Sylvia",
+        "(R) AIONA, Duke / TUPAI, Seaula, Jr."
+      ],
+      "votes": [
+        261025,
+        152237
+      ]
+    },
+    {
+      "file": "2022-histatewide-final.pdf",
+      "unit": "US:HI",
+      "office": "US_SENATE",
+      "generated_at": "2022-11-22T22:39:46+00:00",
+      "final": true,
+      "candidates": [
+        "(D) SCHATZ, Brian",
+        "(R) MCDERMOTT, Bob",
+        "(L) BONOAN, Feena M.",
+        "(G) POHLMAN, Emma Jane A.",
+        "(A) DECKER, Dan"
+      ],
+      "votes": [
+        290894,
+        106358,
+        4915,
+        4142,
+        2208
+      ]
+    }
+  ]
+}

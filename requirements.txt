@@ -4,3 +4,5 @@ cryptography>=44
 python-dotenv>=1,<2
 rich>=13,<15
 pytest>=8,<10
+# Required to reproduce the retained election archive and its integration tests.
+-r forecasting/archives/requirements.txt

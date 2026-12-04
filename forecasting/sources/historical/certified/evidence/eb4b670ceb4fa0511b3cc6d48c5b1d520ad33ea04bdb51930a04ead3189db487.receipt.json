@@ -1,0 +1,22 @@
+{
+  "final_url": "https://www.senate.gov/senators/Class_I.htm",
+  "headers": {
+    "Connection": "close",
+    "Content-Length": "19773",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Date": "Tue, 03 Nov 2026 21:52:19 GMT",
+    "Server": "Apache",
+    "Strict-Transport-Security": "max-age=31536000",
+    "Vary": "Accept-Encoding"
+  },
+  "key": "senate-class1",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "68453e923b8717ee1b21878390b0bfa1d64f982eca4928c21b74a367cf97cdd1.raw",
+  "retrieved_at": "2026-11-03T21:52:19.565663+00:00",
+  "schema_version": 1,
+  "sha256": "68453e923b8717ee1b21878390b0bfa1d64f982eca4928c21b74a367cf97cdd1",
+  "source_version": null,
+  "status": 200,
+  "url": "https://www.senate.gov/senators/Class_I.htm"
+}

@@ -1,0 +1,27 @@
+{
+  "final_url": "https://validate.perfdrive.com/?ssa=73d062de-cfd9-49cb-93d1-65fc4c1ec385&ssb=94266245650&ssc=https%3A%2F%2Felectionresults.sos.mn.gov%2F20221108&ssi=ec0db9d0-cxg2-4d8e-a6c6-b017f8f392ce&ssk=botmanager_support@radware.com&ssm=53136116694277553107629951194221&ssn=2f92aac73537e52a4af01eb9cf1980416774aa181b57-3ace-4a6e-a2a779&sso=dce344dc-71cc00922c53d3fa9a1912c2d99876d4d926135640b9010b&ssp=96670111151793777055179378293962958&ssq=67100064048836847625640488762174451899008&ssr=NjYuMjU0LjIyOC4yMTA=&sst=Python-urllib/3.14&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTBiM2JhMTYtYzM1YS00MTZlLWJmNGQtYjc1ZTgyNjRlNjhkMS0xNzkzNzQwNDg4MjQ2MC0wMGM1N2RkZGM4NTdiZTg5OWU0MTAiLCJyZCI6Im1uLmdvdiIsIl9fdXptZiI6IjdmOTAwMGFhMTgxYjU3LTNhY2UtNGE2ZS1hNGRjLTcxY2MwMDkyMmM1MzEtMTc5Mzc0MDQ4ODI0NjAtMDA1NzFhNzhjM2E5Y2I3MzhjMjEwIn0=",
+  "headers": {
+    "Alt-Svc": "h3=\":443\"; ma=2592000",
+    "Connection": "close",
+    "Content-Length": "15057",
+    "Content-Type": "text/html; charset=UTF-8",
+    "cache-control": "no-store, no-cache, must-revalidate",
+    "date": "Tue, 03 Nov 2026 21:14:48 GMT",
+    "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+    "pragma": "no-cache",
+    "server": "Apache",
+    "set-cookie": "PHPSESSID=dvrpvdgc6bpp4v1f54g3p2hftt; path=/; secure",
+    "vary": "Accept-Encoding",
+    "via": "1.1 google"
+  },
+  "key": "mn-2022-index",
+  "license": "No license grant inferred; public access only; see source terms",
+  "published_at": null,
+  "raw_file": "8082c9f2afa7771f5bf082fb5233ff467bb1f3398a0a4c91f873addc13f63678.raw",
+  "retrieved_at": "2026-11-03T21:14:48.356893+00:00",
+  "schema_version": 1,
+  "sha256": "8082c9f2afa7771f5bf082fb5233ff467bb1f3398a0a4c91f873addc13f63678",
+  "source_version": null,
+  "status": 200,
+  "url": "https://electionresults.sos.mn.gov/20221108"
+}
